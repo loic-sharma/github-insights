@@ -2,12 +2,12 @@
 
 ## Trending issues
 
-Issues that received the most reactions from 2026-08-31 to 2026-11-29.
+Issues that received the most reactions from 2026-08-31 to 2026-11-30.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
 [Impeller] Implement Wide Gamut colors for Vulkan [flutter/flutter#127852](https://github.com/flutter/flutter/issues/127852) | 120 | [46](#flutter-flutter-127852-graph)
-[iPhone Duo] Proposal: populate MediaQuery.displayFeatures on iOS for iPhone Duo (foldable) [flutter/flutter#192515](https://github.com/flutter/flutter/issues/192515) | 23 | [23](#flutter-flutter-192515-graph)
+[iPhone Duo] Proposal: populate MediaQuery.displayFeatures on iOS for iPhone Duo (foldable) [flutter/flutter#192515](https://github.com/flutter/flutter/issues/192515) | 26 | [26](#flutter-flutter-192515-graph)
 flutter attach loses appFlavor after hot restart [flutter/flutter#192261](https://github.com/flutter/flutter/issues/192261) | 23 | [23](#flutter-flutter-192261-graph)
 ☂️ Bring Material 3 Expressive to Flutter [flutter/flutter#168813](https://github.com/flutter/flutter/issues/168813) | 831 | [18](#flutter-flutter-168813-graph)
 Support for iOS 26 “Liquid Glass” Design in Cupertino Widgets [flutter/flutter#170310](https://github.com/flutter/flutter/issues/170310) | 732 | [16](#flutter-flutter-170310-graph)
@@ -28,7 +28,7 @@ Support multiple windows for desktop shells [flutter/flutter#30701](https://gith
 
 #### Framework
 
-`team-framework` issues that received the most reactions from 2026-08-31 to 2026-11-29.
+`team-framework` issues that received the most reactions from 2026-08-31 to 2026-11-30.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -50,7 +50,7 @@ ShadowBox inset attribute? Inner shadow [flutter/flutter#18636](https://github.c
 
 #### Design
 
-`team-design` issues that received the most reactions from 2026-08-31 to 2026-11-29.
+`team-design` issues that received the most reactions from 2026-08-31 to 2026-11-30.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -72,13 +72,13 @@ CupertinoListSection should have a sliver equivalent [flutter/flutter#119558](ht
 
 #### Cupertino
 
-`f: cupertino` issues that received the most reactions from 2026-08-31 to 2026-11-29.
+`f: cupertino` issues that received the most reactions from 2026-08-31 to 2026-11-30.
 Issue | Total reactions | Recent reactions
 -- | -- | --
 
 #### Text input
 
-`team-text-input` and `a: text input` issues that received the most reactions from 2026-08-31 to 2026-11-29.
+`team-text-input` and `a: text input` issues that received the most reactions from 2026-08-31 to 2026-11-30.
 Issue | Total reactions | Recent reactions
 -- | -- | --
 Password manager autofill does not work on web [flutter/flutter#174773](https://github.com/flutter/flutter/issues/174773) | 27 | [6](#flutter-flutter-174773-graph)
@@ -99,7 +99,7 @@ Ability to change the keyboard language programmatically [flutter/flutter#99606]
 
 #### Accessibility
 
-`team-accessibility` issues that received the most reactions from 2026-08-31 to 2026-11-29.
+`team-accessibility` issues that received the most reactions from 2026-08-31 to 2026-11-30.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -108,14 +108,14 @@ Accessibility Focus jumps to Scaffold's AppBar while trying to swipe down or up 
 
 #### go_router
 
-`team-go_router` issues that received the most reactions from 2026-08-31 to 2026-11-29.
+`team-go_router` issues that received the most reactions from 2026-08-31 to 2026-11-30.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
 
 ### Tool
 
-`team-tool` issues that received the most reactions from 2026-08-31 to 2026-11-29.
+`team-tool` issues that received the most reactions from 2026-08-31 to 2026-11-30.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -137,7 +137,7 @@ Support keyboard events in flutter_driver [flutter/flutter#9383](https://github.
 
 ### Engine
 
-`team-engine` issues that received the most reactions from 2026-08-31 to 2026-11-29.
+`team-engine` issues that received the most reactions from 2026-08-31 to 2026-11-30.
 Issue | Total reactions | Recent reactions
 -- | -- | --
 [Impeller] Implement Wide Gamut colors for Vulkan [flutter/flutter#127852](https://github.com/flutter/flutter/issues/127852) | 120 | [46](#flutter-flutter-127852-graph)
@@ -160,11 +160,11 @@ Apple CarPlay / Android Auto support? [flutter/flutter#26801](https://github.com
 
 #### iOS
 
-`team-ios` issues that received the most reactions from 2026-08-31 to 2026-11-29.
+`team-ios` issues that received the most reactions from 2026-08-31 to 2026-11-30.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
-[iPhone Duo] Proposal: populate MediaQuery.displayFeatures on iOS for iPhone Duo (foldable) [flutter/flutter#192515](https://github.com/flutter/flutter/issues/192515) | 23 | [23](#flutter-flutter-192515-graph)
+[iPhone Duo] Proposal: populate MediaQuery.displayFeatures on iOS for iPhone Duo (foldable) [flutter/flutter#192515](https://github.com/flutter/flutter/issues/192515) | 26 | [26](#flutter-flutter-192515-graph)
 [tools] FlutterGeneratedPluginSwiftPackage deployment target not bumped during `flutter pub get` [flutter/flutter#186804](https://github.com/flutter/flutter/issues/186804) | 35 | [9](#flutter-flutter-186804-graph)
 [SwiftPM] Xcode build does not update the generated package's supported platforms [flutter/flutter#162196](https://github.com/flutter/flutter/issues/162196) | 45 | [5](#flutter-flutter-162196-graph)
 Flutter adds additional one frame touch latency compared to native [flutter/flutter#110431](https://github.com/flutter/flutter/issues/110431) | 381 | 3
@@ -182,7 +182,7 @@ Flutter can receive touches even when hidden behind another native ViewControlle
 
 #### Android
 
-`team-android` issues that received the most reactions from 2026-08-31 to 2026-11-29.
+`team-android` issues that received the most reactions from 2026-08-31 to 2026-11-30.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -204,7 +204,7 @@ Support making Android Wear apps [flutter/flutter#2057](https://github.com/flutt
 
 #### Web
 
-`team-web` issues that received the most reactions from 2026-08-31 to 2026-11-29.
+`team-web` issues that received the most reactions from 2026-08-31 to 2026-11-30.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -226,13 +226,12 @@ Allow specifying --user-data-dir for chrome launch [flutter/flutter#47872](https
 
 #### Desktop
 
-`team-windows`, `team-macos`, and `team-linux` issues that received the most reactions from 2026-08-31 to 2026-11-29.
+`team-windows`, `team-macos`, and `team-linux` issues that received the most reactions from 2026-08-31 to 2026-11-30.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
 Implement PlatformView support on Windows [flutter/flutter#31713](https://github.com/flutter/flutter/issues/31713) | 499 | [7](#flutter-flutter-31713-graph)
 [Proposal] - Support high refresh rate (> 60) on Linux [flutter/flutter#183703](https://github.com/flutter/flutter/issues/183703) | 23 | [5](#flutter-flutter-183703-graph)
-Use gtk4 for linux desktop [flutter/flutter#94804](https://github.com/flutter/flutter/issues/94804) | 82 | 4
 Avoid requiring Visual Studio for Windows development [flutter/flutter#77638](https://github.com/flutter/flutter/issues/77638) | 93 | 3
 Support building Windows apps from Linux [flutter/flutter#110585](https://github.com/flutter/flutter/issues/110585) | 26 | 3
 App freezes when GPU is disabled while the app is running [flutter/flutter#124194](https://github.com/flutter/flutter/issues/124194) | 25 | 3
@@ -245,10 +244,11 @@ Transparent Backgrounds for Flutter Windows Desktop Applications. [flutter/flutt
 [camera] Add Linux support [flutter/flutter#41710](https://github.com/flutter/flutter/issues/41710) | 77 | 1
 [in_app_purchase] Add support for Windows Store [flutter/flutter#97050](https://github.com/flutter/flutter/issues/97050) | 75 | 1
 [Windows] ☂️  Add support for Arm64 as a target [flutter/flutter#62597](https://github.com/flutter/flutter/issues/62597) | 67 | 1
+[macos] Transparent FlutterViewController [flutter/flutter#59969](https://github.com/flutter/flutter/issues/59969) | 40 | 1
 
 ### Ecosystem
 
-`team-ecosystem` issues that received the most reactions from 2026-08-31 to 2026-11-29.
+`team-ecosystem` issues that received the most reactions from 2026-08-31 to 2026-11-30.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -270,7 +270,7 @@ Allow specifying --user-data-dir for chrome launch [flutter/flutter#47872](https
 
 ### Dart SDK
 
-`dart-lang/sdk` issues that received the most reactions from 2026-08-31 to 2026-11-29.
+`dart-lang/sdk` issues that received the most reactions from 2026-08-31 to 2026-11-30.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -292,7 +292,7 @@ Disabled CA certificates on android are trusted by Dart [dart-lang/sdk#48056](ht
 
 ### Dart language
 
-`dart-lang/language` issues that received the most reactions from 2026-08-31 to 2026-11-29.
+`dart-lang/language` issues that received the most reactions from 2026-08-31 to 2026-11-30.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -323,9 +323,9 @@ Disable promotion of enclosing mutable local variables in closures [dart-lang/la
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Aug 31, Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23]
+    x-axis "Week" [Aug 31, Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30]
     y-axis "Reactions"
-    line [74, 74, 74, 74, 74, 77, 86, 90, 99, 103, 110, 113, 120]
+    line [74, 74, 74, 74, 74, 77, 86, 90, 99, 103, 110, 113, 120, 120]
   ```
 
   </details>
@@ -333,16 +333,16 @@ Disable promotion of enclosing mutable local variables in closures [dart-lang/la
 
 <a name="flutter-flutter-192515-graph"></a>
 ### [iPhone Duo] Proposal: populate MediaQuery.displayFeatures on iOS for iPhone Duo (foldable)
-  <sub>[flutter/flutter#192515](https://github.com/flutter/flutter/issues/192515) &mdash; 23 total reactions, 23 recent reactions</sub><br />
+  <sub>[flutter/flutter#192515](https://github.com/flutter/flutter/issues/192515) &mdash; 26 total reactions, 26 recent reactions</sub><br />
   <sub>
   <details>
   <summary>Graph...</summary>
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Aug 31, Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23]
+    x-axis "Week" [Aug 31, Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30]
     y-axis "Reactions"
-    line [0, 0, 19, 20, 20, 20, 20, 22, 22, 23, 23, 23, 23]
+    line [0, 0, 19, 20, 20, 20, 20, 22, 22, 23, 23, 23, 23, 26]
   ```
 
   </details>
@@ -357,9 +357,9 @@ Disable promotion of enclosing mutable local variables in closures [dart-lang/la
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Aug 31, Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23]
+    x-axis "Week" [Aug 31, Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30]
     y-axis "Reactions"
-    line [21, 23, 23, 23, 23, 23, 23, 23, 23, 23, 23, 23, 23]
+    line [21, 23, 23, 23, 23, 23, 23, 23, 23, 23, 23, 23, 23, 23]
   ```
 
   </details>
@@ -374,9 +374,9 @@ Disable promotion of enclosing mutable local variables in closures [dart-lang/la
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Aug 31, Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23]
+    x-axis "Week" [Aug 31, Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30]
     y-axis "Reactions"
-    line [815, 817, 819, 819, 819, 821, 822, 823, 824, 825, 829, 831, 831]
+    line [815, 817, 819, 819, 819, 821, 822, 823, 824, 825, 829, 831, 831, 831]
   ```
 
   </details>
@@ -391,9 +391,9 @@ Disable promotion of enclosing mutable local variables in closures [dart-lang/la
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Aug 31, Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23]
+    x-axis "Week" [Aug 31, Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30]
     y-axis "Reactions"
-    line [716, 719, 724, 724, 726, 726, 727, 727, 728, 730, 733, 733, 732]
+    line [716, 719, 724, 724, 726, 726, 727, 727, 728, 730, 733, 733, 732, 732]
   ```
 
   </details>
@@ -408,9 +408,9 @@ Disable promotion of enclosing mutable local variables in closures [dart-lang/la
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Aug 31, Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23]
+    x-axis "Week" [Aug 31, Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30]
     y-axis "Reactions" 0 --> 20
-    line [10, 10, 10, 10, 10, 11, 11, 13, 13, 13, 14, 14, 14]
+    line [10, 10, 10, 10, 10, 11, 11, 13, 13, 13, 14, 14, 14, 14]
   ```
 
   </details>
@@ -425,9 +425,9 @@ Disable promotion of enclosing mutable local variables in closures [dart-lang/la
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Aug 31, Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23]
+    x-axis "Week" [Aug 31, Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30]
     y-axis "Reactions"
-    line [53, 53, 55, 55, 57, 58, 59, 63, 63, 63, 63, 63, 64]
+    line [53, 53, 55, 55, 57, 58, 59, 63, 63, 63, 63, 63, 64, 64]
   ```
 
   </details>
@@ -442,9 +442,9 @@ Disable promotion of enclosing mutable local variables in closures [dart-lang/la
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Aug 31, Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23]
+    x-axis "Week" [Aug 31, Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30]
     y-axis "Reactions" 0 --> 20
-    line [0, 0, 0, 0, 0, 0, 10, 11, 11, 11, 11, 11, 11]
+    line [0, 0, 0, 0, 0, 0, 10, 11, 11, 11, 11, 11, 11, 11]
   ```
 
   </details>
@@ -459,9 +459,9 @@ Disable promotion of enclosing mutable local variables in closures [dart-lang/la
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Aug 31, Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23]
+    x-axis "Week" [Aug 31, Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30]
     y-axis "Reactions"
-    line [270, 270, 270, 273, 273, 274, 274, 274, 275, 276, 278, 278, 280]
+    line [270, 270, 270, 273, 273, 274, 274, 274, 275, 276, 278, 278, 280, 280]
   ```
 
   </details>
@@ -476,9 +476,9 @@ Disable promotion of enclosing mutable local variables in closures [dart-lang/la
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Aug 31, Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23]
+    x-axis "Week" [Aug 31, Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30]
     y-axis "Reactions"
-    line [34, 34, 34, 36, 36, 36, 37, 37, 37, 43, 44, 44, 44]
+    line [34, 34, 34, 36, 36, 36, 37, 37, 37, 43, 44, 44, 44, 44]
   ```
 
   </details>
@@ -493,9 +493,9 @@ Disable promotion of enclosing mutable local variables in closures [dart-lang/la
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Aug 31, Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23]
+    x-axis "Week" [Aug 31, Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30]
     y-axis "Reactions"
-    line [22, 24, 24, 24, 25, 28, 28, 28, 28, 28, 28, 28, 28]
+    line [22, 24, 24, 24, 25, 28, 28, 28, 28, 28, 28, 28, 28, 28]
   ```
 
   </details>
@@ -510,9 +510,9 @@ Disable promotion of enclosing mutable local variables in closures [dart-lang/la
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Aug 31, Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23]
+    x-axis "Week" [Aug 31, Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30]
     y-axis "Reactions" 0 --> 20
-    line [0, 0, 0, 0, 0, 0, 0, 5, 13, 13, 13, 15, 15]
+    line [0, 0, 0, 0, 0, 0, 0, 5, 13, 13, 13, 15, 15, 15]
   ```
 
   </details>
@@ -527,9 +527,9 @@ Disable promotion of enclosing mutable local variables in closures [dart-lang/la
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Aug 31, Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23]
+    x-axis "Week" [Aug 31, Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30]
     y-axis "Reactions" 0 --> 20
-    line [8, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10]
+    line [8, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10]
   ```
 
   </details>
@@ -544,9 +544,9 @@ Disable promotion of enclosing mutable local variables in closures [dart-lang/la
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Aug 31, Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23]
+    x-axis "Week" [Aug 31, Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30]
     y-axis "Reactions"
-    line [26, 26, 26, 28, 32, 34, 34, 34, 35, 35, 35, 35, 35]
+    line [26, 26, 26, 28, 32, 34, 34, 34, 35, 35, 35, 35, 35, 35]
   ```
 
   </details>
@@ -561,9 +561,9 @@ Disable promotion of enclosing mutable local variables in closures [dart-lang/la
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Aug 31, Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23]
+    x-axis "Week" [Aug 31, Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30]
     y-axis "Reactions"
-    line [722, 726, 726, 727, 727, 727, 727, 728, 728, 729, 731, 731, 729]
+    line [722, 726, 726, 727, 727, 727, 727, 728, 728, 729, 731, 731, 729, 729]
   ```
 
   </details>
@@ -578,9 +578,9 @@ Disable promotion of enclosing mutable local variables in closures [dart-lang/la
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Aug 31, Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23]
+    x-axis "Week" [Aug 31, Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30]
     y-axis "Reactions" 0 --> 20
-    line [0, 0, 0, 0, 3, 8, 8, 8, 8, 8, 8, 8, 8]
+    line [0, 0, 0, 0, 3, 8, 8, 8, 8, 8, 8, 8, 8, 8]
   ```
 
   </details>
@@ -595,9 +595,9 @@ Disable promotion of enclosing mutable local variables in closures [dart-lang/la
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Aug 31, Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23]
+    x-axis "Week" [Aug 31, Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30]
     y-axis "Reactions"
-    line [494, 494, 494, 494, 499, 499, 499, 499, 499, 499, 499, 499, 499]
+    line [494, 494, 494, 494, 499, 499, 499, 499, 499, 499, 499, 499, 499, 499]
   ```
 
   </details>
@@ -612,26 +612,9 @@ Disable promotion of enclosing mutable local variables in closures [dart-lang/la
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Aug 31, Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23]
+    x-axis "Week" [Aug 31, Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30]
     y-axis "Reactions" 0 --> 20
-    line [8, 8, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15]
-  ```
-
-  </details>
-  </sub>
-
-<a name="dart-lang-language-4840-graph"></a>
-### Restrict `for (id in ...)` to local variables.
-  <sub>[dart-lang/language#4840](https://github.com/dart-lang/language/issues/4840) &mdash; 7 total reactions, 7 recent reactions</sub><br />
-  <sub>
-  <details>
-  <summary>Graph...</summary>
-
-  ```mermaid
-  xychart-beta
-    x-axis "Week" [Aug 31, Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23]
-    y-axis "Reactions" 0 --> 20
-    line [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 5, 6, 7]
+    line [8, 8, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15]
   ```
 
   </details>
@@ -646,9 +629,26 @@ Disable promotion of enclosing mutable local variables in closures [dart-lang/la
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Aug 31, Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23]
+    x-axis "Week" [Aug 31, Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30]
     y-axis "Reactions" 0 --> 20
-    line [0, 0, 0, 0, 0, 0, 7, 7, 7, 7, 7, 7, 7]
+    line [0, 0, 0, 0, 0, 0, 7, 7, 7, 7, 7, 7, 7, 7]
+  ```
+
+  </details>
+  </sub>
+
+<a name="dart-lang-language-4840-graph"></a>
+### Restrict `for (id in ...)` to local variables.
+  <sub>[dart-lang/language#4840](https://github.com/dart-lang/language/issues/4840) &mdash; 7 total reactions, 7 recent reactions</sub><br />
+  <sub>
+  <details>
+  <summary>Graph...</summary>
+
+  ```mermaid
+  xychart-beta
+    x-axis "Week" [Aug 31, Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30]
+    y-axis "Reactions" 0 --> 20
+    line [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 5, 6, 7, 7]
   ```
 
   </details>
@@ -663,9 +663,9 @@ Disable promotion of enclosing mutable local variables in closures [dart-lang/la
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Aug 31, Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23]
+    x-axis "Week" [Aug 31, Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30]
     y-axis "Reactions"
-    line [25, 25, 25, 25, 25, 25, 25, 25, 25, 27, 27, 31, 31]
+    line [25, 25, 25, 25, 25, 25, 25, 25, 25, 27, 27, 31, 31, 31]
   ```
 
   </details>
@@ -680,9 +680,9 @@ Disable promotion of enclosing mutable local variables in closures [dart-lang/la
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Aug 31, Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23]
+    x-axis "Week" [Aug 31, Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30]
     y-axis "Reactions"
-    line [21, 21, 21, 22, 23, 24, 24, 24, 24, 25, 26, 27, 27]
+    line [21, 21, 21, 22, 23, 24, 24, 24, 24, 25, 26, 27, 27, 27]
   ```
 
   </details>
@@ -697,9 +697,9 @@ Disable promotion of enclosing mutable local variables in closures [dart-lang/la
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Aug 31, Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23]
+    x-axis "Week" [Aug 31, Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30]
     y-axis "Reactions" 0 --> 20
-    line [6, 6, 8, 8, 10, 10, 10, 10, 11, 11, 11, 12, 12]
+    line [6, 6, 8, 8, 10, 10, 10, 10, 11, 11, 11, 12, 12, 12]
   ```
 
   </details>
@@ -714,9 +714,9 @@ Disable promotion of enclosing mutable local variables in closures [dart-lang/la
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Aug 31, Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23]
+    x-axis "Week" [Aug 31, Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30]
     y-axis "Reactions" 0 --> 20
-    line [0, 0, 0, 0, 0, 3, 3, 3, 5, 6, 6, 6, 6]
+    line [0, 0, 0, 0, 0, 3, 3, 3, 5, 6, 6, 6, 6, 6]
   ```
 
   </details>
@@ -731,9 +731,9 @@ Disable promotion of enclosing mutable local variables in closures [dart-lang/la
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Aug 31, Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23]
+    x-axis "Week" [Aug 31, Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30]
     y-axis "Reactions"
-    line [90, 90, 90, 90, 94, 94, 94, 94, 94, 94, 94, 94, 95]
+    line [90, 90, 90, 90, 94, 94, 94, 94, 94, 94, 94, 94, 95, 95]
   ```
 
   </details>
@@ -748,9 +748,9 @@ Disable promotion of enclosing mutable local variables in closures [dart-lang/la
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Aug 31, Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23]
+    x-axis "Week" [Aug 31, Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30]
     y-axis "Reactions"
-    line [80, 80, 84, 84, 85, 85, 85, 85, 85, 85, 85, 85, 85]
+    line [80, 80, 84, 84, 85, 85, 85, 85, 85, 85, 85, 85, 85, 85]
   ```
 
   </details>
@@ -765,9 +765,9 @@ Disable promotion of enclosing mutable local variables in closures [dart-lang/la
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Aug 31, Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23]
+    x-axis "Week" [Aug 31, Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30]
     y-axis "Reactions"
-    line [41, 41, 41, 42, 42, 42, 42, 42, 42, 42, 43, 43, 45]
+    line [41, 41, 41, 42, 42, 42, 42, 42, 42, 42, 43, 43, 45, 45]
   ```
 
   </details>
@@ -782,9 +782,9 @@ Disable promotion of enclosing mutable local variables in closures [dart-lang/la
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Aug 31, Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23]
+    x-axis "Week" [Aug 31, Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30]
     y-axis "Reactions"
-    line [18, 20, 22, 22, 22, 22, 22, 22, 22, 23, 23, 23, 23]
+    line [18, 20, 22, 22, 22, 22, 22, 22, 22, 23, 23, 23, 23, 23]
   ```
 
   </details>
@@ -799,9 +799,9 @@ Disable promotion of enclosing mutable local variables in closures [dart-lang/la
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Aug 31, Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23]
+    x-axis "Week" [Aug 31, Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30]
     y-axis "Reactions"
-    line [0, 18, 18, 18, 18, 19, 21, 21, 21, 21, 22, 22, 23]
+    line [0, 18, 18, 18, 18, 19, 21, 21, 21, 21, 22, 22, 23, 23]
   ```
 
   </details>
@@ -816,9 +816,9 @@ Disable promotion of enclosing mutable local variables in closures [dart-lang/la
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Aug 31, Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23]
+    x-axis "Week" [Aug 31, Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30]
     y-axis "Reactions" 0 --> 20
-    line [5, 6, 7, 7, 8, 8, 8, 8, 8, 8, 8, 8, 8]
+    line [5, 6, 7, 7, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8]
   ```
 
   </details>
