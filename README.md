@@ -2,7 +2,7 @@
 
 ## Trending issues
 
-Issues that received the most reactions from 2026-09-07 to 2026-12-05.
+Issues that received the most reactions from 2026-09-07 to 2026-12-06.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -19,7 +19,7 @@ investigate ways to run AOT compiled code on Graphene OS when DCL is restricted 
 An invariant core library [dart-lang/language#4785](https://github.com/dart-lang/language/issues/4785) | 8 | [8](#dart-lang-language-4785-graph)
 Support multiple windows for desktop shells [flutter/flutter#30701](https://github.com/flutter/flutter/issues/30701) | 729 | [7](#flutter-flutter-30701-graph)
 `async*` methods should start synchronously when their streams are listened to. [dart-lang/language#1759](https://github.com/dart-lang/language/issues/1759) | 15 | [7](#dart-lang-language-1759-graph)
-Find references/rename miss implicit uses of a `call` method [dart-lang/sdk#64619](https://github.com/dart-lang/sdk/issues/64619) | 7 | [7](#dart-lang-sdk-64619-graph)
+[analysis_server_plugin] Extremely slow [dart-lang/sdk#63292](https://github.com/dart-lang/sdk/issues/63292) | 13 | [7](#dart-lang-sdk-63292-graph)
 Restrict `for (id in ...)` to local variables. [dart-lang/language#4840](https://github.com/dart-lang/language/issues/4840) | 7 | [7](#dart-lang-language-4840-graph)
 
 ## Trending issues by team
@@ -28,7 +28,7 @@ Restrict `for (id in ...)` to local variables. [dart-lang/language#4840](https:/
 
 #### Framework
 
-`team-framework` issues that received the most reactions from 2026-09-07 to 2026-12-05.
+`team-framework` issues that received the most reactions from 2026-09-07 to 2026-12-06.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -50,7 +50,7 @@ Flutter clipboard should support images [flutter/flutter#32045](https://github.c
 
 #### Design
 
-`team-design` issues that received the most reactions from 2026-09-07 to 2026-12-05.
+`team-design` issues that received the most reactions from 2026-09-07 to 2026-12-06.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -68,17 +68,17 @@ SliverAppBar flexibleSpace with height depending on children [flutter/flutter#18
 Add Dropdown support to `FilterChip` [flutter/flutter#108683](https://github.com/flutter/flutter/issues/108683) | 48 | 1
 Support for M3 Docked `DatePicker` [flutter/flutter#114088](https://github.com/flutter/flutter/issues/114088) | 32 | 1
 Investigate adaptive width and alignment properties for SnackBar [flutter/flutter#113039](https://github.com/flutter/flutter/issues/113039) | 20 | 1
-[Proposal] Align prefixIcon with input text [flutter/flutter#91174](https://github.com/flutter/flutter/issues/91174) | 18 | 1
+`suffixIcon/prefixIcon` alignment in an growing multiline TextField [flutter/flutter#95920](https://github.com/flutter/flutter/issues/95920) | 18 | 1
 
 #### Cupertino
 
-`f: cupertino` issues that received the most reactions from 2026-09-07 to 2026-12-05.
+`f: cupertino` issues that received the most reactions from 2026-09-07 to 2026-12-06.
 Issue | Total reactions | Recent reactions
 -- | -- | --
 
 #### Text input
 
-`team-text-input` and `a: text input` issues that received the most reactions from 2026-09-07 to 2026-12-05.
+`team-text-input` and `a: text input` issues that received the most reactions from 2026-09-07 to 2026-12-06.
 Issue | Total reactions | Recent reactions
 -- | -- | --
 Spellcheck on Flutter Web [flutter/flutter#40682](https://github.com/flutter/flutter/issues/40682) | 96 | [6](#flutter-flutter-40682-graph)
@@ -90,8 +90,8 @@ Semi-transparent keyboard on iOS 26 reveals widgets that do not draw under it [f
 TextField with lots of text can hang app [flutter/flutter#90063](https://github.com/flutter/flutter/issues/90063) | 34 | 1
 Image Keyboard for other platforms [flutter/flutter#132577](https://github.com/flutter/flutter/issues/132577) | 20 | 1
 Allow custom spacing between helperText, errorText and border on InputDecoration [flutter/flutter#68117](https://github.com/flutter/flutter/issues/68117) | 19 | 1
-[Proposal] Align prefixIcon with input text [flutter/flutter#91174](https://github.com/flutter/flutter/issues/91174) | 18 | 1
 `suffixIcon/prefixIcon` alignment in an growing multiline TextField [flutter/flutter#95920](https://github.com/flutter/flutter/issues/95920) | 18 | 1
+[Proposal] Align prefixIcon with input text [flutter/flutter#91174](https://github.com/flutter/flutter/issues/91174) | 18 | 1
 TextField TextInputType "name" overrides TextCapitalization "words" [flutter/flutter#67282](https://github.com/flutter/flutter/issues/67282) | 16 | 1
 Add a way to detect keyboard language [flutter/flutter#25841](https://github.com/flutter/flutter/issues/25841) | 183 | 0
 Ability to change the keyboard language programmatically [flutter/flutter#99606](https://github.com/flutter/flutter/issues/99606) | 135 | 0
@@ -99,7 +99,7 @@ Ability to change the keyboard language programmatically [flutter/flutter#99606]
 
 #### Accessibility
 
-`team-accessibility` issues that received the most reactions from 2026-09-07 to 2026-12-05.
+`team-accessibility` issues that received the most reactions from 2026-09-07 to 2026-12-06.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -108,14 +108,14 @@ Accessibility Focus jumps to Scaffold's AppBar while trying to swipe down or up 
 
 #### go_router
 
-`team-go_router` issues that received the most reactions from 2026-09-07 to 2026-12-05.
+`team-go_router` issues that received the most reactions from 2026-09-07 to 2026-12-06.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
 
 ### Tool
 
-`team-tool` issues that received the most reactions from 2026-09-07 to 2026-12-05.
+`team-tool` issues that received the most reactions from 2026-09-07 to 2026-12-06.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -137,7 +137,7 @@ Enable hot restart on profile mode [flutter/flutter#37987](https://github.com/fl
 
 ### Engine
 
-`team-engine` issues that received the most reactions from 2026-09-07 to 2026-12-05.
+`team-engine` issues that received the most reactions from 2026-09-07 to 2026-12-06.
 Issue | Total reactions | Recent reactions
 -- | -- | --
 [Impeller] Implement Wide Gamut colors for Vulkan [flutter/flutter#127852](https://github.com/flutter/flutter/issues/127852) | 122 | [48](#flutter-flutter-127852-graph)
@@ -160,7 +160,7 @@ Apple CarPlay / Android Auto support? [flutter/flutter#26801](https://github.com
 
 #### iOS
 
-`team-ios` issues that received the most reactions from 2026-09-07 to 2026-12-05.
+`team-ios` issues that received the most reactions from 2026-09-07 to 2026-12-06.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -182,7 +182,7 @@ Flutter can receive touches even when hidden behind another native ViewControlle
 
 #### Android
 
-`team-android` issues that received the most reactions from 2026-09-07 to 2026-12-05.
+`team-android` issues that received the most reactions from 2026-09-07 to 2026-12-06.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -204,7 +204,7 @@ Possibility to give Widgets a name in the view hierarchy (so the Play Store "Pre
 
 #### Web
 
-`team-web` issues that received the most reactions from 2026-09-07 to 2026-12-05.
+`team-web` issues that received the most reactions from 2026-09-07 to 2026-12-06.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -219,14 +219,14 @@ Support Firefox as a browser in flutter run [flutter/flutter#55324](https://gith
  main.dart.js is too large [flutter/flutter#46589](https://github.com/flutter/flutter/issues/46589) | 176 | 1
 Finished with error: Failed to establish connection with the application instance in Chrome. [flutter/flutter#49482](https://github.com/flutter/flutter/issues/49482) | 56 | 1
 Support Microsoft Edge on Mac and Linux in flutter run [flutter/flutter#78153](https://github.com/flutter/flutter/issues/78153) | 30 | 1
-[web] Allow dynamic loading of font assets from `pubspec.yaml` [flutter/flutter#122282](https://github.com/flutter/flutter/issues/122282) | 27 | 1
 [Web]: Proposal to Stop downloading google font roboto when the app uses global custom font [flutter/flutter#136118](https://github.com/flutter/flutter/issues/136118) | 27 | 1
+[web] Allow dynamic loading of font assets from `pubspec.yaml` [flutter/flutter#122282](https://github.com/flutter/flutter/issues/122282) | 27 | 1
 Allow specifying --user-data-dir for chrome launch [flutter/flutter#47872](https://github.com/flutter/flutter/issues/47872) | 16 | 1
 [web] Optimize network requests on page load [flutter/flutter#118115](https://github.com/flutter/flutter/issues/118115) | 15 | 1
 
 #### Desktop
 
-`team-windows`, `team-macos`, and `team-linux` issues that received the most reactions from 2026-09-07 to 2026-12-05.
+`team-windows`, `team-macos`, and `team-linux` issues that received the most reactions from 2026-09-07 to 2026-12-06.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -248,7 +248,7 @@ App freezes when GPU is disabled while the app is running [flutter/flutter#12419
 
 ### Ecosystem
 
-`team-ecosystem` issues that received the most reactions from 2026-09-07 to 2026-12-05.
+`team-ecosystem` issues that received the most reactions from 2026-09-07 to 2026-12-06.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -263,36 +263,36 @@ Support Firefox as a browser in flutter run [flutter/flutter#55324](https://gith
  main.dart.js is too large [flutter/flutter#46589](https://github.com/flutter/flutter/issues/46589) | 176 | 1
 Finished with error: Failed to establish connection with the application instance in Chrome. [flutter/flutter#49482](https://github.com/flutter/flutter/issues/49482) | 56 | 1
 Support Microsoft Edge on Mac and Linux in flutter run [flutter/flutter#78153](https://github.com/flutter/flutter/issues/78153) | 30 | 1
-[web] Allow dynamic loading of font assets from `pubspec.yaml` [flutter/flutter#122282](https://github.com/flutter/flutter/issues/122282) | 27 | 1
 [Web]: Proposal to Stop downloading google font roboto when the app uses global custom font [flutter/flutter#136118](https://github.com/flutter/flutter/issues/136118) | 27 | 1
+[web] Allow dynamic loading of font assets from `pubspec.yaml` [flutter/flutter#122282](https://github.com/flutter/flutter/issues/122282) | 27 | 1
 Allow specifying --user-data-dir for chrome launch [flutter/flutter#47872](https://github.com/flutter/flutter/issues/47872) | 16 | 1
 [web] Optimize network requests on page load [flutter/flutter#118115](https://github.com/flutter/flutter/issues/118115) | 15 | 1
 
 ### Dart SDK
 
-`dart-lang/sdk` issues that received the most reactions from 2026-09-07 to 2026-12-05.
+`dart-lang/sdk` issues that received the most reactions from 2026-09-07 to 2026-12-06.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
 Find references/rename ignore declarations in a non-default conditional import/export variant [dart-lang/sdk#64617](https://github.com/dart-lang/sdk/issues/64617) | 11 | [11](#dart-lang-sdk-64617-graph)
 investigate ways to run AOT compiled code on Graphene OS when DCL is restricted [dart-lang/sdk#64137](https://github.com/dart-lang/sdk/issues/64137) | 15 | [10](#dart-lang-sdk-64137-graph)
+[analysis_server_plugin] Extremely slow [dart-lang/sdk#63292](https://github.com/dart-lang/sdk/issues/63292) | 13 | [7](#dart-lang-sdk-63292-graph)
 Find references/rename miss implicit uses of a `call` method [dart-lang/sdk#64619](https://github.com/dart-lang/sdk/issues/64619) | 7 | [7](#dart-lang-sdk-64619-graph)
 `dart fix` should apply fixes from plugins [dart-lang/sdk#61822](https://github.com/dart-lang/sdk/issues/61822) | 31 | [6](#dart-lang-sdk-61822-graph)
 SIMD tracking issue. [dart-lang/sdk#64170](https://github.com/dart-lang/sdk/issues/64170) | 28 | [6](#dart-lang-sdk-64170-graph)
-[analysis_server_plugin] Extremely slow [dart-lang/sdk#63292](https://github.com/dart-lang/sdk/issues/63292) | 12 | [6](#dart-lang-sdk-63292-graph)
 [Dot shorthands] A new lint and fix to prefer dot shorthands [dart-lang/sdk#61957](https://github.com/dart-lang/sdk/issues/61957) | 85 | [5](#dart-lang-sdk-61957-graph)
 ☂️ Development modular AOT compiler targeting iOS/arm64 [dart-lang/sdk#61635](https://github.com/dart-lang/sdk/issues/61635) | 23 | [5](#dart-lang-sdk-61635-graph)
 Manage the `dart.` namespace of the compilation environment. [dart-lang/sdk#54785](https://github.com/dart-lang/sdk/issues/54785) | 20 | 4
 [hook] `hook/generate.dart` 🪝 [dart-lang/sdk#56512](https://github.com/dart-lang/sdk/issues/56512) | 15 | 4
 Enable post quantum (hybrid) TLS key exchange in `dart:io` (X25519MLKEM768) [dart-lang/sdk#63670](https://github.com/dart-lang/sdk/issues/63670) | 7 | 4
+Use a real/persistent ByteStore in analyzer plugins [dart-lang/sdk#64202](https://github.com/dart-lang/sdk/issues/64202) | 7 | 4
 dart:mirrors deprecation and discontinuation [dart-lang/sdk#44489](https://github.com/dart-lang/sdk/issues/44489) | 74 | 3
 Add support for Certificate Transparency [dart-lang/sdk#43352](https://github.com/dart-lang/sdk/issues/43352) | 31 | 3
-HttpClient should honor user-installed certificates on Android [dart-lang/sdk#50435](https://github.com/dart-lang/sdk/issues/50435) | 11 | 3
 Disabled CA certificates on android are trusted by Dart [dart-lang/sdk#48056](https://github.com/dart-lang/sdk/issues/48056) | 11 | 3
 
 ### Dart language
 
-`dart-lang/language` issues that received the most reactions from 2026-09-07 to 2026-12-05.
+`dart-lang/language` issues that received the most reactions from 2026-09-07 to 2026-12-06.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -535,9 +535,9 @@ Augmentations [dart-lang/language#4154](https://github.com/dart-lang/language/is
   </details>
   </sub>
 
-<a name="dart-lang-sdk-64619-graph"></a>
-### Find references/rename miss implicit uses of a `call` method
-  <sub>[dart-lang/sdk#64619](https://github.com/dart-lang/sdk/issues/64619) &mdash; 7 total reactions, 7 recent reactions</sub><br />
+<a name="dart-lang-sdk-63292-graph"></a>
+### [analysis_server_plugin] Extremely slow
+  <sub>[dart-lang/sdk#63292](https://github.com/dart-lang/sdk/issues/63292) &mdash; 13 total reactions, 7 recent reactions</sub><br />
   <sub>
   <details>
   <summary>Graph...</summary>
@@ -546,7 +546,7 @@ Augmentations [dart-lang/language#4154](https://github.com/dart-lang/language/is
   xychart-beta
     x-axis "Week" [Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30]
     y-axis "Reactions" 0 --> 20
-    line [0, 0, 0, 0, 0, 7, 7, 7, 7, 7, 7, 7, 7]
+    line [6, 8, 8, 10, 10, 10, 10, 11, 11, 11, 12, 12, 13]
   ```
 
   </details>
@@ -564,6 +564,23 @@ Augmentations [dart-lang/language#4154](https://github.com/dart-lang/language/is
     x-axis "Week" [Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30]
     y-axis "Reactions" 0 --> 20
     line [0, 0, 0, 0, 0, 0, 0, 0, 0, 5, 6, 7, 7]
+  ```
+
+  </details>
+  </sub>
+
+<a name="dart-lang-sdk-64619-graph"></a>
+### Find references/rename miss implicit uses of a `call` method
+  <sub>[dart-lang/sdk#64619](https://github.com/dart-lang/sdk/issues/64619) &mdash; 7 total reactions, 7 recent reactions</sub><br />
+  <sub>
+  <details>
+  <summary>Graph...</summary>
+
+  ```mermaid
+  xychart-beta
+    x-axis "Week" [Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30]
+    y-axis "Reactions" 0 --> 20
+    line [0, 0, 0, 0, 0, 7, 7, 7, 7, 7, 7, 7, 7]
   ```
 
   </details>
@@ -632,23 +649,6 @@ Augmentations [dart-lang/language#4154](https://github.com/dart-lang/language/is
     x-axis "Week" [Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30]
     y-axis "Reactions"
     line [21, 21, 22, 23, 24, 24, 24, 24, 25, 26, 27, 27, 27]
-  ```
-
-  </details>
-  </sub>
-
-<a name="dart-lang-sdk-63292-graph"></a>
-### [analysis_server_plugin] Extremely slow
-  <sub>[dart-lang/sdk#63292](https://github.com/dart-lang/sdk/issues/63292) &mdash; 12 total reactions, 6 recent reactions</sub><br />
-  <sub>
-  <details>
-  <summary>Graph...</summary>
-
-  ```mermaid
-  xychart-beta
-    x-axis "Week" [Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30]
-    y-axis "Reactions" 0 --> 20
-    line [6, 8, 8, 10, 10, 10, 10, 11, 11, 11, 12, 12, 12]
   ```
 
   </details>
