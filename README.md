@@ -2,25 +2,25 @@
 
 ## Trending issues
 
-Issues that received the most reactions from 2026-09-07 to 2026-12-06.
+Issues that received the most reactions from 2026-09-07 to 2026-12-07.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
-[Impeller] Implement Wide Gamut colors for Vulkan [flutter/flutter#127852](https://github.com/flutter/flutter/issues/127852) | 122 | [48](#flutter-flutter-127852-graph)
+[Impeller] Implement Wide Gamut colors for Vulkan [flutter/flutter#127852](https://github.com/flutter/flutter/issues/127852) | 125 | [51](#flutter-flutter-127852-graph)
 [iPhone Duo] Proposal: populate MediaQuery.displayFeatures on iOS for iPhone Duo (foldable) [flutter/flutter#192515](https://github.com/flutter/flutter/issues/192515) | 26 | [26](#flutter-flutter-192515-graph)
 ☂️ Bring Material 3 Expressive to Flutter [flutter/flutter#168813](https://github.com/flutter/flutter/issues/168813) | 834 | [19](#flutter-flutter-168813-graph)
 Support for iOS 26 “Liquid Glass” Design in Cupertino Widgets [flutter/flutter#170310](https://github.com/flutter/flutter/issues/170310) | 733 | [16](#flutter-flutter-170310-graph)
 [wimp] Impeller for web ☂️  [flutter/flutter#174980](https://github.com/flutter/flutter/issues/174980) | 67 | [14](#flutter-flutter-174980-graph)
 Ctrl+F support, finding text on a page (even when scrolled off screen) [flutter/flutter#65504](https://github.com/flutter/flutter/issues/65504) | 281 | [11](#flutter-flutter-65504-graph)
 Find references/rename ignore declarations in a non-default conditional import/export variant [dart-lang/sdk#64617](https://github.com/dart-lang/sdk/issues/64617) | 11 | [11](#dart-lang-sdk-64617-graph)
-[webview_flutter_wkwebview] iOS Crash when PlatformView is deallocated during `UIApplication` termination  [flutter/flutter#168535](https://github.com/flutter/flutter/issues/168535) | 44 | [10](#flutter-flutter-168535-graph)
 investigate ways to run AOT compiled code on Graphene OS when DCL is restricted [dart-lang/sdk#64137](https://github.com/dart-lang/sdk/issues/64137) | 15 | [10](#dart-lang-sdk-64137-graph)
 [tools] FlutterGeneratedPluginSwiftPackage deployment target not bumped during `flutter pub get` [flutter/flutter#186804](https://github.com/flutter/flutter/issues/186804) | 35 | [9](#flutter-flutter-186804-graph)
 An invariant core library [dart-lang/language#4785](https://github.com/dart-lang/language/issues/4785) | 8 | [8](#dart-lang-language-4785-graph)
 Support multiple windows for desktop shells [flutter/flutter#30701](https://github.com/flutter/flutter/issues/30701) | 729 | [7](#flutter-flutter-30701-graph)
+Implement PlatformView support on Windows [flutter/flutter#31713](https://github.com/flutter/flutter/issues/31713) | 501 | [7](#flutter-flutter-31713-graph)
+Password manager autofill does not work on web [flutter/flutter#174773](https://github.com/flutter/flutter/issues/174773) | 28 | [7](#flutter-flutter-174773-graph)
 `async*` methods should start synchronously when their streams are listened to. [dart-lang/language#1759](https://github.com/dart-lang/language/issues/1759) | 15 | [7](#dart-lang-language-1759-graph)
 [analysis_server_plugin] Extremely slow [dart-lang/sdk#63292](https://github.com/dart-lang/sdk/issues/63292) | 13 | [7](#dart-lang-sdk-63292-graph)
-Restrict `for (id in ...)` to local variables. [dart-lang/language#4840](https://github.com/dart-lang/language/issues/4840) | 7 | [7](#dart-lang-language-4840-graph)
 
 ## Trending issues by team
 
@@ -28,7 +28,7 @@ Restrict `for (id in ...)` to local variables. [dart-lang/language#4840](https:/
 
 #### Framework
 
-`team-framework` issues that received the most reactions from 2026-09-07 to 2026-12-06.
+`team-framework` issues that received the most reactions from 2026-09-07 to 2026-12-07.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -50,7 +50,7 @@ Flutter clipboard should support images [flutter/flutter#32045](https://github.c
 
 #### Design
 
-`team-design` issues that received the most reactions from 2026-09-07 to 2026-12-06.
+`team-design` issues that received the most reactions from 2026-09-07 to 2026-12-07.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -58,11 +58,11 @@ Issue | Total reactions | Recent reactions
 Support for iOS 26 “Liquid Glass” Design in Cupertino Widgets [flutter/flutter#170310](https://github.com/flutter/flutter/issues/170310) | 733 | [16](#flutter-flutter-170310-graph)
 Support Material Symbols  [flutter/flutter#102560](https://github.com/flutter/flutter/issues/102560) | 163 | 3
 Ability to use TimePicker outside a dialog [flutter/flutter#76053](https://github.com/flutter/flutter/issues/76053) | 37 | 3
+[packages] Migrate packages to material_ui and cupertino_ui [flutter/flutter#191322](https://github.com/flutter/flutter/issues/191322) | 20 | 3
 ☂️ Move the material and cupertino packages outside of Flutter [flutter/flutter#101479](https://github.com/flutter/flutter/issues/101479) | 1022 | 2
 Bug with font weight when using GoogleFonts.xxxTextTheme? [flutter/flutter#174576](https://github.com/flutter/flutter/issues/174576) | 116 | 2
 Can't swipe to dismiss scrollable Bottom Sheet [flutter/flutter#36283](https://github.com/flutter/flutter/issues/36283) | 98 | 2
 Semi-transparent keyboard on iOS 26 reveals widgets that do not draw under it [flutter/flutter#179482](https://github.com/flutter/flutter/issues/179482) | 21 | 2
-[packages] Migrate packages to material_ui and cupertino_ui [flutter/flutter#191322](https://github.com/flutter/flutter/issues/191322) | 19 | 2
 SliverAppBar flexibleSpace with height depending on children [flutter/flutter#18345](https://github.com/flutter/flutter/issues/18345) | 277 | 1
 [proposal] Provide a way to close a specific dialog [flutter/flutter#62960](https://github.com/flutter/flutter/issues/62960) | 121 | 1
 Add Dropdown support to `FilterChip` [flutter/flutter#108683](https://github.com/flutter/flutter/issues/108683) | 48 | 1
@@ -72,17 +72,17 @@ Investigate adaptive width and alignment properties for SnackBar [flutter/flutte
 
 #### Cupertino
 
-`f: cupertino` issues that received the most reactions from 2026-09-07 to 2026-12-06.
+`f: cupertino` issues that received the most reactions from 2026-09-07 to 2026-12-07.
 Issue | Total reactions | Recent reactions
 -- | -- | --
 
 #### Text input
 
-`team-text-input` and `a: text input` issues that received the most reactions from 2026-09-07 to 2026-12-06.
+`team-text-input` and `a: text input` issues that received the most reactions from 2026-09-07 to 2026-12-07.
 Issue | Total reactions | Recent reactions
 -- | -- | --
+Password manager autofill does not work on web [flutter/flutter#174773](https://github.com/flutter/flutter/issues/174773) | 28 | [7](#flutter-flutter-174773-graph)
 Spellcheck on Flutter Web [flutter/flutter#40682](https://github.com/flutter/flutter/issues/40682) | 96 | [6](#flutter-flutter-40682-graph)
-Password manager autofill does not work on web [flutter/flutter#174773](https://github.com/flutter/flutter/issues/174773) | 27 | [6](#flutter-flutter-174773-graph)
 Flutter should be able to interact with host clipboard for rich content [flutter/flutter#23603](https://github.com/flutter/flutter/issues/23603) | 129 | 2
 Let iOS keyboard dismissal synchronize with scroll [flutter/flutter#57609](https://github.com/flutter/flutter/issues/57609) | 125 | 2
 Semi-transparent keyboard on iOS 26 reveals widgets that do not draw under it [flutter/flutter#179482](https://github.com/flutter/flutter/issues/179482) | 21 | 2
@@ -99,23 +99,22 @@ Ability to change the keyboard language programmatically [flutter/flutter#99606]
 
 #### Accessibility
 
-`team-accessibility` issues that received the most reactions from 2026-09-07 to 2026-12-06.
+`team-accessibility` issues that received the most reactions from 2026-09-07 to 2026-12-07.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
-Accessibility Focus jumps to Scaffold's AppBar while trying to swipe down or up in a listview [flutter/flutter#98572](https://github.com/flutter/flutter/issues/98572) | 64 | 0
 [google_maps_flutter] In Google Maps Flutter, markers are not recognized by accessibility tools when running on an Android Emulator with a Google APIs image. [flutter/flutter#163392](https://github.com/flutter/flutter/issues/163392) | 13 | 0
 
 #### go_router
 
-`team-go_router` issues that received the most reactions from 2026-09-07 to 2026-12-06.
+`team-go_router` issues that received the most reactions from 2026-09-07 to 2026-12-07.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
 
 ### Tool
 
-`team-tool` issues that received the most reactions from 2026-09-07 to 2026-12-06.
+`team-tool` issues that received the most reactions from 2026-09-07 to 2026-12-07.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -137,10 +136,10 @@ Enable hot restart on profile mode [flutter/flutter#37987](https://github.com/fl
 
 ### Engine
 
-`team-engine` issues that received the most reactions from 2026-09-07 to 2026-12-06.
+`team-engine` issues that received the most reactions from 2026-09-07 to 2026-12-07.
 Issue | Total reactions | Recent reactions
 -- | -- | --
-[Impeller] Implement Wide Gamut colors for Vulkan [flutter/flutter#127852](https://github.com/flutter/flutter/issues/127852) | 122 | [48](#flutter-flutter-127852-graph)
+[Impeller] Implement Wide Gamut colors for Vulkan [flutter/flutter#127852](https://github.com/flutter/flutter/issues/127852) | 125 | [51](#flutter-flutter-127852-graph)
 [wimp] Impeller for web ☂️  [flutter/flutter#174980](https://github.com/flutter/flutter/issues/174980) | 67 | [14](#flutter-flutter-174980-graph)
 AVIF codec support [flutter/flutter#61229](https://github.com/flutter/flutter/issues/61229) | 264 | [5](#flutter-flutter-61229-graph)
 Roku support [flutter/flutter#37159](https://github.com/flutter/flutter/issues/37159) | 91 | 3
@@ -160,7 +159,7 @@ Apple CarPlay / Android Auto support? [flutter/flutter#26801](https://github.com
 
 #### iOS
 
-`team-ios` issues that received the most reactions from 2026-09-07 to 2026-12-06.
+`team-ios` issues that received the most reactions from 2026-09-07 to 2026-12-07.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -182,7 +181,7 @@ Flutter can receive touches even when hidden behind another native ViewControlle
 
 #### Android
 
-`team-android` issues that received the most reactions from 2026-09-07 to 2026-12-06.
+`team-android` issues that received the most reactions from 2026-09-07 to 2026-12-07.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -199,21 +198,20 @@ Firebase Test Lab Robo Test support [flutter/flutter#36681](https://github.com/f
 Can't resolve symbol io.flutter.plugin dependency [flutter/flutter#19830](https://github.com/flutter/flutter/issues/19830) | 120 | 0
 Provide background Service and WorkManager execution out of the box for Dart execution [flutter/flutter#22234](https://github.com/flutter/flutter/issues/22234) | 105 | 0
 Support making Android Wear apps [flutter/flutter#2057](https://github.com/flutter/flutter/issues/2057) | 102 | 0
-[webview_flutter] Provide callback/error for unsupported content types (e.g., PDF) [flutter/flutter#48245](https://github.com/flutter/flutter/issues/48245) | 95 | 0
 Possibility to give Widgets a name in the view hierarchy (so the Play Store "Pre-launch report" Sign-in credentials can be configured) [flutter/flutter#16921](https://github.com/flutter/flutter/issues/16921) | 95 | 0
+[webview_flutter] Provide callback/error for unsupported content types (e.g., PDF) [flutter/flutter#48245](https://github.com/flutter/flutter/issues/48245) | 95 | 0
 
 #### Web
 
-`team-web` issues that received the most reactions from 2026-09-07 to 2026-12-06.
+`team-web` issues that received the most reactions from 2026-09-07 to 2026-12-07.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
+Password manager autofill does not work on web [flutter/flutter#174773](https://github.com/flutter/flutter/issues/174773) | 28 | [7](#flutter-flutter-174773-graph)
 Spellcheck on Flutter Web [flutter/flutter#40682](https://github.com/flutter/flutter/issues/40682) | 96 | [6](#flutter-flutter-40682-graph)
-Password manager autofill does not work on web [flutter/flutter#174773](https://github.com/flutter/flutter/issues/174773) | 27 | [6](#flutter-flutter-174773-graph)
 [web] ☂️  WebParagraph (Enhanced TextMetrics API) [flutter/flutter#172561](https://github.com/flutter/flutter/issues/172561) | 168 | 4
 [web] Scroll is not recognized by the browser [flutter/flutter#69529](https://github.com/flutter/flutter/issues/69529) | 214 | 2
 [WEB] ☂️ Web Cache invalidation based on pubspec.yaml version [flutter/flutter#149031](https://github.com/flutter/flutter/issues/149031) | 117 | 2
-[Flutter-web] Control+MouseWheel should zoom the browser window [flutter/flutter#129933](https://github.com/flutter/flutter/issues/129933) | 69 | 2
 Server-side rendering for Flutter web [flutter/flutter#47600](https://github.com/flutter/flutter/issues/47600) | 664 | 1
 Support Firefox as a browser in flutter run [flutter/flutter#55324](https://github.com/flutter/flutter/issues/55324) | 234 | 1
  main.dart.js is too large [flutter/flutter#46589](https://github.com/flutter/flutter/issues/46589) | 176 | 1
@@ -223,14 +221,15 @@ Support Microsoft Edge on Mac and Linux in flutter run [flutter/flutter#78153](h
 [web] Allow dynamic loading of font assets from `pubspec.yaml` [flutter/flutter#122282](https://github.com/flutter/flutter/issues/122282) | 27 | 1
 Allow specifying --user-data-dir for chrome launch [flutter/flutter#47872](https://github.com/flutter/flutter/issues/47872) | 16 | 1
 [web] Optimize network requests on page load [flutter/flutter#118115](https://github.com/flutter/flutter/issues/118115) | 15 | 1
+Improve the indexability (SEO) of Flutter apps on the web  [flutter/flutter#46789](https://github.com/flutter/flutter/issues/46789) | 887 | 0
 
 #### Desktop
 
-`team-windows`, `team-macos`, and `team-linux` issues that received the most reactions from 2026-09-07 to 2026-12-06.
+`team-windows`, `team-macos`, and `team-linux` issues that received the most reactions from 2026-09-07 to 2026-12-07.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
-Implement PlatformView support on Windows [flutter/flutter#31713](https://github.com/flutter/flutter/issues/31713) | 499 | [5](#flutter-flutter-31713-graph)
+Implement PlatformView support on Windows [flutter/flutter#31713](https://github.com/flutter/flutter/issues/31713) | 501 | [7](#flutter-flutter-31713-graph)
 [Proposal] - Support high refresh rate (> 60) on Linux [flutter/flutter#183703](https://github.com/flutter/flutter/issues/183703) | 23 | [5](#flutter-flutter-183703-graph)
 Avoid requiring Visual Studio for Windows development [flutter/flutter#77638](https://github.com/flutter/flutter/issues/77638) | 93 | 3
 macOS: Failed to foreground app; open returned 1 on Flutter 3.35.x [flutter/flutter#176850](https://github.com/flutter/flutter/issues/176850) | 18 | 3
@@ -248,16 +247,15 @@ App freezes when GPU is disabled while the app is running [flutter/flutter#12419
 
 ### Ecosystem
 
-`team-ecosystem` issues that received the most reactions from 2026-09-07 to 2026-12-06.
+`team-ecosystem` issues that received the most reactions from 2026-09-07 to 2026-12-07.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
+Password manager autofill does not work on web [flutter/flutter#174773](https://github.com/flutter/flutter/issues/174773) | 28 | [7](#flutter-flutter-174773-graph)
 Spellcheck on Flutter Web [flutter/flutter#40682](https://github.com/flutter/flutter/issues/40682) | 96 | [6](#flutter-flutter-40682-graph)
-Password manager autofill does not work on web [flutter/flutter#174773](https://github.com/flutter/flutter/issues/174773) | 27 | [6](#flutter-flutter-174773-graph)
 [web] ☂️  WebParagraph (Enhanced TextMetrics API) [flutter/flutter#172561](https://github.com/flutter/flutter/issues/172561) | 168 | 4
 [web] Scroll is not recognized by the browser [flutter/flutter#69529](https://github.com/flutter/flutter/issues/69529) | 214 | 2
 [WEB] ☂️ Web Cache invalidation based on pubspec.yaml version [flutter/flutter#149031](https://github.com/flutter/flutter/issues/149031) | 117 | 2
-[Flutter-web] Control+MouseWheel should zoom the browser window [flutter/flutter#129933](https://github.com/flutter/flutter/issues/129933) | 69 | 2
 Server-side rendering for Flutter web [flutter/flutter#47600](https://github.com/flutter/flutter/issues/47600) | 664 | 1
 Support Firefox as a browser in flutter run [flutter/flutter#55324](https://github.com/flutter/flutter/issues/55324) | 234 | 1
  main.dart.js is too large [flutter/flutter#46589](https://github.com/flutter/flutter/issues/46589) | 176 | 1
@@ -267,10 +265,11 @@ Support Microsoft Edge on Mac and Linux in flutter run [flutter/flutter#78153](h
 [web] Allow dynamic loading of font assets from `pubspec.yaml` [flutter/flutter#122282](https://github.com/flutter/flutter/issues/122282) | 27 | 1
 Allow specifying --user-data-dir for chrome launch [flutter/flutter#47872](https://github.com/flutter/flutter/issues/47872) | 16 | 1
 [web] Optimize network requests on page load [flutter/flutter#118115](https://github.com/flutter/flutter/issues/118115) | 15 | 1
+Improve the indexability (SEO) of Flutter apps on the web  [flutter/flutter#46789](https://github.com/flutter/flutter/issues/46789) | 887 | 0
 
 ### Dart SDK
 
-`dart-lang/sdk` issues that received the most reactions from 2026-09-07 to 2026-12-06.
+`dart-lang/sdk` issues that received the most reactions from 2026-09-07 to 2026-12-07.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -282,9 +281,9 @@ Find references/rename miss implicit uses of a `call` method [dart-lang/sdk#6461
 SIMD tracking issue. [dart-lang/sdk#64170](https://github.com/dart-lang/sdk/issues/64170) | 28 | [6](#dart-lang-sdk-64170-graph)
 [Dot shorthands] A new lint and fix to prefer dot shorthands [dart-lang/sdk#61957](https://github.com/dart-lang/sdk/issues/61957) | 85 | [5](#dart-lang-sdk-61957-graph)
 ☂️ Development modular AOT compiler targeting iOS/arm64 [dart-lang/sdk#61635](https://github.com/dart-lang/sdk/issues/61635) | 23 | [5](#dart-lang-sdk-61635-graph)
+Enable post quantum (hybrid) TLS key exchange in `dart:io` (X25519MLKEM768) [dart-lang/sdk#63670](https://github.com/dart-lang/sdk/issues/63670) | 8 | [5](#dart-lang-sdk-63670-graph)
 Manage the `dart.` namespace of the compilation environment. [dart-lang/sdk#54785](https://github.com/dart-lang/sdk/issues/54785) | 20 | 4
 [hook] `hook/generate.dart` 🪝 [dart-lang/sdk#56512](https://github.com/dart-lang/sdk/issues/56512) | 15 | 4
-Enable post quantum (hybrid) TLS key exchange in `dart:io` (X25519MLKEM768) [dart-lang/sdk#63670](https://github.com/dart-lang/sdk/issues/63670) | 7 | 4
 Use a real/persistent ByteStore in analyzer plugins [dart-lang/sdk#64202](https://github.com/dart-lang/sdk/issues/64202) | 7 | 4
 dart:mirrors deprecation and discontinuation [dart-lang/sdk#44489](https://github.com/dart-lang/sdk/issues/44489) | 74 | 3
 Add support for Certificate Transparency [dart-lang/sdk#43352](https://github.com/dart-lang/sdk/issues/43352) | 31 | 3
@@ -292,7 +291,7 @@ Disabled CA certificates on android are trusted by Dart [dart-lang/sdk#48056](ht
 
 ### Dart language
 
-`dart-lang/language` issues that received the most reactions from 2026-09-07 to 2026-12-06.
+`dart-lang/language` issues that received the most reactions from 2026-09-07 to 2026-12-07.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -316,16 +315,16 @@ Augmentations [dart-lang/language#4154](https://github.com/dart-lang/language/is
 
 <a name="flutter-flutter-127852-graph"></a>
 ### [Impeller] Implement Wide Gamut colors for Vulkan
-  <sub>[flutter/flutter#127852](https://github.com/flutter/flutter/issues/127852) &mdash; 122 total reactions, 48 recent reactions</sub><br />
+  <sub>[flutter/flutter#127852](https://github.com/flutter/flutter/issues/127852) &mdash; 125 total reactions, 51 recent reactions</sub><br />
   <sub>
   <details>
   <summary>Graph...</summary>
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30]
+    x-axis "Week" [Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7]
     y-axis "Reactions"
-    line [74, 74, 74, 74, 77, 86, 90, 99, 103, 110, 113, 120, 122]
+    line [74, 74, 74, 74, 77, 86, 90, 99, 103, 110, 113, 120, 122, 125]
   ```
 
   </details>
@@ -340,9 +339,9 @@ Augmentations [dart-lang/language#4154](https://github.com/dart-lang/language/is
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30]
+    x-axis "Week" [Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7]
     y-axis "Reactions"
-    line [0, 19, 20, 20, 20, 20, 22, 22, 23, 23, 23, 23, 26]
+    line [0, 19, 20, 20, 20, 20, 22, 22, 23, 23, 23, 23, 26, 26]
   ```
 
   </details>
@@ -357,9 +356,9 @@ Augmentations [dart-lang/language#4154](https://github.com/dart-lang/language/is
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30]
+    x-axis "Week" [Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7]
     y-axis "Reactions"
-    line [817, 819, 819, 819, 821, 822, 823, 824, 825, 829, 831, 831, 834]
+    line [817, 819, 819, 819, 821, 822, 823, 824, 825, 829, 831, 831, 834, 834]
   ```
 
   </details>
@@ -374,9 +373,9 @@ Augmentations [dart-lang/language#4154](https://github.com/dart-lang/language/is
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30]
+    x-axis "Week" [Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7]
     y-axis "Reactions"
-    line [719, 724, 724, 726, 726, 727, 727, 728, 730, 733, 733, 732, 733]
+    line [719, 724, 724, 726, 726, 727, 727, 728, 730, 733, 733, 732, 733, 733]
   ```
 
   </details>
@@ -391,9 +390,9 @@ Augmentations [dart-lang/language#4154](https://github.com/dart-lang/language/is
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30]
+    x-axis "Week" [Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7]
     y-axis "Reactions"
-    line [53, 55, 55, 57, 58, 59, 63, 63, 63, 63, 63, 64, 67]
+    line [53, 55, 55, 57, 58, 59, 63, 63, 63, 63, 63, 64, 67, 67]
   ```
 
   </details>
@@ -408,9 +407,9 @@ Augmentations [dart-lang/language#4154](https://github.com/dart-lang/language/is
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30]
+    x-axis "Week" [Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7]
     y-axis "Reactions"
-    line [270, 270, 273, 273, 274, 274, 274, 275, 276, 278, 278, 280, 281]
+    line [270, 270, 273, 273, 274, 274, 274, 275, 276, 278, 278, 280, 281, 281]
   ```
 
   </details>
@@ -425,26 +424,9 @@ Augmentations [dart-lang/language#4154](https://github.com/dart-lang/language/is
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30]
+    x-axis "Week" [Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7]
     y-axis "Reactions" 0 --> 20
-    line [0, 0, 0, 0, 0, 10, 11, 11, 11, 11, 11, 11, 11]
-  ```
-
-  </details>
-  </sub>
-
-<a name="flutter-flutter-168535-graph"></a>
-### [webview_flutter_wkwebview] iOS Crash when PlatformView is deallocated during `UIApplication` termination 
-  <sub>[flutter/flutter#168535](https://github.com/flutter/flutter/issues/168535) &mdash; 44 total reactions, 10 recent reactions</sub><br />
-  <sub>
-  <details>
-  <summary>Graph...</summary>
-
-  ```mermaid
-  xychart-beta
-    x-axis "Week" [Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30]
-    y-axis "Reactions"
-    line [34, 34, 36, 36, 36, 37, 37, 37, 43, 44, 44, 44, 44]
+    line [0, 0, 0, 0, 0, 10, 11, 11, 11, 11, 11, 11, 11, 11]
   ```
 
   </details>
@@ -459,9 +441,9 @@ Augmentations [dart-lang/language#4154](https://github.com/dart-lang/language/is
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30]
+    x-axis "Week" [Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7]
     y-axis "Reactions" 0 --> 20
-    line [0, 0, 0, 0, 0, 0, 5, 13, 13, 13, 15, 15, 15]
+    line [0, 0, 0, 0, 0, 0, 5, 13, 13, 13, 15, 15, 15, 15]
   ```
 
   </details>
@@ -476,9 +458,9 @@ Augmentations [dart-lang/language#4154](https://github.com/dart-lang/language/is
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30]
+    x-axis "Week" [Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7]
     y-axis "Reactions"
-    line [26, 26, 28, 32, 34, 34, 34, 35, 35, 35, 35, 35, 35]
+    line [26, 26, 28, 32, 34, 34, 34, 35, 35, 35, 35, 35, 35, 35]
   ```
 
   </details>
@@ -493,9 +475,9 @@ Augmentations [dart-lang/language#4154](https://github.com/dart-lang/language/is
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30]
+    x-axis "Week" [Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7]
     y-axis "Reactions" 0 --> 20
-    line [0, 0, 0, 3, 8, 8, 8, 8, 8, 8, 8, 8, 8]
+    line [0, 0, 0, 3, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8]
   ```
 
   </details>
@@ -510,9 +492,43 @@ Augmentations [dart-lang/language#4154](https://github.com/dart-lang/language/is
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30]
+    x-axis "Week" [Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7]
     y-axis "Reactions"
-    line [726, 726, 727, 727, 727, 727, 728, 728, 729, 731, 731, 729, 729]
+    line [726, 726, 727, 727, 727, 727, 728, 728, 729, 731, 731, 729, 729, 729]
+  ```
+
+  </details>
+  </sub>
+
+<a name="flutter-flutter-31713-graph"></a>
+### Implement PlatformView support on Windows
+  <sub>[flutter/flutter#31713](https://github.com/flutter/flutter/issues/31713) &mdash; 501 total reactions, 7 recent reactions</sub><br />
+  <sub>
+  <details>
+  <summary>Graph...</summary>
+
+  ```mermaid
+  xychart-beta
+    x-axis "Week" [Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7]
+    y-axis "Reactions"
+    line [494, 494, 494, 499, 499, 499, 499, 499, 499, 499, 499, 499, 499, 501]
+  ```
+
+  </details>
+  </sub>
+
+<a name="flutter-flutter-174773-graph"></a>
+### Password manager autofill does not work on web
+  <sub>[flutter/flutter#174773](https://github.com/flutter/flutter/issues/174773) &mdash; 28 total reactions, 7 recent reactions</sub><br />
+  <sub>
+  <details>
+  <summary>Graph...</summary>
+
+  ```mermaid
+  xychart-beta
+    x-axis "Week" [Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7]
+    y-axis "Reactions"
+    line [21, 21, 22, 23, 24, 24, 24, 24, 25, 26, 27, 27, 27, 28]
   ```
 
   </details>
@@ -527,9 +543,9 @@ Augmentations [dart-lang/language#4154](https://github.com/dart-lang/language/is
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30]
+    x-axis "Week" [Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7]
     y-axis "Reactions" 0 --> 20
-    line [8, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15]
+    line [8, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15]
   ```
 
   </details>
@@ -544,26 +560,9 @@ Augmentations [dart-lang/language#4154](https://github.com/dart-lang/language/is
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30]
+    x-axis "Week" [Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7]
     y-axis "Reactions" 0 --> 20
-    line [6, 8, 8, 10, 10, 10, 10, 11, 11, 11, 12, 12, 13]
-  ```
-
-  </details>
-  </sub>
-
-<a name="dart-lang-language-4840-graph"></a>
-### Restrict `for (id in ...)` to local variables.
-  <sub>[dart-lang/language#4840](https://github.com/dart-lang/language/issues/4840) &mdash; 7 total reactions, 7 recent reactions</sub><br />
-  <sub>
-  <details>
-  <summary>Graph...</summary>
-
-  ```mermaid
-  xychart-beta
-    x-axis "Week" [Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30]
-    y-axis "Reactions" 0 --> 20
-    line [0, 0, 0, 0, 0, 0, 0, 0, 0, 5, 6, 7, 7]
+    line [6, 8, 8, 10, 10, 10, 10, 11, 11, 11, 12, 12, 13, 13]
   ```
 
   </details>
@@ -578,9 +577,26 @@ Augmentations [dart-lang/language#4154](https://github.com/dart-lang/language/is
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30]
+    x-axis "Week" [Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7]
     y-axis "Reactions" 0 --> 20
-    line [0, 0, 0, 0, 0, 7, 7, 7, 7, 7, 7, 7, 7]
+    line [0, 0, 0, 0, 0, 7, 7, 7, 7, 7, 7, 7, 7, 7]
+  ```
+
+  </details>
+  </sub>
+
+<a name="dart-lang-language-4840-graph"></a>
+### Restrict `for (id in ...)` to local variables.
+  <sub>[dart-lang/language#4840](https://github.com/dart-lang/language/issues/4840) &mdash; 7 total reactions, 7 recent reactions</sub><br />
+  <sub>
+  <details>
+  <summary>Graph...</summary>
+
+  ```mermaid
+  xychart-beta
+    x-axis "Week" [Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7]
+    y-axis "Reactions" 0 --> 20
+    line [0, 0, 0, 0, 0, 0, 0, 0, 0, 5, 6, 7, 7, 7]
   ```
 
   </details>
@@ -595,9 +611,9 @@ Augmentations [dart-lang/language#4154](https://github.com/dart-lang/language/is
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30]
+    x-axis "Week" [Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7]
     y-axis "Reactions"
-    line [90, 90, 90, 94, 94, 94, 94, 94, 94, 94, 94, 95, 96]
+    line [90, 90, 90, 94, 94, 94, 94, 94, 94, 94, 94, 95, 96, 96]
   ```
 
   </details>
@@ -612,9 +628,9 @@ Augmentations [dart-lang/language#4154](https://github.com/dart-lang/language/is
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30]
+    x-axis "Week" [Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7]
     y-axis "Reactions"
-    line [25, 25, 25, 25, 25, 25, 25, 25, 27, 27, 31, 31, 31]
+    line [25, 25, 25, 25, 25, 25, 25, 25, 27, 27, 31, 31, 31, 31]
   ```
 
   </details>
@@ -629,26 +645,9 @@ Augmentations [dart-lang/language#4154](https://github.com/dart-lang/language/is
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30]
+    x-axis "Week" [Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7]
     y-axis "Reactions"
-    line [24, 24, 24, 25, 28, 28, 28, 28, 28, 28, 28, 28, 28]
-  ```
-
-  </details>
-  </sub>
-
-<a name="flutter-flutter-174773-graph"></a>
-### Password manager autofill does not work on web
-  <sub>[flutter/flutter#174773](https://github.com/flutter/flutter/issues/174773) &mdash; 27 total reactions, 6 recent reactions</sub><br />
-  <sub>
-  <details>
-  <summary>Graph...</summary>
-
-  ```mermaid
-  xychart-beta
-    x-axis "Week" [Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30]
-    y-axis "Reactions"
-    line [21, 21, 22, 23, 24, 24, 24, 24, 25, 26, 27, 27, 27]
+    line [24, 24, 24, 25, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28]
   ```
 
   </details>
@@ -663,26 +662,9 @@ Augmentations [dart-lang/language#4154](https://github.com/dart-lang/language/is
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30]
+    x-axis "Week" [Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7]
     y-axis "Reactions" 0 --> 20
-    line [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6]
-  ```
-
-  </details>
-  </sub>
-
-<a name="flutter-flutter-31713-graph"></a>
-### Implement PlatformView support on Windows
-  <sub>[flutter/flutter#31713](https://github.com/flutter/flutter/issues/31713) &mdash; 499 total reactions, 5 recent reactions</sub><br />
-  <sub>
-  <details>
-  <summary>Graph...</summary>
-
-  ```mermaid
-  xychart-beta
-    x-axis "Week" [Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30]
-    y-axis "Reactions"
-    line [494, 494, 494, 499, 499, 499, 499, 499, 499, 499, 499, 499, 499]
+    line [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 6]
   ```
 
   </details>
@@ -697,9 +679,9 @@ Augmentations [dart-lang/language#4154](https://github.com/dart-lang/language/is
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30]
+    x-axis "Week" [Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7]
     y-axis "Reactions"
-    line [260, 261, 261, 261, 262, 262, 262, 263, 263, 263, 263, 263, 264]
+    line [260, 261, 261, 261, 262, 262, 262, 263, 263, 263, 263, 263, 264, 264]
   ```
 
   </details>
@@ -714,26 +696,9 @@ Augmentations [dart-lang/language#4154](https://github.com/dart-lang/language/is
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30]
+    x-axis "Week" [Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7]
     y-axis "Reactions"
-    line [80, 84, 84, 85, 85, 85, 85, 85, 85, 85, 85, 85, 85]
-  ```
-
-  </details>
-  </sub>
-
-<a name="dart-lang-sdk-61635-graph"></a>
-### ☂️ Development modular AOT compiler targeting iOS/arm64
-  <sub>[dart-lang/sdk#61635](https://github.com/dart-lang/sdk/issues/61635) &mdash; 23 total reactions, 5 recent reactions</sub><br />
-  <sub>
-  <details>
-  <summary>Graph...</summary>
-
-  ```mermaid
-  xychart-beta
-    x-axis "Week" [Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30]
-    y-axis "Reactions"
-    line [20, 22, 22, 22, 22, 22, 22, 22, 23, 23, 23, 23, 23]
+    line [80, 84, 84, 85, 85, 85, 85, 85, 85, 85, 85, 85, 85, 85]
   ```
 
   </details>
@@ -748,9 +713,43 @@ Augmentations [dart-lang/language#4154](https://github.com/dart-lang/language/is
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30]
+    x-axis "Week" [Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7]
     y-axis "Reactions"
-    line [18, 18, 18, 18, 19, 21, 21, 21, 21, 22, 22, 23, 23]
+    line [18, 18, 18, 18, 19, 21, 21, 21, 21, 22, 22, 23, 23, 23]
+  ```
+
+  </details>
+  </sub>
+
+<a name="dart-lang-sdk-61635-graph"></a>
+### ☂️ Development modular AOT compiler targeting iOS/arm64
+  <sub>[dart-lang/sdk#61635](https://github.com/dart-lang/sdk/issues/61635) &mdash; 23 total reactions, 5 recent reactions</sub><br />
+  <sub>
+  <details>
+  <summary>Graph...</summary>
+
+  ```mermaid
+  xychart-beta
+    x-axis "Week" [Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7]
+    y-axis "Reactions"
+    line [20, 22, 22, 22, 22, 22, 22, 22, 23, 23, 23, 23, 23, 23]
+  ```
+
+  </details>
+  </sub>
+
+<a name="dart-lang-sdk-63670-graph"></a>
+### Enable post quantum (hybrid) TLS key exchange in `dart:io` (X25519MLKEM768)
+  <sub>[dart-lang/sdk#63670](https://github.com/dart-lang/sdk/issues/63670) &mdash; 8 total reactions, 5 recent reactions</sub><br />
+  <sub>
+  <details>
+  <summary>Graph...</summary>
+
+  ```mermaid
+  xychart-beta
+    x-axis "Week" [Sep 7, Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7]
+    y-axis "Reactions" 0 --> 20
+    line [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 3, 7, 8]
   ```
 
   </details>
