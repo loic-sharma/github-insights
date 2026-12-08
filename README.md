@@ -2,7 +2,7 @@
 
 ## Trending issues
 
-Issues that received the most reactions from 2026-09-07 to 2026-12-07.
+Issues that received the most reactions from 2026-09-07 to 2026-12-08.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -28,7 +28,7 @@ Password manager autofill does not work on web [flutter/flutter#174773](https://
 
 #### Framework
 
-`team-framework` issues that received the most reactions from 2026-09-07 to 2026-12-07.
+`team-framework` issues that received the most reactions from 2026-09-07 to 2026-12-08.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -50,7 +50,7 @@ Flutter clipboard should support images [flutter/flutter#32045](https://github.c
 
 #### Design
 
-`team-design` issues that received the most reactions from 2026-09-07 to 2026-12-07.
+`team-design` issues that received the most reactions from 2026-09-07 to 2026-12-08.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -68,17 +68,17 @@ SliverAppBar flexibleSpace with height depending on children [flutter/flutter#18
 Add Dropdown support to `FilterChip` [flutter/flutter#108683](https://github.com/flutter/flutter/issues/108683) | 48 | 1
 Support for M3 Docked `DatePicker` [flutter/flutter#114088](https://github.com/flutter/flutter/issues/114088) | 32 | 1
 Investigate adaptive width and alignment properties for SnackBar [flutter/flutter#113039](https://github.com/flutter/flutter/issues/113039) | 20 | 1
-[Proposal] Align prefixIcon with input text [flutter/flutter#91174](https://github.com/flutter/flutter/issues/91174) | 18 | 1
+`suffixIcon/prefixIcon` alignment in an growing multiline TextField [flutter/flutter#95920](https://github.com/flutter/flutter/issues/95920) | 18 | 1
 
 #### Cupertino
 
-`f: cupertino` issues that received the most reactions from 2026-09-07 to 2026-12-07.
+`f: cupertino` issues that received the most reactions from 2026-09-07 to 2026-12-08.
 Issue | Total reactions | Recent reactions
 -- | -- | --
 
 #### Text input
 
-`team-text-input` and `a: text input` issues that received the most reactions from 2026-09-07 to 2026-12-07.
+`team-text-input` and `a: text input` issues that received the most reactions from 2026-09-07 to 2026-12-08.
 Issue | Total reactions | Recent reactions
 -- | -- | --
 Password manager autofill does not work on web [flutter/flutter#174773](https://github.com/flutter/flutter/issues/174773) | 28 | [7](#flutter-flutter-174773-graph)
@@ -90,8 +90,8 @@ Semi-transparent keyboard on iOS 26 reveals widgets that do not draw under it [f
 TextField with lots of text can hang app [flutter/flutter#90063](https://github.com/flutter/flutter/issues/90063) | 34 | 1
 Image Keyboard for other platforms [flutter/flutter#132577](https://github.com/flutter/flutter/issues/132577) | 20 | 1
 Allow custom spacing between helperText, errorText and border on InputDecoration [flutter/flutter#68117](https://github.com/flutter/flutter/issues/68117) | 19 | 1
-[Proposal] Align prefixIcon with input text [flutter/flutter#91174](https://github.com/flutter/flutter/issues/91174) | 18 | 1
 `suffixIcon/prefixIcon` alignment in an growing multiline TextField [flutter/flutter#95920](https://github.com/flutter/flutter/issues/95920) | 18 | 1
+[Proposal] Align prefixIcon with input text [flutter/flutter#91174](https://github.com/flutter/flutter/issues/91174) | 18 | 1
 TextField TextInputType "name" overrides TextCapitalization "words" [flutter/flutter#67282](https://github.com/flutter/flutter/issues/67282) | 16 | 1
 Add a way to detect keyboard language [flutter/flutter#25841](https://github.com/flutter/flutter/issues/25841) | 183 | 0
 Ability to change the keyboard language programmatically [flutter/flutter#99606](https://github.com/flutter/flutter/issues/99606) | 135 | 0
@@ -99,7 +99,7 @@ Ability to change the keyboard language programmatically [flutter/flutter#99606]
 
 #### Accessibility
 
-`team-accessibility` issues that received the most reactions from 2026-09-07 to 2026-12-07.
+`team-accessibility` issues that received the most reactions from 2026-09-07 to 2026-12-08.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -107,14 +107,14 @@ Issue | Total reactions | Recent reactions
 
 #### go_router
 
-`team-go_router` issues that received the most reactions from 2026-09-07 to 2026-12-07.
+`team-go_router` issues that received the most reactions from 2026-09-07 to 2026-12-08.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
 
 ### Tool
 
-`team-tool` issues that received the most reactions from 2026-09-07 to 2026-12-07.
+`team-tool` issues that received the most reactions from 2026-09-07 to 2026-12-08.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -125,18 +125,18 @@ Investigate running test suites in a single isolate [flutter/flutter#90225](http
 Flutter 3.32.0 cannot find package:integration_test when building with --no-pub flag [flutter/flutter#169336](https://github.com/flutter/flutter/issues/169336) | 19 | 2
 Provide an API in the Flutter tool to make it extensible [flutter/flutter#25377](https://github.com/flutter/flutter/issues/25377) | 90 | 1
 Platform specific assets [flutter/flutter#8230](https://github.com/flutter/flutter/issues/8230) | 60 | 1
+Building all integration test targets into a single application binary [flutter/flutter#115751](https://github.com/flutter/flutter/issues/115751) | 48 | 1
 Customizable project structure (platforms) [flutter/flutter#71400](https://github.com/flutter/flutter/issues/71400) | 430 | 0
 Allow to provide compile-time variables for native platforms from a file [flutter/flutter#139289](https://github.com/flutter/flutter/issues/139289) | 193 | 0
 Multiplatform tooling: A way to store and update app properties, like name, descriptions, icons, permission and apply them to all platform runners/embedders [flutter/flutter#79952](https://github.com/flutter/flutter/issues/79952) | 135 | 0
 Enable custom "flutter create" templates [flutter/flutter#77104](https://github.com/flutter/flutter/issues/77104) | 89 | 0
 Support wildcard/globs in `flutter: assets:` YAML [flutter/flutter#27801](https://github.com/flutter/flutter/issues/27801) | 60 | 0
 Support keyboard events in flutter_driver [flutter/flutter#9383](https://github.com/flutter/flutter/issues/9383) | 53 | 0
-Building all integration test targets into a single application binary [flutter/flutter#115751](https://github.com/flutter/flutter/issues/115751) | 47 | 0
 Enable hot restart on profile mode [flutter/flutter#37987](https://github.com/flutter/flutter/issues/37987) | 30 | 0
 
 ### Engine
 
-`team-engine` issues that received the most reactions from 2026-09-07 to 2026-12-07.
+`team-engine` issues that received the most reactions from 2026-09-07 to 2026-12-08.
 Issue | Total reactions | Recent reactions
 -- | -- | --
 [Impeller] Implement Wide Gamut colors for Vulkan [flutter/flutter#127852](https://github.com/flutter/flutter/issues/127852) | 125 | [51](#flutter-flutter-127852-graph)
@@ -159,7 +159,7 @@ Apple CarPlay / Android Auto support? [flutter/flutter#26801](https://github.com
 
 #### iOS
 
-`team-ios` issues that received the most reactions from 2026-09-07 to 2026-12-07.
+`team-ios` issues that received the most reactions from 2026-09-07 to 2026-12-08.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -181,7 +181,7 @@ Flutter can receive touches even when hidden behind another native ViewControlle
 
 #### Android
 
-`team-android` issues that received the most reactions from 2026-09-07 to 2026-12-07.
+`team-android` issues that received the most reactions from 2026-09-07 to 2026-12-08.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -203,7 +203,7 @@ Possibility to give Widgets a name in the view hierarchy (so the Play Store "Pre
 
 #### Web
 
-`team-web` issues that received the most reactions from 2026-09-07 to 2026-12-07.
+`team-web` issues that received the most reactions from 2026-09-07 to 2026-12-08.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -225,7 +225,7 @@ Improve the indexability (SEO) of Flutter apps on the web  [flutter/flutter#4678
 
 #### Desktop
 
-`team-windows`, `team-macos`, and `team-linux` issues that received the most reactions from 2026-09-07 to 2026-12-07.
+`team-windows`, `team-macos`, and `team-linux` issues that received the most reactions from 2026-09-07 to 2026-12-08.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -247,7 +247,7 @@ App freezes when GPU is disabled while the app is running [flutter/flutter#12419
 
 ### Ecosystem
 
-`team-ecosystem` issues that received the most reactions from 2026-09-07 to 2026-12-07.
+`team-ecosystem` issues that received the most reactions from 2026-09-07 to 2026-12-08.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -269,7 +269,7 @@ Improve the indexability (SEO) of Flutter apps on the web  [flutter/flutter#4678
 
 ### Dart SDK
 
-`dart-lang/sdk` issues that received the most reactions from 2026-09-07 to 2026-12-07.
+`dart-lang/sdk` issues that received the most reactions from 2026-09-07 to 2026-12-08.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -282,16 +282,16 @@ Find references/rename miss implicit uses of a `call` method [dart-lang/sdk#6461
 [Dot shorthands] A new lint and fix to prefer dot shorthands [dart-lang/sdk#61957](https://github.com/dart-lang/sdk/issues/61957) | 85 | [5](#dart-lang-sdk-61957-graph)
 ☂️ Development modular AOT compiler targeting iOS/arm64 [dart-lang/sdk#61635](https://github.com/dart-lang/sdk/issues/61635) | 23 | [5](#dart-lang-sdk-61635-graph)
 Enable post quantum (hybrid) TLS key exchange in `dart:io` (X25519MLKEM768) [dart-lang/sdk#63670](https://github.com/dart-lang/sdk/issues/63670) | 8 | [5](#dart-lang-sdk-63670-graph)
+Support creating files and sockets from file descriptors [dart-lang/sdk#46196](https://github.com/dart-lang/sdk/issues/46196) | 44 | 4
 Manage the `dart.` namespace of the compilation environment. [dart-lang/sdk#54785](https://github.com/dart-lang/sdk/issues/54785) | 20 | 4
 [hook] `hook/generate.dart` 🪝 [dart-lang/sdk#56512](https://github.com/dart-lang/sdk/issues/56512) | 15 | 4
 Use a real/persistent ByteStore in analyzer plugins [dart-lang/sdk#64202](https://github.com/dart-lang/sdk/issues/64202) | 7 | 4
 dart:mirrors deprecation and discontinuation [dart-lang/sdk#44489](https://github.com/dart-lang/sdk/issues/44489) | 74 | 3
 Add support for Certificate Transparency [dart-lang/sdk#43352](https://github.com/dart-lang/sdk/issues/43352) | 31 | 3
-HttpClient should honor user-installed certificates on Android [dart-lang/sdk#50435](https://github.com/dart-lang/sdk/issues/50435) | 11 | 3
 
 ### Dart language
 
-`dart-lang/language` issues that received the most reactions from 2026-09-07 to 2026-12-07.
+`dart-lang/language` issues that received the most reactions from 2026-09-07 to 2026-12-08.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
