@@ -2,7 +2,7 @@
 
 ## Trending issues
 
-Issues that received the most reactions from 2026-09-14 to 2026-12-14.
+Issues that received the most reactions from 2026-09-14 to 2026-12-15.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -18,9 +18,9 @@ Code Push / Hot Update / out of band updates [flutter/flutter#14330](https://git
 [tools] FlutterGeneratedPluginSwiftPackage deployment target not bumped during `flutter pub get` [flutter/flutter#186804](https://github.com/flutter/flutter/issues/186804) | 35 | [9](#flutter-flutter-186804-graph)
 Use a real/persistent ByteStore in analyzer plugins [dart-lang/sdk#64202](https://github.com/dart-lang/sdk/issues/64202) | 11 | [8](#dart-lang-sdk-64202-graph)
 An invariant core library [dart-lang/language#4785](https://github.com/dart-lang/language/issues/4785) | 8 | [8](#dart-lang-language-4785-graph)
+Should we make all untyped uninferred variables an error? [dart-lang/language#4856](https://github.com/dart-lang/language/issues/4856) | 8 | [8](#dart-lang-language-4856-graph)
 Implement PlatformView support on Windows [flutter/flutter#31713](https://github.com/flutter/flutter/issues/31713) | 501 | [7](#flutter-flutter-31713-graph)
 `dart fix` should apply fixes from plugins [dart-lang/sdk#61822](https://github.com/dart-lang/sdk/issues/61822) | 32 | [7](#dart-lang-sdk-61822-graph)
-Password manager autofill does not work on web [flutter/flutter#174773](https://github.com/flutter/flutter/issues/174773) | 28 | [7](#flutter-flutter-174773-graph)
 
 ## Trending issues by team
 
@@ -28,7 +28,7 @@ Password manager autofill does not work on web [flutter/flutter#174773](https://
 
 #### Framework
 
-`team-framework` issues that received the most reactions from 2026-09-14 to 2026-12-14.
+`team-framework` issues that received the most reactions from 2026-09-14 to 2026-12-15.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -50,7 +50,7 @@ PopScope does not invoke `onPopInvoked` for iOS back gesture when `canPop` set t
 
 #### Design
 
-`team-design` issues that received the most reactions from 2026-09-14 to 2026-12-14.
+`team-design` issues that received the most reactions from 2026-09-14 to 2026-12-15.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -59,7 +59,7 @@ Support for iOS 26 “Liquid Glass” Design in Cupertino Widgets [flutter/flutt
 Support Material Symbols  [flutter/flutter#102560](https://github.com/flutter/flutter/issues/102560) | 163 | 3
 Ability to use TimePicker outside a dialog [flutter/flutter#76053](https://github.com/flutter/flutter/issues/76053) | 37 | 3
 [packages] Migrate packages to material_ui and cupertino_ui [flutter/flutter#191322](https://github.com/flutter/flutter/issues/191322) | 20 | 3
-☂️ Move the material and cupertino packages outside of Flutter [flutter/flutter#101479](https://github.com/flutter/flutter/issues/101479) | 1022 | 2
+☂️ [design] Decouple Material and Cupertino libraries from the Flutter SDK [flutter/flutter#101479](https://github.com/flutter/flutter/issues/101479) | 1022 | 2
 Bug with font weight when using GoogleFonts.xxxTextTheme? [flutter/flutter#174576](https://github.com/flutter/flutter/issues/174576) | 116 | 2
 Can't swipe to dismiss scrollable Bottom Sheet [flutter/flutter#36283](https://github.com/flutter/flutter/issues/36283) | 98 | 2
 Semi-transparent keyboard on iOS 26 reveals widgets that do not draw under it [flutter/flutter#179482](https://github.com/flutter/flutter/issues/179482) | 21 | 2
@@ -67,18 +67,18 @@ SliverAppBar flexibleSpace with height depending on children [flutter/flutter#18
 [proposal] Provide a way to close a specific dialog [flutter/flutter#62960](https://github.com/flutter/flutter/issues/62960) | 121 | 1
 Add Dropdown support to `FilterChip` [flutter/flutter#108683](https://github.com/flutter/flutter/issues/108683) | 48 | 1
 Support for M3 Docked `DatePicker` [flutter/flutter#114088](https://github.com/flutter/flutter/issues/114088) | 32 | 1
+Missing default context menu buttons on each platform [flutter/flutter#107578](https://github.com/flutter/flutter/issues/107578) | 25 | 1
 Investigate adaptive width and alignment properties for SnackBar [flutter/flutter#113039](https://github.com/flutter/flutter/issues/113039) | 20 | 1
-[Proposal] Align prefixIcon with input text [flutter/flutter#91174](https://github.com/flutter/flutter/issues/91174) | 18 | 1
 
 #### Cupertino
 
-`f: cupertino` issues that received the most reactions from 2026-09-14 to 2026-12-14.
+`f: cupertino` issues that received the most reactions from 2026-09-14 to 2026-12-15.
 Issue | Total reactions | Recent reactions
 -- | -- | --
 
 #### Text input
 
-`team-text-input` and `a: text input` issues that received the most reactions from 2026-09-14 to 2026-12-14.
+`team-text-input` and `a: text input` issues that received the most reactions from 2026-09-14 to 2026-12-15.
 Issue | Total reactions | Recent reactions
 -- | -- | --
 Password manager autofill does not work on web [flutter/flutter#174773](https://github.com/flutter/flutter/issues/174773) | 28 | [7](#flutter-flutter-174773-graph)
@@ -87,19 +87,19 @@ Let iOS keyboard dismissal synchronize with scroll [flutter/flutter#57609](https
 Semi-transparent keyboard on iOS 26 reveals widgets that do not draw under it [flutter/flutter#179482](https://github.com/flutter/flutter/issues/179482) | 21 | 2
 [Windows] On screen keyboard pops up abnormally on touch screen tablets [flutter/flutter#99050](https://github.com/flutter/flutter/issues/99050) | 39 | 1
 TextField with lots of text can hang app [flutter/flutter#90063](https://github.com/flutter/flutter/issues/90063) | 34 | 1
+Missing default context menu buttons on each platform [flutter/flutter#107578](https://github.com/flutter/flutter/issues/107578) | 25 | 1
 Image Keyboard for other platforms [flutter/flutter#132577](https://github.com/flutter/flutter/issues/132577) | 20 | 1
 Allow custom spacing between helperText, errorText and border on InputDecoration [flutter/flutter#68117](https://github.com/flutter/flutter/issues/68117) | 19 | 1
-[Proposal] Align prefixIcon with input text [flutter/flutter#91174](https://github.com/flutter/flutter/issues/91174) | 18 | 1
 `suffixIcon/prefixIcon` alignment in an growing multiline TextField [flutter/flutter#95920](https://github.com/flutter/flutter/issues/95920) | 18 | 1
+[Proposal] Align prefixIcon with input text [flutter/flutter#91174](https://github.com/flutter/flutter/issues/91174) | 18 | 1
 TextField TextInputType "name" overrides TextCapitalization "words" [flutter/flutter#67282](https://github.com/flutter/flutter/issues/67282) | 16 | 1
 Add a way to detect keyboard language [flutter/flutter#25841](https://github.com/flutter/flutter/issues/25841) | 183 | 0
 Ability to change the keyboard language programmatically [flutter/flutter#99606](https://github.com/flutter/flutter/issues/99606) | 135 | 0
 Flutter should be able to interact with host clipboard for rich content [flutter/flutter#23603](https://github.com/flutter/flutter/issues/23603) | 129 | 0
-[web] Textfield 'autofocus: true' doesn't show up the keyboard [flutter/flutter#58498](https://github.com/flutter/flutter/issues/58498) | 116 | 0
 
 #### Accessibility
 
-`team-accessibility` issues that received the most reactions from 2026-09-14 to 2026-12-14.
+`team-accessibility` issues that received the most reactions from 2026-09-14 to 2026-12-15.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -107,14 +107,14 @@ Issue | Total reactions | Recent reactions
 
 #### go_router
 
-`team-go_router` issues that received the most reactions from 2026-09-14 to 2026-12-14.
+`team-go_router` issues that received the most reactions from 2026-09-14 to 2026-12-15.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
 
 ### Tool
 
-`team-tool` issues that received the most reactions from 2026-09-14 to 2026-12-14.
+`team-tool` issues that received the most reactions from 2026-09-14 to 2026-12-15.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -123,7 +123,7 @@ Tree shake unused assets [flutter/flutter#64106](https://github.com/flutter/flut
 Support different dependencies when using flavors [flutter/flutter#46979](https://github.com/flutter/flutter/issues/46979) | 178 | 2
 Investigate running test suites in a single isolate [flutter/flutter#90225](https://github.com/flutter/flutter/issues/90225) | 30 | 2
 Flutter 3.32.0 cannot find package:integration_test when building with --no-pub flag [flutter/flutter#169336](https://github.com/flutter/flutter/issues/169336) | 19 | 2
-Provide an API in the Flutter tool to make it extensible [flutter/flutter#25377](https://github.com/flutter/flutter/issues/25377) | 90 | 1
+☂️ [platform] Make the Flutter CLI tool extensible for custom platforms [flutter/flutter#25377](https://github.com/flutter/flutter/issues/25377) | 90 | 1
 Platform specific assets [flutter/flutter#8230](https://github.com/flutter/flutter/issues/8230) | 60 | 1
 Building all integration test targets into a single application binary [flutter/flutter#115751](https://github.com/flutter/flutter/issues/115751) | 48 | 1
 Customizable project structure (platforms) [flutter/flutter#71400](https://github.com/flutter/flutter/issues/71400) | 430 | 0
@@ -136,7 +136,7 @@ Enable hot restart on profile mode [flutter/flutter#37987](https://github.com/fl
 
 ### Engine
 
-`team-engine` issues that received the most reactions from 2026-09-14 to 2026-12-14.
+`team-engine` issues that received the most reactions from 2026-09-14 to 2026-12-15.
 Issue | Total reactions | Recent reactions
 -- | -- | --
 [Impeller] Implement Wide Gamut colors for Vulkan [flutter/flutter#127852](https://github.com/flutter/flutter/issues/127852) | 126 | [52](#flutter-flutter-127852-graph)
@@ -159,7 +159,7 @@ Image Keyboard for other platforms [flutter/flutter#132577](https://github.com/f
 
 #### iOS
 
-`team-ios` issues that received the most reactions from 2026-09-14 to 2026-12-14.
+`team-ios` issues that received the most reactions from 2026-09-14 to 2026-12-15.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -174,14 +174,14 @@ Font weight is too light in light mode and too heavy in dark mode [flutter/flutt
 ☂️ Add Swift Package Manager compatibility [flutter/flutter#126005](https://github.com/flutter/flutter/issues/126005) | 173 | 1
 Flutter: Cleaning Xcode workspace takes 2-3 minutes [flutter/flutter#173940](https://github.com/flutter/flutter/issues/173940) | 45 | 1
 [SwiftPM] ☂ Allow Swift Package Manager to be used with Add to App [flutter/flutter#146957](https://github.com/flutter/flutter/issues/146957) | 35 | 1
-Support multiple windows on iPad/iPhone Duo [flutter/flutter#48838](https://github.com/flutter/flutter/issues/48838) | 30 | 1
 Flutter can receive touches even when hidden behind another native ViewController [flutter/flutter#14720](https://github.com/flutter/flutter/issues/14720) | 30 | 1
+Support multiple windows on iPad/iPhone Duo [flutter/flutter#48838](https://github.com/flutter/flutter/issues/48838) | 30 | 1
 [ios 26] iPadOS 26 window mode window control buttons on top left corner blocks the back button [flutter/flutter#170461](https://github.com/flutter/flutter/issues/170461) | 19 | 1
 [camera] Provide an option to choose video encoder for iOS [flutter/flutter#83074](https://github.com/flutter/flutter/issues/83074) | 18 | 1
 
 #### Android
 
-`team-android` issues that received the most reactions from 2026-09-14 to 2026-12-14.
+`team-android` issues that received the most reactions from 2026-09-14 to 2026-12-15.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -199,11 +199,11 @@ Firebase Test Lab Robo Test support [flutter/flutter#36681](https://github.com/f
 Can't resolve symbol io.flutter.plugin dependency [flutter/flutter#19830](https://github.com/flutter/flutter/issues/19830) | 120 | 0
 Provide background Service and WorkManager execution out of the box for Dart execution [flutter/flutter#22234](https://github.com/flutter/flutter/issues/22234) | 105 | 0
 Support making Android Wear apps [flutter/flutter#2057](https://github.com/flutter/flutter/issues/2057) | 102 | 0
-[webview_flutter] Provide callback/error for unsupported content types (e.g., PDF) [flutter/flutter#48245](https://github.com/flutter/flutter/issues/48245) | 95 | 0
+Possibility to give Widgets a name in the view hierarchy (so the Play Store "Pre-launch report" Sign-in credentials can be configured) [flutter/flutter#16921](https://github.com/flutter/flutter/issues/16921) | 95 | 0
 
 #### Web
 
-`team-web` issues that received the most reactions from 2026-09-14 to 2026-12-14.
+`team-web` issues that received the most reactions from 2026-09-14 to 2026-12-15.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -218,24 +218,24 @@ Support Firefox as a browser in flutter run [flutter/flutter#55324](https://gith
 Finished with error: Failed to establish connection with the application instance in Chrome. [flutter/flutter#49482](https://github.com/flutter/flutter/issues/49482) | 56 | 1
 [web]: No back/forward gesture support on iOS and MacOS browsers [flutter/flutter#76478](https://github.com/flutter/flutter/issues/76478) | 45 | 1
 Support Microsoft Edge on Mac and Linux in flutter run [flutter/flutter#78153](https://github.com/flutter/flutter/issues/78153) | 30 | 1
-[web] Allow dynamic loading of font assets from `pubspec.yaml` [flutter/flutter#122282](https://github.com/flutter/flutter/issues/122282) | 27 | 1
 [Web]: Proposal to Stop downloading google font roboto when the app uses global custom font [flutter/flutter#136118](https://github.com/flutter/flutter/issues/136118) | 27 | 1
+[web] Allow dynamic loading of font assets from `pubspec.yaml` [flutter/flutter#122282](https://github.com/flutter/flutter/issues/122282) | 27 | 1
 Improve the indexability (SEO) of Flutter apps on the web  [flutter/flutter#46789](https://github.com/flutter/flutter/issues/46789) | 887 | 0
 [web] Support compute on separate thread in Flutter Web [flutter/flutter#33577](https://github.com/flutter/flutter/issues/33577) | 347 | 0
 
 #### Desktop
 
-`team-windows`, `team-macos`, and `team-linux` issues that received the most reactions from 2026-09-14 to 2026-12-14.
+`team-windows`, `team-macos`, and `team-linux` issues that received the most reactions from 2026-09-14 to 2026-12-15.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
 Implement PlatformView support on Windows [flutter/flutter#31713](https://github.com/flutter/flutter/issues/31713) | 501 | [7](#flutter-flutter-31713-graph)
 [Proposal] - Support high refresh rate (> 60) on Linux [flutter/flutter#183703](https://github.com/flutter/flutter/issues/183703) | 23 | [5](#flutter-flutter-183703-graph)
 Avoid requiring Visual Studio for Windows development [flutter/flutter#77638](https://github.com/flutter/flutter/issues/77638) | 93 | 3
+[Windows Arm64] Create Flutter SDK for Windows Arm64 [flutter/flutter#136417](https://github.com/flutter/flutter/issues/136417) | 34 | 3
 macOS: Failed to foreground app; open returned 1 on Flutter 3.35.x [flutter/flutter#176850](https://github.com/flutter/flutter/issues/176850) | 18 | 3
 [webview_flutter] Add Windows support [flutter/flutter#37597](https://github.com/flutter/flutter/issues/37597) | 351 | 2
 [video_player] Add Windows support [flutter/flutter#37673](https://github.com/flutter/flutter/issues/37673) | 201 | 2
-[Windows Arm64] Create Flutter SDK for Windows Arm64 [flutter/flutter#136417](https://github.com/flutter/flutter/issues/136417) | 33 | 2
 Support building Windows apps from Linux [flutter/flutter#110585](https://github.com/flutter/flutter/issues/110585) | 26 | 2
 App freezes when GPU is disabled while the app is running [flutter/flutter#124194](https://github.com/flutter/flutter/issues/124194) | 25 | 2
 [Feature Request] Implement Cross-Compilation for Linux Arm64 on Linux x86_64 [flutter/flutter#148439](https://github.com/flutter/flutter/issues/148439) | 15 | 2
@@ -247,7 +247,7 @@ Middle Mouse Button Scrolling [flutter/flutter#66537](https://github.com/flutter
 
 ### Ecosystem
 
-`team-ecosystem` issues that received the most reactions from 2026-09-14 to 2026-12-14.
+`team-ecosystem` issues that received the most reactions from 2026-09-14 to 2026-12-15.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -262,14 +262,14 @@ Support Firefox as a browser in flutter run [flutter/flutter#55324](https://gith
 Finished with error: Failed to establish connection with the application instance in Chrome. [flutter/flutter#49482](https://github.com/flutter/flutter/issues/49482) | 56 | 1
 [web]: No back/forward gesture support on iOS and MacOS browsers [flutter/flutter#76478](https://github.com/flutter/flutter/issues/76478) | 45 | 1
 Support Microsoft Edge on Mac and Linux in flutter run [flutter/flutter#78153](https://github.com/flutter/flutter/issues/78153) | 30 | 1
-[web] Allow dynamic loading of font assets from `pubspec.yaml` [flutter/flutter#122282](https://github.com/flutter/flutter/issues/122282) | 27 | 1
 [Web]: Proposal to Stop downloading google font roboto when the app uses global custom font [flutter/flutter#136118](https://github.com/flutter/flutter/issues/136118) | 27 | 1
+[web] Allow dynamic loading of font assets from `pubspec.yaml` [flutter/flutter#122282](https://github.com/flutter/flutter/issues/122282) | 27 | 1
 Improve the indexability (SEO) of Flutter apps on the web  [flutter/flutter#46789](https://github.com/flutter/flutter/issues/46789) | 887 | 0
 [web] Support compute on separate thread in Flutter Web [flutter/flutter#33577](https://github.com/flutter/flutter/issues/33577) | 347 | 0
 
 ### Dart SDK
 
-`dart-lang/sdk` issues that received the most reactions from 2026-09-14 to 2026-12-14.
+`dart-lang/sdk` issues that received the most reactions from 2026-09-14 to 2026-12-15.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -280,7 +280,7 @@ Use a real/persistent ByteStore in analyzer plugins [dart-lang/sdk#64202](https:
 [analysis_server_plugin] Extremely slow [dart-lang/sdk#63292](https://github.com/dart-lang/sdk/issues/63292) | 13 | [7](#dart-lang-sdk-63292-graph)
 Find references/rename miss implicit uses of a `call` method [dart-lang/sdk#64619](https://github.com/dart-lang/sdk/issues/64619) | 7 | [7](#dart-lang-sdk-64619-graph)
 Enable post quantum (hybrid) TLS key exchange in `dart:io` (X25519MLKEM768) [dart-lang/sdk#63670](https://github.com/dart-lang/sdk/issues/63670) | 9 | [6](#dart-lang-sdk-63670-graph)
-[breaking change] Drop pre-3.0 language versions in Dart 4 [dart-lang/sdk#65203](https://github.com/dart-lang/sdk/issues/65203) | 5 | [5](#dart-lang-sdk-65203-graph)
+☂️ [language][breaking] Drop pre-3.0 language versions [dart-lang/sdk#65203](https://github.com/dart-lang/sdk/issues/65203) | 5 | [5](#dart-lang-sdk-65203-graph)
 Support creating files and sockets from file descriptors [dart-lang/sdk#46196](https://github.com/dart-lang/sdk/issues/46196) | 44 | 4
 [hook] `hook/generate.dart` 🪝 [dart-lang/sdk#56512](https://github.com/dart-lang/sdk/issues/56512) | 15 | 4
 Proposal: doc comment references should not support call syntax, `[foo()]` [dart-lang/sdk#65164](https://github.com/dart-lang/sdk/issues/65164) | 4 | 4
@@ -291,14 +291,14 @@ Disabled CA certificates on android are trusted by Dart [dart-lang/sdk#48056](ht
 
 ### Dart language
 
-`dart-lang/language` issues that received the most reactions from 2026-09-14 to 2026-12-14.
+`dart-lang/language` issues that received the most reactions from 2026-09-14 to 2026-12-15.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
 An invariant core library [dart-lang/language#4785](https://github.com/dart-lang/language/issues/4785) | 8 | [8](#dart-lang-language-4785-graph)
+Should we make all untyped uninferred variables an error? [dart-lang/language#4856](https://github.com/dart-lang/language/issues/4856) | 8 | [8](#dart-lang-language-4856-graph)
 `async*` methods should start synchronously when their streams are listened to. [dart-lang/language#1759](https://github.com/dart-lang/language/issues/1759) | 15 | [7](#dart-lang-language-1759-graph)
 Restrict `for (id in ...)` to local variables. [dart-lang/language#4840](https://github.com/dart-lang/language/issues/4840) | 7 | [7](#dart-lang-language-4840-graph)
-Should we make all untyped uninferred variables an error? [dart-lang/language#4856](https://github.com/dart-lang/language/issues/4856) | 7 | [7](#dart-lang-language-4856-graph)
 Allow user-declared `operator !`. [dart-lang/language#4767](https://github.com/dart-lang/language/issues/4767) | 14 | 4
 Feature: Statically checked declaration-site variance [dart-lang/language#524](https://github.com/dart-lang/language/issues/524) | 263 | 3
 Deprecate function formal parameters and function type aliases [dart-lang/language#2901](https://github.com/dart-lang/language/issues/2901) | 13 | 3
@@ -517,6 +517,23 @@ Feature Request: Add comptime Functionality Similar to ZigLang to Dart [dart-lan
   </details>
   </sub>
 
+<a name="dart-lang-language-4856-graph"></a>
+### Should we make all untyped uninferred variables an error?
+  <sub>[dart-lang/language#4856](https://github.com/dart-lang/language/issues/4856) &mdash; 8 total reactions, 8 recent reactions</sub><br />
+  <sub>
+  <details>
+  <summary>Graph...</summary>
+
+  ```mermaid
+  xychart-beta
+    x-axis "Week" [Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14]
+    y-axis "Reactions" 0 --> 20
+    line [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 7, 8]
+  ```
+
+  </details>
+  </sub>
+
 <a name="flutter-flutter-31713-graph"></a>
 ### Implement PlatformView support on Windows
   <sub>[flutter/flutter#31713](https://github.com/flutter/flutter/issues/31713) &mdash; 501 total reactions, 7 recent reactions</sub><br />
@@ -602,23 +619,6 @@ Feature Request: Add comptime Functionality Similar to ZigLang to Dart [dart-lan
   </details>
   </sub>
 
-<a name="dart-lang-sdk-64619-graph"></a>
-### Find references/rename miss implicit uses of a `call` method
-  <sub>[dart-lang/sdk#64619](https://github.com/dart-lang/sdk/issues/64619) &mdash; 7 total reactions, 7 recent reactions</sub><br />
-  <sub>
-  <details>
-  <summary>Graph...</summary>
-
-  ```mermaid
-  xychart-beta
-    x-axis "Week" [Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14]
-    y-axis "Reactions" 0 --> 20
-    line [0, 0, 0, 0, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7]
-  ```
-
-  </details>
-  </sub>
-
 <a name="dart-lang-language-4840-graph"></a>
 ### Restrict `for (id in ...)` to local variables.
   <sub>[dart-lang/language#4840](https://github.com/dart-lang/language/issues/4840) &mdash; 7 total reactions, 7 recent reactions</sub><br />
@@ -636,9 +636,9 @@ Feature Request: Add comptime Functionality Similar to ZigLang to Dart [dart-lan
   </details>
   </sub>
 
-<a name="dart-lang-language-4856-graph"></a>
-### Should we make all untyped uninferred variables an error?
-  <sub>[dart-lang/language#4856](https://github.com/dart-lang/language/issues/4856) &mdash; 7 total reactions, 7 recent reactions</sub><br />
+<a name="dart-lang-sdk-64619-graph"></a>
+### Find references/rename miss implicit uses of a `call` method
+  <sub>[dart-lang/sdk#64619](https://github.com/dart-lang/sdk/issues/64619) &mdash; 7 total reactions, 7 recent reactions</sub><br />
   <sub>
   <details>
   <summary>Graph...</summary>
@@ -647,7 +647,7 @@ Feature Request: Add comptime Functionality Similar to ZigLang to Dart [dart-lan
   xychart-beta
     x-axis "Week" [Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14]
     y-axis "Reactions" 0 --> 20
-    line [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 7, 7]
+    line [0, 0, 0, 0, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7]
   ```
 
   </details>
@@ -705,7 +705,7 @@ Feature Request: Add comptime Functionality Similar to ZigLang to Dart [dart-lan
   </sub>
 
 <a name="dart-lang-sdk-65203-graph"></a>
-### [breaking change] Drop pre-3.0 language versions in Dart 4
+### ☂️ [language][breaking] Drop pre-3.0 language versions
   <sub>[dart-lang/sdk#65203](https://github.com/dart-lang/sdk/issues/65203) &mdash; 5 total reactions, 5 recent reactions</sub><br />
   <sub>
   <details>
