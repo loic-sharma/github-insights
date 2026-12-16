@@ -17,10 +17,10 @@ SIMD tracking issue. [dart-lang/sdk#64170](https://github.com/dart-lang/sdk/issu
 Code Push / Hot Update / out of band updates [flutter/flutter#14330](https://github.com/flutter/flutter/issues/14330) | 2048 | [9](#flutter-flutter-14330-graph)
 [tools] FlutterGeneratedPluginSwiftPackage deployment target not bumped during `flutter pub get` [flutter/flutter#186804](https://github.com/flutter/flutter/issues/186804) | 35 | [9](#flutter-flutter-186804-graph)
 `dart fix` should apply fixes from plugins [dart-lang/sdk#61822](https://github.com/dart-lang/sdk/issues/61822) | 33 | [8](#dart-lang-sdk-61822-graph)
+Password manager autofill does not work on web [flutter/flutter#174773](https://github.com/flutter/flutter/issues/174773) | 29 | [8](#flutter-flutter-174773-graph)
 Use a real/persistent ByteStore in analyzer plugins [dart-lang/sdk#64202](https://github.com/dart-lang/sdk/issues/64202) | 11 | [8](#dart-lang-sdk-64202-graph)
 An invariant core library [dart-lang/language#4785](https://github.com/dart-lang/language/issues/4785) | 8 | [8](#dart-lang-language-4785-graph)
 Should we make all untyped uninferred variables an error? [dart-lang/language#4856](https://github.com/dart-lang/language/issues/4856) | 8 | [8](#dart-lang-language-4856-graph)
-Implement PlatformView support on Windows [flutter/flutter#31713](https://github.com/flutter/flutter/issues/31713) | 501 | [7](#flutter-flutter-31713-graph)
 
 ## Trending issues by team
 
@@ -81,7 +81,7 @@ Issue | Total reactions | Recent reactions
 `team-text-input` and `a: text input` issues that received the most reactions from 2026-09-14 to 2026-12-16.
 Issue | Total reactions | Recent reactions
 -- | -- | --
-Password manager autofill does not work on web [flutter/flutter#174773](https://github.com/flutter/flutter/issues/174773) | 28 | [7](#flutter-flutter-174773-graph)
+Password manager autofill does not work on web [flutter/flutter#174773](https://github.com/flutter/flutter/issues/174773) | 29 | [8](#flutter-flutter-174773-graph)
 Spellcheck on Flutter Web [flutter/flutter#40682](https://github.com/flutter/flutter/issues/40682) | 96 | [6](#flutter-flutter-40682-graph)
 Let iOS keyboard dismissal synchronize with scroll [flutter/flutter#57609](https://github.com/flutter/flutter/issues/57609) | 125 | 2
 Semi-transparent keyboard on iOS 26 reveals widgets that do not draw under it [flutter/flutter#179482](https://github.com/flutter/flutter/issues/179482) | 21 | 2
@@ -90,8 +90,8 @@ TextField with lots of text can hang app [flutter/flutter#90063](https://github.
 Missing default context menu buttons on each platform [flutter/flutter#107578](https://github.com/flutter/flutter/issues/107578) | 25 | 1
 Image Keyboard for other platforms [flutter/flutter#132577](https://github.com/flutter/flutter/issues/132577) | 20 | 1
 Allow custom spacing between helperText, errorText and border on InputDecoration [flutter/flutter#68117](https://github.com/flutter/flutter/issues/68117) | 19 | 1
-`suffixIcon/prefixIcon` alignment in an growing multiline TextField [flutter/flutter#95920](https://github.com/flutter/flutter/issues/95920) | 18 | 1
 [Proposal] Align prefixIcon with input text [flutter/flutter#91174](https://github.com/flutter/flutter/issues/91174) | 18 | 1
+`suffixIcon/prefixIcon` alignment in an growing multiline TextField [flutter/flutter#95920](https://github.com/flutter/flutter/issues/95920) | 18 | 1
 TextField TextInputType "name" overrides TextCapitalization "words" [flutter/flutter#67282](https://github.com/flutter/flutter/issues/67282) | 16 | 1
 Add a way to detect keyboard language [flutter/flutter#25841](https://github.com/flutter/flutter/issues/25841) | 183 | 0
 Ability to change the keyboard language programmatically [flutter/flutter#99606](https://github.com/flutter/flutter/issues/99606) | 135 | 0
@@ -151,8 +151,8 @@ Support home and lock screen widgets [flutter/flutter#26134](https://github.com/
 TextOverflow.ellipsis not applied properly with multi-line Text with maxLines set [flutter/flutter#50168](https://github.com/flutter/flutter/issues/50168) | 47 | 1
 Text decoration underline is not aligning some characters or space [flutter/flutter#42833](https://github.com/flutter/flutter/issues/42833) | 45 | 1
 [Text widget] Emojis do not center correctly [flutter/flutter#119623](https://github.com/flutter/flutter/issues/119623) | 21 | 1
-Image Keyboard for other platforms [flutter/flutter#132577](https://github.com/flutter/flutter/issues/132577) | 20 | 1
 Internationalized words in text widgets are not centered vertically. [flutter/flutter#42925](https://github.com/flutter/flutter/issues/42925) | 20 | 1
+Image Keyboard for other platforms [flutter/flutter#132577](https://github.com/flutter/flutter/issues/132577) | 20 | 1
 [Impeller] Provide an API for loading Shader at runtime (and tooling support for producing them) [flutter/flutter#166944](https://github.com/flutter/flutter/issues/166944) | 17 | 1
 
 ### Platforms
@@ -177,7 +177,7 @@ Flutter: Cleaning Xcode workspace takes 2-3 minutes [flutter/flutter#173940](htt
 Flutter can receive touches even when hidden behind another native ViewController [flutter/flutter#14720](https://github.com/flutter/flutter/issues/14720) | 30 | 1
 Support multiple windows on iPad/iPhone Duo [flutter/flutter#48838](https://github.com/flutter/flutter/issues/48838) | 30 | 1
 [ios 26] iPadOS 26 window mode window control buttons on top left corner blocks the back button [flutter/flutter#170461](https://github.com/flutter/flutter/issues/170461) | 19 | 1
-iOS app extension errors with "Cycle inside Runner" when "Thin Binary" Build Phase is before "Embed Foundation Extensions" [flutter/flutter#135056](https://github.com/flutter/flutter/issues/135056) | 18 | 1
+[camera] Provide an option to choose video encoder for iOS [flutter/flutter#83074](https://github.com/flutter/flutter/issues/83074) | 18 | 1
 
 #### Android
 
@@ -199,7 +199,7 @@ Firebase Test Lab Robo Test support [flutter/flutter#36681](https://github.com/f
 Can't resolve symbol io.flutter.plugin dependency [flutter/flutter#19830](https://github.com/flutter/flutter/issues/19830) | 120 | 0
 Provide background Service and WorkManager execution out of the box for Dart execution [flutter/flutter#22234](https://github.com/flutter/flutter/issues/22234) | 105 | 0
 Support making Android Wear apps [flutter/flutter#2057](https://github.com/flutter/flutter/issues/2057) | 102 | 0
-[webview_flutter] Provide callback/error for unsupported content types (e.g., PDF) [flutter/flutter#48245](https://github.com/flutter/flutter/issues/48245) | 95 | 0
+Possibility to give Widgets a name in the view hierarchy (so the Play Store "Pre-launch report" Sign-in credentials can be configured) [flutter/flutter#16921](https://github.com/flutter/flutter/issues/16921) | 95 | 0
 
 #### Web
 
@@ -207,7 +207,7 @@ Support making Android Wear apps [flutter/flutter#2057](https://github.com/flutt
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
-Password manager autofill does not work on web [flutter/flutter#174773](https://github.com/flutter/flutter/issues/174773) | 28 | [7](#flutter-flutter-174773-graph)
+Password manager autofill does not work on web [flutter/flutter#174773](https://github.com/flutter/flutter/issues/174773) | 29 | [8](#flutter-flutter-174773-graph)
 Spellcheck on Flutter Web [flutter/flutter#40682](https://github.com/flutter/flutter/issues/40682) | 96 | [6](#flutter-flutter-40682-graph)
 [web] ☂️  WebParagraph (Enhanced TextMetrics API) [flutter/flutter#172561](https://github.com/flutter/flutter/issues/172561) | 168 | 4
 [web] Scroll is not recognized by the browser [flutter/flutter#69529](https://github.com/flutter/flutter/issues/69529) | 214 | 2
@@ -230,7 +230,7 @@ Improve the indexability (SEO) of Flutter apps on the web  [flutter/flutter#4678
 Issue | Total reactions | Recent reactions
 -- | -- | --
 Implement PlatformView support on Windows [flutter/flutter#31713](https://github.com/flutter/flutter/issues/31713) | 501 | [7](#flutter-flutter-31713-graph)
-[Proposal] - Support high refresh rate (> 60) on Linux [flutter/flutter#183703](https://github.com/flutter/flutter/issues/183703) | 23 | [5](#flutter-flutter-183703-graph)
+[Proposal] - Support high refresh rate (> 60) on Linux [flutter/flutter#183703](https://github.com/flutter/flutter/issues/183703) | 24 | [6](#flutter-flutter-183703-graph)
 Avoid requiring Visual Studio for Windows development [flutter/flutter#77638](https://github.com/flutter/flutter/issues/77638) | 93 | 3
 [Windows Arm64] Create Flutter SDK for Windows Arm64 [flutter/flutter#136417](https://github.com/flutter/flutter/issues/136417) | 34 | 3
 macOS: Failed to foreground app; open returned 1 on Flutter 3.35.x [flutter/flutter#176850](https://github.com/flutter/flutter/issues/176850) | 18 | 3
@@ -251,7 +251,7 @@ Middle Mouse Button Scrolling [flutter/flutter#66537](https://github.com/flutter
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
-Password manager autofill does not work on web [flutter/flutter#174773](https://github.com/flutter/flutter/issues/174773) | 28 | [7](#flutter-flutter-174773-graph)
+Password manager autofill does not work on web [flutter/flutter#174773](https://github.com/flutter/flutter/issues/174773) | 29 | [8](#flutter-flutter-174773-graph)
 Spellcheck on Flutter Web [flutter/flutter#40682](https://github.com/flutter/flutter/issues/40682) | 96 | [6](#flutter-flutter-40682-graph)
 [web] ☂️  WebParagraph (Enhanced TextMetrics API) [flutter/flutter#172561](https://github.com/flutter/flutter/issues/172561) | 168 | 4
 [web] Scroll is not recognized by the browser [flutter/flutter#69529](https://github.com/flutter/flutter/issues/69529) | 214 | 2
@@ -278,8 +278,8 @@ SIMD tracking issue. [dart-lang/sdk#64170](https://github.com/dart-lang/sdk/issu
 `dart fix` should apply fixes from plugins [dart-lang/sdk#61822](https://github.com/dart-lang/sdk/issues/61822) | 33 | [8](#dart-lang-sdk-61822-graph)
 Use a real/persistent ByteStore in analyzer plugins [dart-lang/sdk#64202](https://github.com/dart-lang/sdk/issues/64202) | 11 | [8](#dart-lang-sdk-64202-graph)
 [analysis_server_plugin] Extremely slow [dart-lang/sdk#63292](https://github.com/dart-lang/sdk/issues/63292) | 13 | [7](#dart-lang-sdk-63292-graph)
+Enable post quantum (hybrid) TLS key exchange in `dart:io` (X25519MLKEM768) [dart-lang/sdk#63670](https://github.com/dart-lang/sdk/issues/63670) | 10 | [7](#dart-lang-sdk-63670-graph)
 Find references/rename miss implicit uses of a `call` method [dart-lang/sdk#64619](https://github.com/dart-lang/sdk/issues/64619) | 7 | [7](#dart-lang-sdk-64619-graph)
-Enable post quantum (hybrid) TLS key exchange in `dart:io` (X25519MLKEM768) [dart-lang/sdk#63670](https://github.com/dart-lang/sdk/issues/63670) | 9 | [6](#dart-lang-sdk-63670-graph)
 ☂️ [language][breaking] Drop pre-3.0 language versions [dart-lang/sdk#65203](https://github.com/dart-lang/sdk/issues/65203) | 5 | [5](#dart-lang-sdk-65203-graph)
 Support creating files and sockets from file descriptors [dart-lang/sdk#46196](https://github.com/dart-lang/sdk/issues/46196) | 44 | 4
 [hook] `hook/generate.dart` 🪝 [dart-lang/sdk#56512](https://github.com/dart-lang/sdk/issues/56512) | 15 | 4
@@ -287,7 +287,7 @@ Proposal: doc comment references should not support call syntax, `[foo()]` [dart
 [Dot shorthands] A new lint and fix to prefer dot shorthands [dart-lang/sdk#61957](https://github.com/dart-lang/sdk/issues/61957) | 85 | 3
 Add support for Certificate Transparency [dart-lang/sdk#43352](https://github.com/dart-lang/sdk/issues/43352) | 31 | 3
 Manage the `dart.` namespace of the compilation environment. [dart-lang/sdk#54785](https://github.com/dart-lang/sdk/issues/54785) | 20 | 3
-Disabled CA certificates on android are trusted by Dart [dart-lang/sdk#48056](https://github.com/dart-lang/sdk/issues/48056) | 11 | 3
+HttpClient should honor user-installed certificates on Android [dart-lang/sdk#50435](https://github.com/dart-lang/sdk/issues/50435) | 11 | 3
 
 ### Dart language
 
@@ -500,6 +500,23 @@ Feature Request: Add comptime Functionality Similar to ZigLang to Dart [dart-lan
   </details>
   </sub>
 
+<a name="flutter-flutter-174773-graph"></a>
+### Password manager autofill does not work on web
+  <sub>[flutter/flutter#174773](https://github.com/flutter/flutter/issues/174773) &mdash; 29 total reactions, 8 recent reactions</sub><br />
+  <sub>
+  <details>
+  <summary>Graph...</summary>
+
+  ```mermaid
+  xychart-beta
+    x-axis "Week" [Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14]
+    y-axis "Reactions"
+    line [21, 22, 23, 24, 24, 24, 24, 25, 26, 27, 27, 27, 28, 29]
+  ```
+
+  </details>
+  </sub>
+
 <a name="dart-lang-sdk-64202-graph"></a>
 ### Use a real/persistent ByteStore in analyzer plugins
   <sub>[dart-lang/sdk#64202](https://github.com/dart-lang/sdk/issues/64202) &mdash; 11 total reactions, 8 recent reactions</sub><br />
@@ -568,23 +585,6 @@ Feature Request: Add comptime Functionality Similar to ZigLang to Dart [dart-lan
   </details>
   </sub>
 
-<a name="flutter-flutter-174773-graph"></a>
-### Password manager autofill does not work on web
-  <sub>[flutter/flutter#174773](https://github.com/flutter/flutter/issues/174773) &mdash; 28 total reactions, 7 recent reactions</sub><br />
-  <sub>
-  <details>
-  <summary>Graph...</summary>
-
-  ```mermaid
-  xychart-beta
-    x-axis "Week" [Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14]
-    y-axis "Reactions"
-    line [21, 22, 23, 24, 24, 24, 24, 25, 26, 27, 27, 27, 28, 28]
-  ```
-
-  </details>
-  </sub>
-
 <a name="dart-lang-language-1759-graph"></a>
 ### `async*` methods should start synchronously when their streams are listened to.
   <sub>[dart-lang/language#1759](https://github.com/dart-lang/language/issues/1759) &mdash; 15 total reactions, 7 recent reactions</sub><br />
@@ -619,9 +619,9 @@ Feature Request: Add comptime Functionality Similar to ZigLang to Dart [dart-lan
   </details>
   </sub>
 
-<a name="dart-lang-language-4840-graph"></a>
-### Restrict `for (id in ...)` to local variables.
-  <sub>[dart-lang/language#4840](https://github.com/dart-lang/language/issues/4840) &mdash; 7 total reactions, 7 recent reactions</sub><br />
+<a name="dart-lang-sdk-63670-graph"></a>
+### Enable post quantum (hybrid) TLS key exchange in `dart:io` (X25519MLKEM768)
+  <sub>[dart-lang/sdk#63670](https://github.com/dart-lang/sdk/issues/63670) &mdash; 10 total reactions, 7 recent reactions</sub><br />
   <sub>
   <details>
   <summary>Graph...</summary>
@@ -630,7 +630,7 @@ Feature Request: Add comptime Functionality Similar to ZigLang to Dart [dart-lan
   xychart-beta
     x-axis "Week" [Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14]
     y-axis "Reactions" 0 --> 20
-    line [0, 0, 0, 0, 0, 0, 0, 0, 5, 6, 7, 7, 7, 7]
+    line [0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 3, 7, 9, 10]
   ```
 
   </details>
@@ -653,6 +653,23 @@ Feature Request: Add comptime Functionality Similar to ZigLang to Dart [dart-lan
   </details>
   </sub>
 
+<a name="dart-lang-language-4840-graph"></a>
+### Restrict `for (id in ...)` to local variables.
+  <sub>[dart-lang/language#4840](https://github.com/dart-lang/language/issues/4840) &mdash; 7 total reactions, 7 recent reactions</sub><br />
+  <sub>
+  <details>
+  <summary>Graph...</summary>
+
+  ```mermaid
+  xychart-beta
+    x-axis "Week" [Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14]
+    y-axis "Reactions" 0 --> 20
+    line [0, 0, 0, 0, 0, 0, 0, 0, 5, 6, 7, 7, 7, 7]
+  ```
+
+  </details>
+  </sub>
+
 <a name="flutter-flutter-40682-graph"></a>
 ### Spellcheck on Flutter Web
   <sub>[flutter/flutter#40682](https://github.com/flutter/flutter/issues/40682) &mdash; 96 total reactions, 6 recent reactions</sub><br />
@@ -670,26 +687,9 @@ Feature Request: Add comptime Functionality Similar to ZigLang to Dart [dart-lan
   </details>
   </sub>
 
-<a name="dart-lang-sdk-63670-graph"></a>
-### Enable post quantum (hybrid) TLS key exchange in `dart:io` (X25519MLKEM768)
-  <sub>[dart-lang/sdk#63670](https://github.com/dart-lang/sdk/issues/63670) &mdash; 9 total reactions, 6 recent reactions</sub><br />
-  <sub>
-  <details>
-  <summary>Graph...</summary>
-
-  ```mermaid
-  xychart-beta
-    x-axis "Week" [Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14]
-    y-axis "Reactions" 0 --> 20
-    line [0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 3, 7, 9, 9]
-  ```
-
-  </details>
-  </sub>
-
 <a name="flutter-flutter-183703-graph"></a>
 ### [Proposal] - Support high refresh rate (> 60) on Linux
-  <sub>[flutter/flutter#183703](https://github.com/flutter/flutter/issues/183703) &mdash; 23 total reactions, 5 recent reactions</sub><br />
+  <sub>[flutter/flutter#183703](https://github.com/flutter/flutter/issues/183703) &mdash; 24 total reactions, 6 recent reactions</sub><br />
   <sub>
   <details>
   <summary>Graph...</summary>
@@ -698,7 +698,7 @@ Feature Request: Add comptime Functionality Similar to ZigLang to Dart [dart-lan
   xychart-beta
     x-axis "Week" [Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14]
     y-axis "Reactions"
-    line [18, 18, 18, 19, 21, 21, 21, 21, 22, 22, 23, 23, 23, 23]
+    line [18, 18, 18, 19, 21, 21, 21, 21, 22, 22, 23, 23, 23, 24]
   ```
 
   </details>
