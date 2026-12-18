@@ -2,16 +2,16 @@
 
 ## Trending issues
 
-Issues that received the most reactions from 2026-09-14 to 2026-12-17.
+Issues that received the most reactions from 2026-09-14 to 2026-12-18.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
 [Impeller] Implement Wide Gamut colors for Vulkan [flutter/flutter#127852](https://github.com/flutter/flutter/issues/127852) | 126 | [52](#flutter-flutter-127852-graph)
 ☂️ Bring Material 3 Expressive to Flutter [flutter/flutter#168813](https://github.com/flutter/flutter/issues/168813) | 835 | [17](#flutter-flutter-168813-graph)
 Investigate migrating to JSON Xcode project file format [flutter/flutter#193474](https://github.com/flutter/flutter/issues/193474) | 17 | [17](#flutter-flutter-193474-graph)
+[iOS 27 / Xcode 27.3] flutter run hangs at "device process attach": LLDB creates no target (workaround: create target before attach) [flutter/flutter#198588](https://github.com/flutter/flutter/issues/198588) | 17 | [17](#flutter-flutter-198588-graph)
 Support for iOS 26 “Liquid Glass” Design in Cupertino Widgets [flutter/flutter#170310](https://github.com/flutter/flutter/issues/170310) | 734 | [14](#flutter-flutter-170310-graph)
 [wimp] Impeller for web ☂️  [flutter/flutter#174980](https://github.com/flutter/flutter/issues/174980) | 67 | [14](#flutter-flutter-174980-graph)
-[iOS 27 / Xcode 27.3] flutter run hangs at "device process attach": LLDB creates no target (workaround: create target before attach) [flutter/flutter#198588](https://github.com/flutter/flutter/issues/198588) | 14 | [14](#flutter-flutter-198588-graph)
 Ctrl+F support, finding text on a page (even when scrolled off screen) [flutter/flutter#65504](https://github.com/flutter/flutter/issues/65504) | 283 | [13](#flutter-flutter-65504-graph)
 Find references/rename ignore declarations in a non-default conditional import/export variant [dart-lang/sdk#64617](https://github.com/dart-lang/sdk/issues/64617) | 11 | [11](#dart-lang-sdk-64617-graph)
 Code Push / Hot Update / out of band updates [flutter/flutter#14330](https://github.com/flutter/flutter/issues/14330) | 2049 | [10](#flutter-flutter-14330-graph)
@@ -28,7 +28,7 @@ Use a real/persistent ByteStore in analyzer plugins [dart-lang/sdk#64202](https:
 
 #### Framework
 
-`team-framework` issues that received the most reactions from 2026-09-14 to 2026-12-17.
+`team-framework` issues that received the most reactions from 2026-09-14 to 2026-12-18.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -50,13 +50,13 @@ PopScope does not invoke `onPopInvoked` for iOS back gesture when `canPop` set t
 
 #### Design
 
-`team-design` issues that received the most reactions from 2026-09-14 to 2026-12-17.
+`team-design` issues that received the most reactions from 2026-09-14 to 2026-12-18.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
 ☂️ Bring Material 3 Expressive to Flutter [flutter/flutter#168813](https://github.com/flutter/flutter/issues/168813) | 835 | [17](#flutter-flutter-168813-graph)
 Support for iOS 26 “Liquid Glass” Design in Cupertino Widgets [flutter/flutter#170310](https://github.com/flutter/flutter/issues/170310) | 734 | [14](#flutter-flutter-170310-graph)
-Support Material Symbols  [flutter/flutter#102560](https://github.com/flutter/flutter/issues/102560) | 163 | 3
+Support Material Symbols  [flutter/flutter#102560](https://github.com/flutter/flutter/issues/102560) | 164 | 4
 Ability to use TimePicker outside a dialog [flutter/flutter#76053](https://github.com/flutter/flutter/issues/76053) | 37 | 3
 [packages] Migrate packages to material_ui and cupertino_ui [flutter/flutter#191322](https://github.com/flutter/flutter/issues/191322) | 20 | 3
 ☂️ [design] Decouple Material and Cupertino libraries from the Flutter SDK [flutter/flutter#101479](https://github.com/flutter/flutter/issues/101479) | 1022 | 2
@@ -72,13 +72,13 @@ Investigate adaptive width and alignment properties for SnackBar [flutter/flutte
 
 #### Cupertino
 
-`f: cupertino` issues that received the most reactions from 2026-09-14 to 2026-12-17.
+`f: cupertino` issues that received the most reactions from 2026-09-14 to 2026-12-18.
 Issue | Total reactions | Recent reactions
 -- | -- | --
 
 #### Text input
 
-`team-text-input` and `a: text input` issues that received the most reactions from 2026-09-14 to 2026-12-17.
+`team-text-input` and `a: text input` issues that received the most reactions from 2026-09-14 to 2026-12-18.
 Issue | Total reactions | Recent reactions
 -- | -- | --
 Password manager autofill does not work on web [flutter/flutter#174773](https://github.com/flutter/flutter/issues/174773) | 29 | [8](#flutter-flutter-174773-graph)
@@ -90,8 +90,8 @@ TextField with lots of text can hang app [flutter/flutter#90063](https://github.
 Missing default context menu buttons on each platform [flutter/flutter#107578](https://github.com/flutter/flutter/issues/107578) | 25 | 1
 Image Keyboard for other platforms [flutter/flutter#132577](https://github.com/flutter/flutter/issues/132577) | 20 | 1
 Allow custom spacing between helperText, errorText and border on InputDecoration [flutter/flutter#68117](https://github.com/flutter/flutter/issues/68117) | 19 | 1
-`suffixIcon/prefixIcon` alignment in an growing multiline TextField [flutter/flutter#95920](https://github.com/flutter/flutter/issues/95920) | 18 | 1
 [Proposal] Align prefixIcon with input text [flutter/flutter#91174](https://github.com/flutter/flutter/issues/91174) | 18 | 1
+`suffixIcon/prefixIcon` alignment in an growing multiline TextField [flutter/flutter#95920](https://github.com/flutter/flutter/issues/95920) | 18 | 1
 TextField TextInputType "name" overrides TextCapitalization "words" [flutter/flutter#67282](https://github.com/flutter/flutter/issues/67282) | 16 | 1
 Add a way to detect keyboard language [flutter/flutter#25841](https://github.com/flutter/flutter/issues/25841) | 183 | 0
 Ability to change the keyboard language programmatically [flutter/flutter#99606](https://github.com/flutter/flutter/issues/99606) | 135 | 0
@@ -99,7 +99,7 @@ Flutter should be able to interact with host clipboard for rich content [flutter
 
 #### Accessibility
 
-`team-accessibility` issues that received the most reactions from 2026-09-14 to 2026-12-17.
+`team-accessibility` issues that received the most reactions from 2026-09-14 to 2026-12-18.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -107,14 +107,14 @@ Issue | Total reactions | Recent reactions
 
 #### go_router
 
-`team-go_router` issues that received the most reactions from 2026-09-14 to 2026-12-17.
+`team-go_router` issues that received the most reactions from 2026-09-14 to 2026-12-18.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
 
 ### Tool
 
-`team-tool` issues that received the most reactions from 2026-09-14 to 2026-12-17.
+`team-tool` issues that received the most reactions from 2026-09-14 to 2026-12-18.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -136,7 +136,7 @@ Enable hot restart on profile mode [flutter/flutter#37987](https://github.com/fl
 
 ### Engine
 
-`team-engine` issues that received the most reactions from 2026-09-14 to 2026-12-17.
+`team-engine` issues that received the most reactions from 2026-09-14 to 2026-12-18.
 Issue | Total reactions | Recent reactions
 -- | -- | --
 [Impeller] Implement Wide Gamut colors for Vulkan [flutter/flutter#127852](https://github.com/flutter/flutter/issues/127852) | 126 | [52](#flutter-flutter-127852-graph)
@@ -151,20 +151,20 @@ Support home and lock screen widgets [flutter/flutter#26134](https://github.com/
 TextOverflow.ellipsis not applied properly with multi-line Text with maxLines set [flutter/flutter#50168](https://github.com/flutter/flutter/issues/50168) | 47 | 1
 Text decoration underline is not aligning some characters or space [flutter/flutter#42833](https://github.com/flutter/flutter/issues/42833) | 45 | 1
 [Text widget] Emojis do not center correctly [flutter/flutter#119623](https://github.com/flutter/flutter/issues/119623) | 21 | 1
-Internationalized words in text widgets are not centered vertically. [flutter/flutter#42925](https://github.com/flutter/flutter/issues/42925) | 20 | 1
 Image Keyboard for other platforms [flutter/flutter#132577](https://github.com/flutter/flutter/issues/132577) | 20 | 1
+Internationalized words in text widgets are not centered vertically. [flutter/flutter#42925](https://github.com/flutter/flutter/issues/42925) | 20 | 1
 [Impeller] Provide an API for loading Shader at runtime (and tooling support for producing them) [flutter/flutter#166944](https://github.com/flutter/flutter/issues/166944) | 17 | 1
 
 ### Platforms
 
 #### iOS
 
-`team-ios` issues that received the most reactions from 2026-09-14 to 2026-12-17.
+`team-ios` issues that received the most reactions from 2026-09-14 to 2026-12-18.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
 Investigate migrating to JSON Xcode project file format [flutter/flutter#193474](https://github.com/flutter/flutter/issues/193474) | 17 | [17](#flutter-flutter-193474-graph)
-[iOS 27 / Xcode 27.3] flutter run hangs at "device process attach": LLDB creates no target (workaround: create target before attach) [flutter/flutter#198588](https://github.com/flutter/flutter/issues/198588) | 14 | [14](#flutter-flutter-198588-graph)
+[iOS 27 / Xcode 27.3] flutter run hangs at "device process attach": LLDB creates no target (workaround: create target before attach) [flutter/flutter#198588](https://github.com/flutter/flutter/issues/198588) | 17 | [17](#flutter-flutter-198588-graph)
 [iPhone Duo] Proposal: populate MediaQuery.displayFeatures on iOS for iPhone Duo (foldable) [flutter/flutter#192515](https://github.com/flutter/flutter/issues/192515) | 26 | [10](#flutter-flutter-192515-graph)
 [tools] FlutterGeneratedPluginSwiftPackage deployment target not bumped during `flutter pub get` [flutter/flutter#186804](https://github.com/flutter/flutter/issues/186804) | 35 | [9](#flutter-flutter-186804-graph)
 Flutter adds additional one frame touch latency compared to native [flutter/flutter#110431](https://github.com/flutter/flutter/issues/110431) | 382 | 4
@@ -176,12 +176,12 @@ Font weight is too light in light mode and too heavy in dark mode [flutter/flutt
 ☂️ Add Swift Package Manager compatibility [flutter/flutter#126005](https://github.com/flutter/flutter/issues/126005) | 173 | 1
 Flutter: Cleaning Xcode workspace takes 2-3 minutes [flutter/flutter#173940](https://github.com/flutter/flutter/issues/173940) | 45 | 1
 [SwiftPM] ☂ Allow Swift Package Manager to be used with Add to App [flutter/flutter#146957](https://github.com/flutter/flutter/issues/146957) | 35 | 1
-Support multiple windows on iPad/iPhone Duo [flutter/flutter#48838](https://github.com/flutter/flutter/issues/48838) | 30 | 1
 Flutter can receive touches even when hidden behind another native ViewController [flutter/flutter#14720](https://github.com/flutter/flutter/issues/14720) | 30 | 1
+Support multiple windows on iPad/iPhone Duo [flutter/flutter#48838](https://github.com/flutter/flutter/issues/48838) | 30 | 1
 
 #### Android
 
-`team-android` issues that received the most reactions from 2026-09-14 to 2026-12-17.
+`team-android` issues that received the most reactions from 2026-09-14 to 2026-12-18.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -203,7 +203,7 @@ Possibility to give Widgets a name in the view hierarchy (so the Play Store "Pre
 
 #### Web
 
-`team-web` issues that received the most reactions from 2026-09-14 to 2026-12-17.
+`team-web` issues that received the most reactions from 2026-09-14 to 2026-12-18.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -218,14 +218,14 @@ Support Firefox as a browser in flutter run [flutter/flutter#55324](https://gith
 Finished with error: Failed to establish connection with the application instance in Chrome. [flutter/flutter#49482](https://github.com/flutter/flutter/issues/49482) | 56 | 1
 [web]: No back/forward gesture support on iOS and MacOS browsers [flutter/flutter#76478](https://github.com/flutter/flutter/issues/76478) | 45 | 1
 Support Microsoft Edge on Mac and Linux in flutter run [flutter/flutter#78153](https://github.com/flutter/flutter/issues/78153) | 30 | 1
-[Web]: Proposal to Stop downloading google font roboto when the app uses global custom font [flutter/flutter#136118](https://github.com/flutter/flutter/issues/136118) | 27 | 1
 [web] Allow dynamic loading of font assets from `pubspec.yaml` [flutter/flutter#122282](https://github.com/flutter/flutter/issues/122282) | 27 | 1
+[Web]: Proposal to Stop downloading google font roboto when the app uses global custom font [flutter/flutter#136118](https://github.com/flutter/flutter/issues/136118) | 27 | 1
 Implement PlatformDispatcher.onError for web [flutter/flutter#100277](https://github.com/flutter/flutter/issues/100277) | 18 | 1
 Improve the indexability (SEO) of Flutter apps on the web  [flutter/flutter#46789](https://github.com/flutter/flutter/issues/46789) | 887 | 0
 
 #### Desktop
 
-`team-windows`, `team-macos`, and `team-linux` issues that received the most reactions from 2026-09-14 to 2026-12-17.
+`team-windows`, `team-macos`, and `team-linux` issues that received the most reactions from 2026-09-14 to 2026-12-18.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -247,7 +247,7 @@ Middle Mouse Button Scrolling [flutter/flutter#66537](https://github.com/flutter
 
 ### Ecosystem
 
-`team-ecosystem` issues that received the most reactions from 2026-09-14 to 2026-12-17.
+`team-ecosystem` issues that received the most reactions from 2026-09-14 to 2026-12-18.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -262,14 +262,14 @@ Support Firefox as a browser in flutter run [flutter/flutter#55324](https://gith
 Finished with error: Failed to establish connection with the application instance in Chrome. [flutter/flutter#49482](https://github.com/flutter/flutter/issues/49482) | 56 | 1
 [web]: No back/forward gesture support on iOS and MacOS browsers [flutter/flutter#76478](https://github.com/flutter/flutter/issues/76478) | 45 | 1
 Support Microsoft Edge on Mac and Linux in flutter run [flutter/flutter#78153](https://github.com/flutter/flutter/issues/78153) | 30 | 1
-[Web]: Proposal to Stop downloading google font roboto when the app uses global custom font [flutter/flutter#136118](https://github.com/flutter/flutter/issues/136118) | 27 | 1
 [web] Allow dynamic loading of font assets from `pubspec.yaml` [flutter/flutter#122282](https://github.com/flutter/flutter/issues/122282) | 27 | 1
+[Web]: Proposal to Stop downloading google font roboto when the app uses global custom font [flutter/flutter#136118](https://github.com/flutter/flutter/issues/136118) | 27 | 1
 Implement PlatformDispatcher.onError for web [flutter/flutter#100277](https://github.com/flutter/flutter/issues/100277) | 18 | 1
 Improve the indexability (SEO) of Flutter apps on the web  [flutter/flutter#46789](https://github.com/flutter/flutter/issues/46789) | 887 | 0
 
 ### Dart SDK
 
-`dart-lang/sdk` issues that received the most reactions from 2026-09-14 to 2026-12-17.
+`dart-lang/sdk` issues that received the most reactions from 2026-09-14 to 2026-12-18.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -291,7 +291,7 @@ Disabled CA certificates on android are trusted by Dart [dart-lang/sdk#48056](ht
 
 ### Dart language
 
-`dart-lang/language` issues that received the most reactions from 2026-09-14 to 2026-12-17.
+`dart-lang/language` issues that received the most reactions from 2026-09-14 to 2026-12-18.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -364,6 +364,23 @@ Feature Request: Add comptime Functionality Similar to ZigLang to Dart [dart-lan
   </details>
   </sub>
 
+<a name="flutter-flutter-198588-graph"></a>
+### [iOS 27 / Xcode 27.3] flutter run hangs at "device process attach": LLDB creates no target (workaround: create target before attach)
+  <sub>[flutter/flutter#198588](https://github.com/flutter/flutter/issues/198588) &mdash; 17 total reactions, 17 recent reactions</sub><br />
+  <sub>
+  <details>
+  <summary>Graph...</summary>
+
+  ```mermaid
+  xychart-beta
+    x-axis "Week" [Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14]
+    y-axis "Reactions" 0 --> 20
+    line [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 17]
+  ```
+
+  </details>
+  </sub>
+
 <a name="flutter-flutter-170310-graph"></a>
 ### Support for iOS 26 “Liquid Glass” Design in Cupertino Widgets
   <sub>[flutter/flutter#170310](https://github.com/flutter/flutter/issues/170310) &mdash; 734 total reactions, 14 recent reactions</sub><br />
@@ -393,23 +410,6 @@ Feature Request: Add comptime Functionality Similar to ZigLang to Dart [dart-lan
     x-axis "Week" [Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14]
     y-axis "Reactions"
     line [55, 55, 57, 58, 59, 63, 63, 63, 63, 63, 64, 67, 67, 67]
-  ```
-
-  </details>
-  </sub>
-
-<a name="flutter-flutter-198588-graph"></a>
-### [iOS 27 / Xcode 27.3] flutter run hangs at "device process attach": LLDB creates no target (workaround: create target before attach)
-  <sub>[flutter/flutter#198588](https://github.com/flutter/flutter/issues/198588) &mdash; 14 total reactions, 14 recent reactions</sub><br />
-  <sub>
-  <details>
-  <summary>Graph...</summary>
-
-  ```mermaid
-  xychart-beta
-    x-axis "Week" [Sep 14, Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14]
-    y-axis "Reactions" 0 --> 20
-    line [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 14]
   ```
 
   </details>
