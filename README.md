@@ -7,7 +7,7 @@ Issues that received the most reactions from 2026-09-21 to 2026-12-21.
 Issue | Total reactions | Recent reactions
 -- | -- | --
 [Impeller] Implement Wide Gamut colors for Vulkan [flutter/flutter#127852](https://github.com/flutter/flutter/issues/127852) | 126 | [52](#flutter-flutter-127852-graph)
-[iOS 27 / Xcode 27.3] flutter run hangs at "device process attach": LLDB creates no target (workaround: create target before attach) [flutter/flutter#198588](https://github.com/flutter/flutter/issues/198588) | 20 | [20](#flutter-flutter-198588-graph)
+[iOS 27 / Xcode 27.3] flutter run hangs at "device process attach": LLDB creates no target (workaround: create target before attach) [flutter/flutter#198588](https://github.com/flutter/flutter/issues/198588) | 21 | [21](#flutter-flutter-198588-graph)
 Investigate migrating to JSON Xcode project file format [flutter/flutter#193474](https://github.com/flutter/flutter/issues/193474) | 18 | [18](#flutter-flutter-193474-graph)
 ☂️ Bring Material 3 Expressive to Flutter [flutter/flutter#168813](https://github.com/flutter/flutter/issues/168813) | 835 | [16](#flutter-flutter-168813-graph)
 Ctrl+F support, finding text on a page (even when scrolled off screen) [flutter/flutter#65504](https://github.com/flutter/flutter/issues/65504) | 283 | [13](#flutter-flutter-65504-graph)
@@ -15,8 +15,8 @@ Ctrl+F support, finding text on a page (even when scrolled off screen) [flutter/
 Find references/rename ignore declarations in a non-default conditional import/export variant [dart-lang/sdk#64617](https://github.com/dart-lang/sdk/issues/64617) | 11 | [11](#dart-lang-sdk-64617-graph)
 Code Push / Hot Update / out of band updates [flutter/flutter#14330](https://github.com/flutter/flutter/issues/14330) | 2049 | [10](#flutter-flutter-14330-graph)
 Support for iOS 26 “Liquid Glass” Design in Cupertino Widgets [flutter/flutter#170310](https://github.com/flutter/flutter/issues/170310) | 734 | [10](#flutter-flutter-170310-graph)
+[tools] FlutterGeneratedPluginSwiftPackage deployment target not bumped during `flutter pub get` [flutter/flutter#186804](https://github.com/flutter/flutter/issues/186804) | 36 | [10](#flutter-flutter-186804-graph)
 SIMD tracking issue. [dart-lang/sdk#64170](https://github.com/dart-lang/sdk/issues/64170) | 34 | [10](#dart-lang-sdk-64170-graph)
-[tools] FlutterGeneratedPluginSwiftPackage deployment target not bumped during `flutter pub get` [flutter/flutter#186804](https://github.com/flutter/flutter/issues/186804) | 35 | [9](#flutter-flutter-186804-graph)
 `dart fix` should apply fixes from plugins [dart-lang/sdk#61822](https://github.com/dart-lang/sdk/issues/61822) | 33 | [8](#dart-lang-sdk-61822-graph)
 Password manager autofill does not work on web [flutter/flutter#174773](https://github.com/flutter/flutter/issues/174773) | 29 | [8](#flutter-flutter-174773-graph)
 [iPhone Duo] Proposal: populate MediaQuery.displayFeatures on iOS for iPhone Duo (foldable) [flutter/flutter#192515](https://github.com/flutter/flutter/issues/192515) | 27 | [8](#flutter-flutter-192515-graph)
@@ -163,9 +163,9 @@ Import multiple Flutter modules in a native app [flutter/flutter#39707](https://
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
-[iOS 27 / Xcode 27.3] flutter run hangs at "device process attach": LLDB creates no target (workaround: create target before attach) [flutter/flutter#198588](https://github.com/flutter/flutter/issues/198588) | 20 | [20](#flutter-flutter-198588-graph)
+[iOS 27 / Xcode 27.3] flutter run hangs at "device process attach": LLDB creates no target (workaround: create target before attach) [flutter/flutter#198588](https://github.com/flutter/flutter/issues/198588) | 21 | [21](#flutter-flutter-198588-graph)
 Investigate migrating to JSON Xcode project file format [flutter/flutter#193474](https://github.com/flutter/flutter/issues/193474) | 18 | [18](#flutter-flutter-193474-graph)
-[tools] FlutterGeneratedPluginSwiftPackage deployment target not bumped during `flutter pub get` [flutter/flutter#186804](https://github.com/flutter/flutter/issues/186804) | 35 | [9](#flutter-flutter-186804-graph)
+[tools] FlutterGeneratedPluginSwiftPackage deployment target not bumped during `flutter pub get` [flutter/flutter#186804](https://github.com/flutter/flutter/issues/186804) | 36 | [10](#flutter-flutter-186804-graph)
 [iPhone Duo] Proposal: populate MediaQuery.displayFeatures on iOS for iPhone Duo (foldable) [flutter/flutter#192515](https://github.com/flutter/flutter/issues/192515) | 27 | [8](#flutter-flutter-192515-graph)
 [SwiftPM] Xcode build does not update the generated package's supported platforms [flutter/flutter#162196](https://github.com/flutter/flutter/issues/162196) | 45 | 4
 Flutter adds additional one frame touch latency compared to native [flutter/flutter#110431](https://github.com/flutter/flutter/issues/110431) | 382 | 3
@@ -198,8 +198,8 @@ Can't resolve symbol io.flutter.plugin dependency [flutter/flutter#19830](https:
 Provide background Service and WorkManager execution out of the box for Dart execution [flutter/flutter#22234](https://github.com/flutter/flutter/issues/22234) | 105 | 0
 Support making Android Wear apps [flutter/flutter#2057](https://github.com/flutter/flutter/issues/2057) | 102 | 0
 Add support for Android 13 per-app language preferences  [flutter/flutter#109842](https://github.com/flutter/flutter/issues/109842) | 101 | 0
-[webview_flutter] Provide callback/error for unsupported content types (e.g., PDF) [flutter/flutter#48245](https://github.com/flutter/flutter/issues/48245) | 95 | 0
 Possibility to give Widgets a name in the view hierarchy (so the Play Store "Pre-launch report" Sign-in credentials can be configured) [flutter/flutter#16921](https://github.com/flutter/flutter/issues/16921) | 95 | 0
+[webview_flutter] Provide callback/error for unsupported content types (e.g., PDF) [flutter/flutter#48245](https://github.com/flutter/flutter/issues/48245) | 95 | 0
 
 #### Web
 
@@ -238,12 +238,12 @@ macOS: Failed to foreground app; open returned 1 on Flutter 3.35.x [flutter/flut
 App freezes when GPU is disabled while the app is running [flutter/flutter#124194](https://github.com/flutter/flutter/issues/124194) | 25 | 2
 [Feature Request] Implement Cross-Compilation for Linux Arm64 on Linux x86_64 [flutter/flutter#148439](https://github.com/flutter/flutter/issues/148439) | 15 | 2
 [video_player] Add Windows support [flutter/flutter#37673](https://github.com/flutter/flutter/issues/37673) | 201 | 1
+Implement PlatformView support on Linux [flutter/flutter#41724](https://github.com/flutter/flutter/issues/41724) | 150 | 1
 [camera] Add Linux support [flutter/flutter#41710](https://github.com/flutter/flutter/issues/41710) | 77 | 1
 [in_app_purchase] Add support for Windows Store [flutter/flutter#97050](https://github.com/flutter/flutter/issues/97050) | 75 | 1
 [Windows] ☂️  Add support for Arm64 as a target [flutter/flutter#62597](https://github.com/flutter/flutter/issues/62597) | 67 | 1
 Middle Mouse Button Scrolling [flutter/flutter#66537](https://github.com/flutter/flutter/issues/66537) | 55 | 1
 [Windows] On screen keyboard pops up abnormally on touch screen tablets [flutter/flutter#99050](https://github.com/flutter/flutter/issues/99050) | 39 | 1
-Support building Windows apps from Linux [flutter/flutter#110585](https://github.com/flutter/flutter/issues/110585) | 26 | 1
 
 ### Ecosystem
 
@@ -295,8 +295,8 @@ HttpClient should honor user-installed certificates on Android [dart-lang/sdk#50
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
-Should we make all untyped uninferred variables an error? [dart-lang/language#4856](https://github.com/dart-lang/language/issues/4856) | 8 | [8](#dart-lang-language-4856-graph)
 An invariant core library [dart-lang/language#4785](https://github.com/dart-lang/language/issues/4785) | 8 | [8](#dart-lang-language-4785-graph)
+Should we make all untyped uninferred variables an error? [dart-lang/language#4856](https://github.com/dart-lang/language/issues/4856) | 8 | [8](#dart-lang-language-4856-graph)
 Restrict `for (id in ...)` to local variables. [dart-lang/language#4840](https://github.com/dart-lang/language/issues/4840) | 7 | [7](#dart-lang-language-4840-graph)
 Allow user-declared `operator !`. [dart-lang/language#4767](https://github.com/dart-lang/language/issues/4767) | 14 | 4
 Feature: Statically checked declaration-site variance [dart-lang/language#524](https://github.com/dart-lang/language/issues/524) | 263 | 3
@@ -332,7 +332,7 @@ Report errors like `T.toString()` where `T` is a type literal [dart-lang/languag
 
 <a name="flutter-flutter-198588-graph"></a>
 ### [iOS 27 / Xcode 27.3] flutter run hangs at "device process attach": LLDB creates no target (workaround: create target before attach)
-  <sub>[flutter/flutter#198588](https://github.com/flutter/flutter/issues/198588) &mdash; 20 total reactions, 20 recent reactions</sub><br />
+  <sub>[flutter/flutter#198588](https://github.com/flutter/flutter/issues/198588) &mdash; 21 total reactions, 21 recent reactions</sub><br />
   <sub>
   <details>
   <summary>Graph...</summary>
@@ -340,8 +340,8 @@ Report errors like `T.toString()` where `T` is a type literal [dart-lang/languag
   ```mermaid
   xychart-beta
     x-axis "Week" [Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21]
-    y-axis "Reactions" 0 --> 20
-    line [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 20, 20]
+    y-axis "Reactions"
+    line [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 20, 21]
   ```
 
   </details>
@@ -466,6 +466,23 @@ Report errors like `T.toString()` where `T` is a type literal [dart-lang/languag
   </details>
   </sub>
 
+<a name="flutter-flutter-186804-graph"></a>
+### [tools] FlutterGeneratedPluginSwiftPackage deployment target not bumped during `flutter pub get`
+  <sub>[flutter/flutter#186804](https://github.com/flutter/flutter/issues/186804) &mdash; 36 total reactions, 10 recent reactions</sub><br />
+  <sub>
+  <details>
+  <summary>Graph...</summary>
+
+  ```mermaid
+  xychart-beta
+    x-axis "Week" [Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21]
+    y-axis "Reactions"
+    line [28, 32, 34, 34, 34, 35, 35, 35, 35, 35, 35, 35, 35, 36]
+  ```
+
+  </details>
+  </sub>
+
 <a name="dart-lang-sdk-64170-graph"></a>
 ### SIMD tracking issue.
   <sub>[dart-lang/sdk#64170](https://github.com/dart-lang/sdk/issues/64170) &mdash; 34 total reactions, 10 recent reactions</sub><br />
@@ -478,23 +495,6 @@ Report errors like `T.toString()` where `T` is a type literal [dart-lang/languag
     x-axis "Week" [Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21]
     y-axis "Reactions"
     line [24, 25, 28, 28, 28, 28, 28, 28, 28, 28, 28, 34, 34, 34]
-  ```
-
-  </details>
-  </sub>
-
-<a name="flutter-flutter-186804-graph"></a>
-### [tools] FlutterGeneratedPluginSwiftPackage deployment target not bumped during `flutter pub get`
-  <sub>[flutter/flutter#186804](https://github.com/flutter/flutter/issues/186804) &mdash; 35 total reactions, 9 recent reactions</sub><br />
-  <sub>
-  <details>
-  <summary>Graph...</summary>
-
-  ```mermaid
-  xychart-beta
-    x-axis "Week" [Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21]
-    y-axis "Reactions"
-    line [28, 32, 34, 34, 34, 35, 35, 35, 35, 35, 35, 35, 35, 35]
   ```
 
   </details>
@@ -568,23 +568,6 @@ Report errors like `T.toString()` where `T` is a type literal [dart-lang/languag
   </details>
   </sub>
 
-<a name="dart-lang-language-4856-graph"></a>
-### Should we make all untyped uninferred variables an error?
-  <sub>[dart-lang/language#4856](https://github.com/dart-lang/language/issues/4856) &mdash; 8 total reactions, 8 recent reactions</sub><br />
-  <sub>
-  <details>
-  <summary>Graph...</summary>
-
-  ```mermaid
-  xychart-beta
-    x-axis "Week" [Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21]
-    y-axis "Reactions" 0 --> 20
-    line [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 7, 8, 8]
-  ```
-
-  </details>
-  </sub>
-
 <a name="dart-lang-language-4785-graph"></a>
 ### An invariant core library
   <sub>[dart-lang/language#4785](https://github.com/dart-lang/language/issues/4785) &mdash; 8 total reactions, 8 recent reactions</sub><br />
@@ -597,6 +580,23 @@ Report errors like `T.toString()` where `T` is a type literal [dart-lang/languag
     x-axis "Week" [Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21]
     y-axis "Reactions" 0 --> 20
     line [0, 3, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8]
+  ```
+
+  </details>
+  </sub>
+
+<a name="dart-lang-language-4856-graph"></a>
+### Should we make all untyped uninferred variables an error?
+  <sub>[dart-lang/language#4856](https://github.com/dart-lang/language/issues/4856) &mdash; 8 total reactions, 8 recent reactions</sub><br />
+  <sub>
+  <details>
+  <summary>Graph...</summary>
+
+  ```mermaid
+  xychart-beta
+    x-axis "Week" [Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21]
+    y-axis "Reactions" 0 --> 20
+    line [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 7, 8, 8]
   ```
 
   </details>
@@ -636,23 +636,6 @@ Report errors like `T.toString()` where `T` is a type literal [dart-lang/languag
   </details>
   </sub>
 
-<a name="dart-lang-language-4840-graph"></a>
-### Restrict `for (id in ...)` to local variables.
-  <sub>[dart-lang/language#4840](https://github.com/dart-lang/language/issues/4840) &mdash; 7 total reactions, 7 recent reactions</sub><br />
-  <sub>
-  <details>
-  <summary>Graph...</summary>
-
-  ```mermaid
-  xychart-beta
-    x-axis "Week" [Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21]
-    y-axis "Reactions" 0 --> 20
-    line [0, 0, 0, 0, 0, 0, 0, 5, 6, 7, 7, 7, 7, 7]
-  ```
-
-  </details>
-  </sub>
-
 <a name="dart-lang-sdk-64619-graph"></a>
 ### Find references/rename miss implicit uses of a `call` method
   <sub>[dart-lang/sdk#64619](https://github.com/dart-lang/sdk/issues/64619) &mdash; 7 total reactions, 7 recent reactions</sub><br />
@@ -665,6 +648,23 @@ Report errors like `T.toString()` where `T` is a type literal [dart-lang/languag
     x-axis "Week" [Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21]
     y-axis "Reactions" 0 --> 20
     line [0, 0, 0, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7]
+  ```
+
+  </details>
+  </sub>
+
+<a name="dart-lang-language-4840-graph"></a>
+### Restrict `for (id in ...)` to local variables.
+  <sub>[dart-lang/language#4840](https://github.com/dart-lang/language/issues/4840) &mdash; 7 total reactions, 7 recent reactions</sub><br />
+  <sub>
+  <details>
+  <summary>Graph...</summary>
+
+  ```mermaid
+  xychart-beta
+    x-axis "Week" [Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21]
+    y-axis "Reactions" 0 --> 20
+    line [0, 0, 0, 0, 0, 0, 0, 5, 6, 7, 7, 7, 7, 7]
   ```
 
   </details>
