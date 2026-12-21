@@ -2,7 +2,7 @@
 
 ## Trending issues
 
-Issues that received the most reactions from 2026-09-21 to 2026-12-20.
+Issues that received the most reactions from 2026-09-21 to 2026-12-21.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -28,7 +28,7 @@ Use a real/persistent ByteStore in analyzer plugins [dart-lang/sdk#64202](https:
 
 #### Framework
 
-`team-framework` issues that received the most reactions from 2026-09-21 to 2026-12-20.
+`team-framework` issues that received the most reactions from 2026-09-21 to 2026-12-21.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -50,7 +50,7 @@ Add platform screenshot capability to package:integration_test [flutter/flutter#
 
 #### Design
 
-`team-design` issues that received the most reactions from 2026-09-21 to 2026-12-20.
+`team-design` issues that received the most reactions from 2026-09-21 to 2026-12-21.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -68,17 +68,17 @@ SliverAppBar flexibleSpace with height depending on children [flutter/flutter#18
 Support for M3 Docked `DatePicker` [flutter/flutter#114088](https://github.com/flutter/flutter/issues/114088) | 32 | 1
 Missing default context menu buttons on each platform [flutter/flutter#107578](https://github.com/flutter/flutter/issues/107578) | 25 | 1
 Investigate adaptive width and alignment properties for SnackBar [flutter/flutter#113039](https://github.com/flutter/flutter/issues/113039) | 20 | 1
-`suffixIcon/prefixIcon` alignment in an growing multiline TextField [flutter/flutter#95920](https://github.com/flutter/flutter/issues/95920) | 18 | 1
+[Proposal] Align prefixIcon with input text [flutter/flutter#91174](https://github.com/flutter/flutter/issues/91174) | 18 | 1
 
 #### Cupertino
 
-`f: cupertino` issues that received the most reactions from 2026-09-21 to 2026-12-20.
+`f: cupertino` issues that received the most reactions from 2026-09-21 to 2026-12-21.
 Issue | Total reactions | Recent reactions
 -- | -- | --
 
 #### Text input
 
-`team-text-input` and `a: text input` issues that received the most reactions from 2026-09-21 to 2026-12-20.
+`team-text-input` and `a: text input` issues that received the most reactions from 2026-09-21 to 2026-12-21.
 Issue | Total reactions | Recent reactions
 -- | -- | --
 Password manager autofill does not work on web [flutter/flutter#174773](https://github.com/flutter/flutter/issues/174773) | 29 | [8](#flutter-flutter-174773-graph)
@@ -88,8 +88,8 @@ Semi-transparent keyboard on iOS 26 reveals widgets that do not draw under it [f
 [Windows] On screen keyboard pops up abnormally on touch screen tablets [flutter/flutter#99050](https://github.com/flutter/flutter/issues/99050) | 39 | 1
 TextField with lots of text can hang app [flutter/flutter#90063](https://github.com/flutter/flutter/issues/90063) | 34 | 1
 Missing default context menu buttons on each platform [flutter/flutter#107578](https://github.com/flutter/flutter/issues/107578) | 25 | 1
-`suffixIcon/prefixIcon` alignment in an growing multiline TextField [flutter/flutter#95920](https://github.com/flutter/flutter/issues/95920) | 18 | 1
 [Proposal] Align prefixIcon with input text [flutter/flutter#91174](https://github.com/flutter/flutter/issues/91174) | 18 | 1
+`suffixIcon/prefixIcon` alignment in an growing multiline TextField [flutter/flutter#95920](https://github.com/flutter/flutter/issues/95920) | 18 | 1
 TextField TextInputType "name" overrides TextCapitalization "words" [flutter/flutter#67282](https://github.com/flutter/flutter/issues/67282) | 16 | 1
 Add a way to detect keyboard language [flutter/flutter#25841](https://github.com/flutter/flutter/issues/25841) | 183 | 0
 Ability to change the keyboard language programmatically [flutter/flutter#99606](https://github.com/flutter/flutter/issues/99606) | 135 | 0
@@ -99,7 +99,7 @@ Autocorrect tooltips don't appear on iOS [flutter/flutter#12920](https://github.
 
 #### Accessibility
 
-`team-accessibility` issues that received the most reactions from 2026-09-21 to 2026-12-20.
+`team-accessibility` issues that received the most reactions from 2026-09-21 to 2026-12-21.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -107,14 +107,14 @@ Issue | Total reactions | Recent reactions
 
 #### go_router
 
-`team-go_router` issues that received the most reactions from 2026-09-21 to 2026-12-20.
+`team-go_router` issues that received the most reactions from 2026-09-21 to 2026-12-21.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
 
 ### Tool
 
-`team-tool` issues that received the most reactions from 2026-09-21 to 2026-12-20.
+`team-tool` issues that received the most reactions from 2026-09-21 to 2026-12-21.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -136,7 +136,7 @@ Enable hot restart on profile mode [flutter/flutter#37987](https://github.com/fl
 
 ### Engine
 
-`team-engine` issues that received the most reactions from 2026-09-21 to 2026-12-20.
+`team-engine` issues that received the most reactions from 2026-09-21 to 2026-12-21.
 Issue | Total reactions | Recent reactions
 -- | -- | --
 [Impeller] Implement Wide Gamut colors for Vulkan [flutter/flutter#127852](https://github.com/flutter/flutter/issues/127852) | 126 | [52](#flutter-flutter-127852-graph)
@@ -159,7 +159,7 @@ Import multiple Flutter modules in a native app [flutter/flutter#39707](https://
 
 #### iOS
 
-`team-ios` issues that received the most reactions from 2026-09-21 to 2026-12-20.
+`team-ios` issues that received the most reactions from 2026-09-21 to 2026-12-21.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -176,12 +176,12 @@ Font weight is too light in light mode and too heavy in dark mode [flutter/flutt
 ☂️ Add Swift Package Manager compatibility [flutter/flutter#126005](https://github.com/flutter/flutter/issues/126005) | 173 | 1
 Flutter: Cleaning Xcode workspace takes 2-3 minutes [flutter/flutter#173940](https://github.com/flutter/flutter/issues/173940) | 45 | 1
 [SwiftPM] ☂ Allow Swift Package Manager to be used with Add to App [flutter/flutter#146957](https://github.com/flutter/flutter/issues/146957) | 35 | 1
-Flutter can receive touches even when hidden behind another native ViewController [flutter/flutter#14720](https://github.com/flutter/flutter/issues/14720) | 30 | 1
 Support multiple windows on iPad/iPhone Duo [flutter/flutter#48838](https://github.com/flutter/flutter/issues/48838) | 30 | 1
+Flutter can receive touches even when hidden behind another native ViewController [flutter/flutter#14720](https://github.com/flutter/flutter/issues/14720) | 30 | 1
 
 #### Android
 
-`team-android` issues that received the most reactions from 2026-09-21 to 2026-12-20.
+`team-android` issues that received the most reactions from 2026-09-21 to 2026-12-21.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -203,7 +203,7 @@ Possibility to give Widgets a name in the view hierarchy (so the Play Store "Pre
 
 #### Web
 
-`team-web` issues that received the most reactions from 2026-09-21 to 2026-12-20.
+`team-web` issues that received the most reactions from 2026-09-21 to 2026-12-21.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -225,7 +225,7 @@ Improve the indexability (SEO) of Flutter apps on the web  [flutter/flutter#4678
 
 #### Desktop
 
-`team-windows`, `team-macos`, and `team-linux` issues that received the most reactions from 2026-09-21 to 2026-12-20.
+`team-windows`, `team-macos`, and `team-linux` issues that received the most reactions from 2026-09-21 to 2026-12-21.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -247,7 +247,7 @@ Support building Windows apps from Linux [flutter/flutter#110585](https://github
 
 ### Ecosystem
 
-`team-ecosystem` issues that received the most reactions from 2026-09-21 to 2026-12-20.
+`team-ecosystem` issues that received the most reactions from 2026-09-21 to 2026-12-21.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -269,7 +269,7 @@ Improve the indexability (SEO) of Flutter apps on the web  [flutter/flutter#4678
 
 ### Dart SDK
 
-`dart-lang/sdk` issues that received the most reactions from 2026-09-21 to 2026-12-20.
+`dart-lang/sdk` issues that received the most reactions from 2026-09-21 to 2026-12-21.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -287,11 +287,11 @@ Proposal: doc comment references should not support call syntax, `[foo()]` [dart
 Add support for Certificate Transparency [dart-lang/sdk#43352](https://github.com/dart-lang/sdk/issues/43352) | 31 | 3
 Manage the `dart.` namespace of the compilation environment. [dart-lang/sdk#54785](https://github.com/dart-lang/sdk/issues/54785) | 20 | 3
 Implement `dart_data_home` and `DART_DATA_HOME` (XDG-state) in Dart and Flutter tooling [dart-lang/sdk#62952](https://github.com/dart-lang/sdk/issues/62952) | 13 | 3
-Disabled CA certificates on android are trusted by Dart [dart-lang/sdk#48056](https://github.com/dart-lang/sdk/issues/48056) | 11 | 3
+HttpClient should honor user-installed certificates on Android [dart-lang/sdk#50435](https://github.com/dart-lang/sdk/issues/50435) | 11 | 3
 
 ### Dart language
 
-`dart-lang/language` issues that received the most reactions from 2026-09-21 to 2026-12-20.
+`dart-lang/language` issues that received the most reactions from 2026-09-21 to 2026-12-21.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -322,9 +322,9 @@ Report errors like `T.toString()` where `T` is a type literal [dart-lang/languag
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14]
+    x-axis "Week" [Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21]
     y-axis "Reactions"
-    line [74, 74, 77, 86, 90, 99, 103, 110, 113, 120, 122, 126, 126]
+    line [74, 74, 77, 86, 90, 99, 103, 110, 113, 120, 122, 126, 126, 126]
   ```
 
   </details>
@@ -339,9 +339,9 @@ Report errors like `T.toString()` where `T` is a type literal [dart-lang/languag
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14]
+    x-axis "Week" [Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21]
     y-axis "Reactions" 0 --> 20
-    line [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 20]
+    line [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 20, 20]
   ```
 
   </details>
@@ -356,9 +356,9 @@ Report errors like `T.toString()` where `T` is a type literal [dart-lang/languag
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14]
+    x-axis "Week" [Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21]
     y-axis "Reactions" 0 --> 20
-    line [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 18]
+    line [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 18, 18]
   ```
 
   </details>
@@ -373,9 +373,9 @@ Report errors like `T.toString()` where `T` is a type literal [dart-lang/languag
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14]
+    x-axis "Week" [Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21]
     y-axis "Reactions"
-    line [819, 819, 821, 822, 823, 824, 825, 829, 831, 831, 834, 834, 835]
+    line [819, 819, 821, 822, 823, 824, 825, 829, 831, 831, 834, 834, 835, 835]
   ```
 
   </details>
@@ -390,9 +390,9 @@ Report errors like `T.toString()` where `T` is a type literal [dart-lang/languag
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14]
+    x-axis "Week" [Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21]
     y-axis "Reactions"
-    line [273, 273, 274, 274, 274, 275, 276, 278, 278, 280, 281, 283, 283]
+    line [273, 273, 274, 274, 274, 275, 276, 278, 278, 280, 281, 283, 283, 283]
   ```
 
   </details>
@@ -407,9 +407,9 @@ Report errors like `T.toString()` where `T` is a type literal [dart-lang/languag
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14]
+    x-axis "Week" [Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21]
     y-axis "Reactions"
-    line [55, 57, 58, 59, 63, 63, 63, 63, 63, 64, 67, 67, 67]
+    line [55, 57, 58, 59, 63, 63, 63, 63, 63, 64, 67, 67, 67, 67]
   ```
 
   </details>
@@ -424,9 +424,9 @@ Report errors like `T.toString()` where `T` is a type literal [dart-lang/languag
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14]
+    x-axis "Week" [Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21]
     y-axis "Reactions" 0 --> 20
-    line [0, 0, 0, 10, 11, 11, 11, 11, 11, 11, 11, 11, 11]
+    line [0, 0, 0, 10, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11]
   ```
 
   </details>
@@ -441,9 +441,9 @@ Report errors like `T.toString()` where `T` is a type literal [dart-lang/languag
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14]
+    x-axis "Week" [Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21]
     y-axis "Reactions"
-    line [2039, 2039, 2039, 2040, 2040, 2040, 2040, 2040, 2040, 2040, 2040, 2040, 2049]
+    line [2039, 2039, 2039, 2040, 2040, 2040, 2040, 2040, 2040, 2040, 2040, 2040, 2049, 2049]
   ```
 
   </details>
@@ -458,9 +458,9 @@ Report errors like `T.toString()` where `T` is a type literal [dart-lang/languag
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14]
+    x-axis "Week" [Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21]
     y-axis "Reactions"
-    line [724, 726, 726, 727, 727, 728, 730, 733, 733, 732, 733, 734, 734]
+    line [724, 726, 726, 727, 727, 728, 730, 733, 733, 732, 733, 734, 734, 734]
   ```
 
   </details>
@@ -475,9 +475,9 @@ Report errors like `T.toString()` where `T` is a type literal [dart-lang/languag
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14]
+    x-axis "Week" [Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21]
     y-axis "Reactions"
-    line [24, 25, 28, 28, 28, 28, 28, 28, 28, 28, 28, 34, 34]
+    line [24, 25, 28, 28, 28, 28, 28, 28, 28, 28, 28, 34, 34, 34]
   ```
 
   </details>
@@ -492,9 +492,9 @@ Report errors like `T.toString()` where `T` is a type literal [dart-lang/languag
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14]
+    x-axis "Week" [Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21]
     y-axis "Reactions"
-    line [28, 32, 34, 34, 34, 35, 35, 35, 35, 35, 35, 35, 35]
+    line [28, 32, 34, 34, 34, 35, 35, 35, 35, 35, 35, 35, 35, 35]
   ```
 
   </details>
@@ -509,9 +509,9 @@ Report errors like `T.toString()` where `T` is a type literal [dart-lang/languag
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14]
+    x-axis "Week" [Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21]
     y-axis "Reactions"
-    line [25, 25, 25, 25, 25, 25, 27, 27, 31, 31, 31, 32, 33]
+    line [25, 25, 25, 25, 25, 25, 27, 27, 31, 31, 31, 32, 33, 33]
   ```
 
   </details>
@@ -526,9 +526,9 @@ Report errors like `T.toString()` where `T` is a type literal [dart-lang/languag
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14]
+    x-axis "Week" [Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21]
     y-axis "Reactions"
-    line [22, 23, 24, 24, 24, 24, 25, 26, 27, 27, 27, 28, 29]
+    line [22, 23, 24, 24, 24, 24, 25, 26, 27, 27, 27, 28, 29, 29]
   ```
 
   </details>
@@ -543,9 +543,9 @@ Report errors like `T.toString()` where `T` is a type literal [dart-lang/languag
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14]
+    x-axis "Week" [Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21]
     y-axis "Reactions"
-    line [20, 20, 20, 20, 22, 22, 23, 23, 23, 23, 26, 26, 27]
+    line [20, 20, 20, 20, 22, 22, 23, 23, 23, 23, 26, 26, 27, 27]
   ```
 
   </details>
@@ -560,9 +560,9 @@ Report errors like `T.toString()` where `T` is a type literal [dart-lang/languag
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14]
+    x-axis "Week" [Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21]
     y-axis "Reactions" 0 --> 20
-    line [0, 0, 3, 3, 3, 5, 6, 6, 6, 6, 7, 11, 11]
+    line [0, 0, 3, 3, 3, 5, 6, 6, 6, 6, 7, 11, 11, 11]
   ```
 
   </details>
@@ -577,9 +577,9 @@ Report errors like `T.toString()` where `T` is a type literal [dart-lang/languag
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14]
+    x-axis "Week" [Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21]
     y-axis "Reactions" 0 --> 20
-    line [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 7, 8]
+    line [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 7, 8, 8]
   ```
 
   </details>
@@ -594,9 +594,9 @@ Report errors like `T.toString()` where `T` is a type literal [dart-lang/languag
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14]
+    x-axis "Week" [Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21]
     y-axis "Reactions" 0 --> 20
-    line [0, 3, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8]
+    line [0, 3, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8]
   ```
 
   </details>
@@ -611,9 +611,9 @@ Report errors like `T.toString()` where `T` is a type literal [dart-lang/languag
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14]
+    x-axis "Week" [Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21]
     y-axis "Reactions"
-    line [494, 499, 499, 499, 499, 499, 499, 499, 499, 499, 499, 501, 501]
+    line [494, 499, 499, 499, 499, 499, 499, 499, 499, 499, 499, 501, 501, 501]
   ```
 
   </details>
@@ -628,9 +628,9 @@ Report errors like `T.toString()` where `T` is a type literal [dart-lang/languag
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14]
+    x-axis "Week" [Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21]
     y-axis "Reactions" 0 --> 20
-    line [0, 0, 0, 0, 0, 0, 0, 0, 3, 3, 7, 9, 10]
+    line [0, 0, 0, 0, 0, 0, 0, 0, 3, 3, 7, 9, 10, 10]
   ```
 
   </details>
@@ -645,9 +645,9 @@ Report errors like `T.toString()` where `T` is a type literal [dart-lang/languag
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14]
+    x-axis "Week" [Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21]
     y-axis "Reactions" 0 --> 20
-    line [0, 0, 0, 0, 0, 0, 0, 5, 6, 7, 7, 7, 7]
+    line [0, 0, 0, 0, 0, 0, 0, 5, 6, 7, 7, 7, 7, 7]
   ```
 
   </details>
@@ -662,9 +662,9 @@ Report errors like `T.toString()` where `T` is a type literal [dart-lang/languag
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14]
+    x-axis "Week" [Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21]
     y-axis "Reactions" 0 --> 20
-    line [0, 0, 0, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7]
+    line [0, 0, 0, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7]
   ```
 
   </details>
@@ -679,9 +679,9 @@ Report errors like `T.toString()` where `T` is a type literal [dart-lang/languag
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14]
+    x-axis "Week" [Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21]
     y-axis "Reactions"
-    line [90, 94, 94, 94, 94, 94, 94, 94, 94, 95, 96, 96, 96]
+    line [90, 94, 94, 94, 94, 94, 94, 94, 94, 95, 96, 96, 96, 96]
   ```
 
   </details>
@@ -696,9 +696,9 @@ Report errors like `T.toString()` where `T` is a type literal [dart-lang/languag
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14]
+    x-axis "Week" [Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21]
     y-axis "Reactions"
-    line [18, 18, 19, 21, 21, 21, 21, 22, 22, 23, 23, 23, 24]
+    line [18, 18, 19, 21, 21, 21, 21, 22, 22, 23, 23, 23, 24, 24]
   ```
 
   </details>
@@ -713,9 +713,9 @@ Report errors like `T.toString()` where `T` is a type literal [dart-lang/languag
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14]
+    x-axis "Week" [Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21]
     y-axis "Reactions" 0 --> 20
-    line [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 5, 6]
+    line [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 5, 6, 6]
   ```
 
   </details>
@@ -730,9 +730,9 @@ Report errors like `T.toString()` where `T` is a type literal [dart-lang/languag
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14]
+    x-axis "Week" [Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21]
     y-axis "Reactions" 0 --> 20
-    line [8, 10, 10, 10, 10, 11, 11, 11, 12, 12, 13, 13, 13]
+    line [8, 10, 10, 10, 10, 11, 11, 11, 12, 12, 13, 13, 13, 13]
   ```
 
   </details>
