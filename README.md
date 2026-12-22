@@ -7,7 +7,7 @@ Issues that received the most reactions from 2026-09-21 to 2026-12-22.
 Issue | Total reactions | Recent reactions
 -- | -- | --
 [Impeller] Implement Wide Gamut colors for Vulkan [flutter/flutter#127852](https://github.com/flutter/flutter/issues/127852) | 127 | [53](#flutter-flutter-127852-graph)
-[iOS 27 / Xcode 27.3] flutter run hangs at "device process attach": LLDB creates no target (workaround: create target before attach) [flutter/flutter#198588](https://github.com/flutter/flutter/issues/198588) | 22 | [22](#flutter-flutter-198588-graph)
+[iOS 27 / Xcode 27.3] flutter run hangs at "device process attach": LLDB creates no target (workaround: create target before attach) [flutter/flutter#198588](https://github.com/flutter/flutter/issues/198588) | 23 | [23](#flutter-flutter-198588-graph)
 Investigate migrating to JSON Xcode project file format [flutter/flutter#193474](https://github.com/flutter/flutter/issues/193474) | 18 | [18](#flutter-flutter-193474-graph)
 ☂️ Bring Material 3 Expressive to Flutter [flutter/flutter#168813](https://github.com/flutter/flutter/issues/168813) | 835 | [16](#flutter-flutter-168813-graph)
 Ctrl+F support, finding text on a page (even when scrolled off screen) [flutter/flutter#65504](https://github.com/flutter/flutter/issues/65504) | 283 | [13](#flutter-flutter-65504-graph)
@@ -67,8 +67,8 @@ SliverAppBar flexibleSpace with height depending on children [flutter/flutter#18
 [proposal] Provide a way to close a specific dialog [flutter/flutter#62960](https://github.com/flutter/flutter/issues/62960) | 121 | 1
 Support for M3 Docked `DatePicker` [flutter/flutter#114088](https://github.com/flutter/flutter/issues/114088) | 32 | 1
 Missing default context menu buttons on each platform [flutter/flutter#107578](https://github.com/flutter/flutter/issues/107578) | 25 | 1
+[Proposal] Select only month and year in showDatePicker or in alternative function  [flutter/flutter#108120](https://github.com/flutter/flutter/issues/108120) | 25 | 1
 Investigate adaptive width and alignment properties for SnackBar [flutter/flutter#113039](https://github.com/flutter/flutter/issues/113039) | 20 | 1
-[Proposal] Align prefixIcon with input text [flutter/flutter#91174](https://github.com/flutter/flutter/issues/91174) | 18 | 1
 
 #### Cupertino
 
@@ -163,7 +163,7 @@ Import multiple Flutter modules in a native app [flutter/flutter#39707](https://
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
-[iOS 27 / Xcode 27.3] flutter run hangs at "device process attach": LLDB creates no target (workaround: create target before attach) [flutter/flutter#198588](https://github.com/flutter/flutter/issues/198588) | 22 | [22](#flutter-flutter-198588-graph)
+[iOS 27 / Xcode 27.3] flutter run hangs at "device process attach": LLDB creates no target (workaround: create target before attach) [flutter/flutter#198588](https://github.com/flutter/flutter/issues/198588) | 23 | [23](#flutter-flutter-198588-graph)
 Investigate migrating to JSON Xcode project file format [flutter/flutter#193474](https://github.com/flutter/flutter/issues/193474) | 18 | [18](#flutter-flutter-193474-graph)
 [tools] FlutterGeneratedPluginSwiftPackage deployment target not bumped during `flutter pub get` [flutter/flutter#186804](https://github.com/flutter/flutter/issues/186804) | 36 | [10](#flutter-flutter-186804-graph)
 [iPhone Duo] Proposal: populate MediaQuery.displayFeatures on iOS for iPhone Duo (foldable) [flutter/flutter#192515](https://github.com/flutter/flutter/issues/192515) | 27 | [8](#flutter-flutter-192515-graph)
@@ -176,8 +176,8 @@ Font weight is too light in light mode and too heavy in dark mode [flutter/flutt
 ☂️ Add Swift Package Manager compatibility [flutter/flutter#126005](https://github.com/flutter/flutter/issues/126005) | 173 | 1
 Flutter: Cleaning Xcode workspace takes 2-3 minutes [flutter/flutter#173940](https://github.com/flutter/flutter/issues/173940) | 45 | 1
 [SwiftPM] ☂ Allow Swift Package Manager to be used with Add to App [flutter/flutter#146957](https://github.com/flutter/flutter/issues/146957) | 35 | 1
-Support multiple windows on iPad/iPhone Duo [flutter/flutter#48838](https://github.com/flutter/flutter/issues/48838) | 30 | 1
 Flutter can receive touches even when hidden behind another native ViewController [flutter/flutter#14720](https://github.com/flutter/flutter/issues/14720) | 30 | 1
+Support multiple windows on iPad/iPhone Duo [flutter/flutter#48838](https://github.com/flutter/flutter/issues/48838) | 30 | 1
 
 #### Android
 
@@ -198,8 +198,8 @@ Can't resolve symbol io.flutter.plugin dependency [flutter/flutter#19830](https:
 Provide background Service and WorkManager execution out of the box for Dart execution [flutter/flutter#22234](https://github.com/flutter/flutter/issues/22234) | 105 | 0
 Support making Android Wear apps [flutter/flutter#2057](https://github.com/flutter/flutter/issues/2057) | 102 | 0
 Add support for Android 13 per-app language preferences  [flutter/flutter#109842](https://github.com/flutter/flutter/issues/109842) | 101 | 0
-Possibility to give Widgets a name in the view hierarchy (so the Play Store "Pre-launch report" Sign-in credentials can be configured) [flutter/flutter#16921](https://github.com/flutter/flutter/issues/16921) | 95 | 0
 [webview_flutter] Provide callback/error for unsupported content types (e.g., PDF) [flutter/flutter#48245](https://github.com/flutter/flutter/issues/48245) | 95 | 0
+Possibility to give Widgets a name in the view hierarchy (so the Play Store "Pre-launch report" Sign-in credentials can be configured) [flutter/flutter#16921](https://github.com/flutter/flutter/issues/16921) | 95 | 0
 
 #### Web
 
@@ -217,8 +217,8 @@ Support Firefox as a browser in flutter run [flutter/flutter#55324](https://gith
  main.dart.js is too large [flutter/flutter#46589](https://github.com/flutter/flutter/issues/46589) | 176 | 1
 Finished with error: Failed to establish connection with the application instance in Chrome. [flutter/flutter#49482](https://github.com/flutter/flutter/issues/49482) | 56 | 1
 [web]: No back/forward gesture support on iOS and MacOS browsers [flutter/flutter#76478](https://github.com/flutter/flutter/issues/76478) | 45 | 1
-[Web]: Proposal to Stop downloading google font roboto when the app uses global custom font [flutter/flutter#136118](https://github.com/flutter/flutter/issues/136118) | 27 | 1
 [web] Allow dynamic loading of font assets from `pubspec.yaml` [flutter/flutter#122282](https://github.com/flutter/flutter/issues/122282) | 27 | 1
+[Web]: Proposal to Stop downloading google font roboto when the app uses global custom font [flutter/flutter#136118](https://github.com/flutter/flutter/issues/136118) | 27 | 1
 Implement PlatformDispatcher.onError for web [flutter/flutter#100277](https://github.com/flutter/flutter/issues/100277) | 18 | 1
 Improve the indexability (SEO) of Flutter apps on the web  [flutter/flutter#46789](https://github.com/flutter/flutter/issues/46789) | 887 | 0
 [web] Support compute on separate thread in Flutter Web [flutter/flutter#33577](https://github.com/flutter/flutter/issues/33577) | 347 | 0
@@ -261,8 +261,8 @@ Support Firefox as a browser in flutter run [flutter/flutter#55324](https://gith
  main.dart.js is too large [flutter/flutter#46589](https://github.com/flutter/flutter/issues/46589) | 176 | 1
 Finished with error: Failed to establish connection with the application instance in Chrome. [flutter/flutter#49482](https://github.com/flutter/flutter/issues/49482) | 56 | 1
 [web]: No back/forward gesture support on iOS and MacOS browsers [flutter/flutter#76478](https://github.com/flutter/flutter/issues/76478) | 45 | 1
-[Web]: Proposal to Stop downloading google font roboto when the app uses global custom font [flutter/flutter#136118](https://github.com/flutter/flutter/issues/136118) | 27 | 1
 [web] Allow dynamic loading of font assets from `pubspec.yaml` [flutter/flutter#122282](https://github.com/flutter/flutter/issues/122282) | 27 | 1
+[Web]: Proposal to Stop downloading google font roboto when the app uses global custom font [flutter/flutter#136118](https://github.com/flutter/flutter/issues/136118) | 27 | 1
 Implement PlatformDispatcher.onError for web [flutter/flutter#100277](https://github.com/flutter/flutter/issues/100277) | 18 | 1
 Improve the indexability (SEO) of Flutter apps on the web  [flutter/flutter#46789](https://github.com/flutter/flutter/issues/46789) | 887 | 0
 [web] Support compute on separate thread in Flutter Web [flutter/flutter#33577](https://github.com/flutter/flutter/issues/33577) | 347 | 0
@@ -332,7 +332,7 @@ Report errors like `T.toString()` where `T` is a type literal [dart-lang/languag
 
 <a name="flutter-flutter-198588-graph"></a>
 ### [iOS 27 / Xcode 27.3] flutter run hangs at "device process attach": LLDB creates no target (workaround: create target before attach)
-  <sub>[flutter/flutter#198588](https://github.com/flutter/flutter/issues/198588) &mdash; 22 total reactions, 22 recent reactions</sub><br />
+  <sub>[flutter/flutter#198588](https://github.com/flutter/flutter/issues/198588) &mdash; 23 total reactions, 23 recent reactions</sub><br />
   <sub>
   <details>
   <summary>Graph...</summary>
@@ -341,7 +341,7 @@ Report errors like `T.toString()` where `T` is a type literal [dart-lang/languag
   xychart-beta
     x-axis "Week" [Sep 21, Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21]
     y-axis "Reactions"
-    line [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 20, 22]
+    line [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 20, 23]
   ```
 
   </details>
