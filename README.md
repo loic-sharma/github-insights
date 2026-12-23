@@ -2,7 +2,7 @@
 
 ## Trending issues
 
-Issues that received the most reactions from 2026-09-21 to 2026-12-22.
+Issues that received the most reactions from 2026-09-21 to 2026-12-23.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -28,7 +28,7 @@ Use a real/persistent ByteStore in analyzer plugins [dart-lang/sdk#64202](https:
 
 #### Framework
 
-`team-framework` issues that received the most reactions from 2026-09-21 to 2026-12-22.
+`team-framework` issues that received the most reactions from 2026-09-21 to 2026-12-23.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -50,7 +50,7 @@ Add platform screenshot capability to package:integration_test [flutter/flutter#
 
 #### Design
 
-`team-design` issues that received the most reactions from 2026-09-21 to 2026-12-22.
+`team-design` issues that received the most reactions from 2026-09-21 to 2026-12-23.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -72,13 +72,13 @@ Investigate adaptive width and alignment properties for SnackBar [flutter/flutte
 
 #### Cupertino
 
-`f: cupertino` issues that received the most reactions from 2026-09-21 to 2026-12-22.
+`f: cupertino` issues that received the most reactions from 2026-09-21 to 2026-12-23.
 Issue | Total reactions | Recent reactions
 -- | -- | --
 
 #### Text input
 
-`team-text-input` and `a: text input` issues that received the most reactions from 2026-09-21 to 2026-12-22.
+`team-text-input` and `a: text input` issues that received the most reactions from 2026-09-21 to 2026-12-23.
 Issue | Total reactions | Recent reactions
 -- | -- | --
 Password manager autofill does not work on web [flutter/flutter#174773](https://github.com/flutter/flutter/issues/174773) | 29 | [8](#flutter-flutter-174773-graph)
@@ -99,7 +99,7 @@ Autocorrect tooltips don't appear on iOS [flutter/flutter#12920](https://github.
 
 #### Accessibility
 
-`team-accessibility` issues that received the most reactions from 2026-09-21 to 2026-12-22.
+`team-accessibility` issues that received the most reactions from 2026-09-21 to 2026-12-23.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -107,14 +107,14 @@ Issue | Total reactions | Recent reactions
 
 #### go_router
 
-`team-go_router` issues that received the most reactions from 2026-09-21 to 2026-12-22.
+`team-go_router` issues that received the most reactions from 2026-09-21 to 2026-12-23.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
 
 ### Tool
 
-`team-tool` issues that received the most reactions from 2026-09-21 to 2026-12-22.
+`team-tool` issues that received the most reactions from 2026-09-21 to 2026-12-23.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -136,7 +136,7 @@ Enable hot restart on profile mode [flutter/flutter#37987](https://github.com/fl
 
 ### Engine
 
-`team-engine` issues that received the most reactions from 2026-09-21 to 2026-12-22.
+`team-engine` issues that received the most reactions from 2026-09-21 to 2026-12-23.
 Issue | Total reactions | Recent reactions
 -- | -- | --
 [Impeller] Implement Wide Gamut colors for Vulkan [flutter/flutter#127852](https://github.com/flutter/flutter/issues/127852) | 127 | [53](#flutter-flutter-127852-graph)
@@ -159,7 +159,7 @@ Import multiple Flutter modules in a native app [flutter/flutter#39707](https://
 
 #### iOS
 
-`team-ios` issues that received the most reactions from 2026-09-21 to 2026-12-22.
+`team-ios` issues that received the most reactions from 2026-09-21 to 2026-12-23.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -181,7 +181,7 @@ Support multiple windows on iPad/iPhone Duo [flutter/flutter#48838](https://gith
 
 #### Android
 
-`team-android` issues that received the most reactions from 2026-09-21 to 2026-12-22.
+`team-android` issues that received the most reactions from 2026-09-21 to 2026-12-23.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -198,12 +198,12 @@ Can't resolve symbol io.flutter.plugin dependency [flutter/flutter#19830](https:
 Provide background Service and WorkManager execution out of the box for Dart execution [flutter/flutter#22234](https://github.com/flutter/flutter/issues/22234) | 105 | 0
 Support making Android Wear apps [flutter/flutter#2057](https://github.com/flutter/flutter/issues/2057) | 102 | 0
 Add support for Android 13 per-app language preferences  [flutter/flutter#109842](https://github.com/flutter/flutter/issues/109842) | 101 | 0
-[webview_flutter] Provide callback/error for unsupported content types (e.g., PDF) [flutter/flutter#48245](https://github.com/flutter/flutter/issues/48245) | 95 | 0
 Possibility to give Widgets a name in the view hierarchy (so the Play Store "Pre-launch report" Sign-in credentials can be configured) [flutter/flutter#16921](https://github.com/flutter/flutter/issues/16921) | 95 | 0
+[webview_flutter] Provide callback/error for unsupported content types (e.g., PDF) [flutter/flutter#48245](https://github.com/flutter/flutter/issues/48245) | 95 | 0
 
 #### Web
 
-`team-web` issues that received the most reactions from 2026-09-21 to 2026-12-22.
+`team-web` issues that received the most reactions from 2026-09-21 to 2026-12-23.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -225,7 +225,7 @@ Improve the indexability (SEO) of Flutter apps on the web  [flutter/flutter#4678
 
 #### Desktop
 
-`team-windows`, `team-macos`, and `team-linux` issues that received the most reactions from 2026-09-21 to 2026-12-22.
+`team-windows`, `team-macos`, and `team-linux` issues that received the most reactions from 2026-09-21 to 2026-12-23.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -247,7 +247,7 @@ Middle Mouse Button Scrolling [flutter/flutter#66537](https://github.com/flutter
 
 ### Ecosystem
 
-`team-ecosystem` issues that received the most reactions from 2026-09-21 to 2026-12-22.
+`team-ecosystem` issues that received the most reactions from 2026-09-21 to 2026-12-23.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -269,7 +269,7 @@ Improve the indexability (SEO) of Flutter apps on the web  [flutter/flutter#4678
 
 ### Dart SDK
 
-`dart-lang/sdk` issues that received the most reactions from 2026-09-21 to 2026-12-22.
+`dart-lang/sdk` issues that received the most reactions from 2026-09-21 to 2026-12-23.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -291,7 +291,7 @@ HttpClient should honor user-installed certificates on Android [dart-lang/sdk#50
 
 ### Dart language
 
-`dart-lang/language` issues that received the most reactions from 2026-09-21 to 2026-12-22.
+`dart-lang/language` issues that received the most reactions from 2026-09-21 to 2026-12-23.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
