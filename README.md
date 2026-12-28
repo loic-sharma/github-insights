@@ -2,12 +2,12 @@
 
 ## Trending issues
 
-Issues that received the most reactions from 2026-09-28 to 2026-12-27.
+Issues that received the most reactions from 2026-09-28 to 2026-12-28.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
 [Impeller] Implement Wide Gamut colors for Vulkan [flutter/flutter#127852](https://github.com/flutter/flutter/issues/127852) | 128 | [54](#flutter-flutter-127852-graph)
-[iOS 27 / Xcode 27.3] flutter run hangs at "device process attach": LLDB creates no target (workaround: create target before attach) [flutter/flutter#198588](https://github.com/flutter/flutter/issues/198588) | 26 | [26](#flutter-flutter-198588-graph)
+[iOS 27 / Xcode 27.3] flutter run hangs at "device process attach": LLDB creates no target (workaround: create target before attach) [flutter/flutter#198588](https://github.com/flutter/flutter/issues/198588) | 28 | [28](#flutter-flutter-198588-graph)
 Investigate migrating to JSON Xcode project file format [flutter/flutter#193474](https://github.com/flutter/flutter/issues/193474) | 18 | [18](#flutter-flutter-193474-graph)
 ☂️ Bring Material 3 Expressive to Flutter [flutter/flutter#168813](https://github.com/flutter/flutter/issues/168813) | 835 | [16](#flutter-flutter-168813-graph)
 [wimp] Impeller for web ☂️  [flutter/flutter#174980](https://github.com/flutter/flutter/issues/174980) | 67 | [12](#flutter-flutter-174980-graph)
@@ -28,7 +28,7 @@ An invariant core library [dart-lang/language#4785](https://github.com/dart-lang
 
 #### Framework
 
-`team-framework` issues that received the most reactions from 2026-09-28 to 2026-12-27.
+`team-framework` issues that received the most reactions from 2026-09-28 to 2026-12-28.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -50,7 +50,7 @@ Add platform screenshot capability to package:integration_test [flutter/flutter#
 
 #### Design
 
-`team-design` issues that received the most reactions from 2026-09-28 to 2026-12-27.
+`team-design` issues that received the most reactions from 2026-09-28 to 2026-12-28.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -63,22 +63,22 @@ Use a system default font on flutter [flutter/flutter#48381](https://github.com/
 Can't swipe to dismiss scrollable Bottom Sheet [flutter/flutter#36283](https://github.com/flutter/flutter/issues/36283) | 98 | 2
 SliverAppBar flexibleSpace with height depending on children [flutter/flutter#18345](https://github.com/flutter/flutter/issues/18345) | 277 | 1
 [proposal] Provide a way to close a specific dialog [flutter/flutter#62960](https://github.com/flutter/flutter/issues/62960) | 121 | 1
-Missing default context menu buttons on each platform [flutter/flutter#107578](https://github.com/flutter/flutter/issues/107578) | 25 | 1
 [Proposal] Select only month and year in showDatePicker or in alternative function  [flutter/flutter#108120](https://github.com/flutter/flutter/issues/108120) | 25 | 1
+Missing default context menu buttons on each platform [flutter/flutter#107578](https://github.com/flutter/flutter/issues/107578) | 25 | 1
 Semi-transparent keyboard on iOS 26 reveals widgets that do not draw under it [flutter/flutter#179482](https://github.com/flutter/flutter/issues/179482) | 21 | 1
-Investigate adaptive width and alignment properties for SnackBar [flutter/flutter#113039](https://github.com/flutter/flutter/issues/113039) | 20 | 1
 [packages] Migrate packages to material_ui and cupertino_ui [flutter/flutter#191322](https://github.com/flutter/flutter/issues/191322) | 20 | 1
+Investigate adaptive width and alignment properties for SnackBar [flutter/flutter#113039](https://github.com/flutter/flutter/issues/113039) | 20 | 1
 `suffixIcon/prefixIcon` alignment in an growing multiline TextField [flutter/flutter#95920](https://github.com/flutter/flutter/issues/95920) | 18 | 1
 
 #### Cupertino
 
-`f: cupertino` issues that received the most reactions from 2026-09-28 to 2026-12-27.
+`f: cupertino` issues that received the most reactions from 2026-09-28 to 2026-12-28.
 Issue | Total reactions | Recent reactions
 -- | -- | --
 
 #### Text input
 
-`team-text-input` and `a: text input` issues that received the most reactions from 2026-09-28 to 2026-12-27.
+`team-text-input` and `a: text input` issues that received the most reactions from 2026-09-28 to 2026-12-28.
 Issue | Total reactions | Recent reactions
 -- | -- | --
 Password manager autofill does not work on web [flutter/flutter#174773](https://github.com/flutter/flutter/issues/174773) | 29 | [7](#flutter-flutter-174773-graph)
@@ -99,7 +99,7 @@ Autocorrect tooltips don't appear on iOS [flutter/flutter#12920](https://github.
 
 #### Accessibility
 
-`team-accessibility` issues that received the most reactions from 2026-09-28 to 2026-12-27.
+`team-accessibility` issues that received the most reactions from 2026-09-28 to 2026-12-28.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -107,14 +107,14 @@ Issue | Total reactions | Recent reactions
 
 #### go_router
 
-`team-go_router` issues that received the most reactions from 2026-09-28 to 2026-12-27.
+`team-go_router` issues that received the most reactions from 2026-09-28 to 2026-12-28.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
 
 ### Tool
 
-`team-tool` issues that received the most reactions from 2026-09-28 to 2026-12-27.
+`team-tool` issues that received the most reactions from 2026-09-28 to 2026-12-28.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -136,7 +136,7 @@ Enable hot restart on profile mode [flutter/flutter#37987](https://github.com/fl
 
 ### Engine
 
-`team-engine` issues that received the most reactions from 2026-09-28 to 2026-12-27.
+`team-engine` issues that received the most reactions from 2026-09-28 to 2026-12-28.
 Issue | Total reactions | Recent reactions
 -- | -- | --
 [Impeller] Implement Wide Gamut colors for Vulkan [flutter/flutter#127852](https://github.com/flutter/flutter/issues/127852) | 128 | [54](#flutter-flutter-127852-graph)
@@ -159,11 +159,11 @@ Import multiple Flutter modules in a native app [flutter/flutter#39707](https://
 
 #### iOS
 
-`team-ios` issues that received the most reactions from 2026-09-28 to 2026-12-27.
+`team-ios` issues that received the most reactions from 2026-09-28 to 2026-12-28.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
-[iOS 27 / Xcode 27.3] flutter run hangs at "device process attach": LLDB creates no target (workaround: create target before attach) [flutter/flutter#198588](https://github.com/flutter/flutter/issues/198588) | 26 | [26](#flutter-flutter-198588-graph)
+[iOS 27 / Xcode 27.3] flutter run hangs at "device process attach": LLDB creates no target (workaround: create target before attach) [flutter/flutter#198588](https://github.com/flutter/flutter/issues/198588) | 28 | [28](#flutter-flutter-198588-graph)
 Investigate migrating to JSON Xcode project file format [flutter/flutter#193474](https://github.com/flutter/flutter/issues/193474) | 18 | [18](#flutter-flutter-193474-graph)
 [tools] FlutterGeneratedPluginSwiftPackage deployment target not bumped during `flutter pub get` [flutter/flutter#186804](https://github.com/flutter/flutter/issues/186804) | 36 | [7](#flutter-flutter-186804-graph)
 [iPhone Duo] Proposal: populate MediaQuery.displayFeatures on iOS for iPhone Duo (foldable) [flutter/flutter#192515](https://github.com/flutter/flutter/issues/192515) | 27 | [7](#flutter-flutter-192515-graph)
@@ -181,7 +181,7 @@ Support multiple windows on iPad/iPhone Duo [flutter/flutter#48838](https://gith
 
 #### Android
 
-`team-android` issues that received the most reactions from 2026-09-28 to 2026-12-27.
+`team-android` issues that received the most reactions from 2026-09-28 to 2026-12-28.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -197,13 +197,13 @@ Can't resolve symbol io.flutter.plugin dependency [flutter/flutter#19830](https:
 Provide background Service and WorkManager execution out of the box for Dart execution [flutter/flutter#22234](https://github.com/flutter/flutter/issues/22234) | 105 | 0
 Support making Android Wear apps [flutter/flutter#2057](https://github.com/flutter/flutter/issues/2057) | 102 | 0
 Add support for Android 13 per-app language preferences  [flutter/flutter#109842](https://github.com/flutter/flutter/issues/109842) | 101 | 0
-[webview_flutter] Provide callback/error for unsupported content types (e.g., PDF) [flutter/flutter#48245](https://github.com/flutter/flutter/issues/48245) | 95 | 0
 Possibility to give Widgets a name in the view hierarchy (so the Play Store "Pre-launch report" Sign-in credentials can be configured) [flutter/flutter#16921](https://github.com/flutter/flutter/issues/16921) | 95 | 0
+[webview_flutter] Provide callback/error for unsupported content types (e.g., PDF) [flutter/flutter#48245](https://github.com/flutter/flutter/issues/48245) | 95 | 0
 [camera] Taking pictures is too slow on some devices [flutter/flutter#84957](https://github.com/flutter/flutter/issues/84957) | 92 | 0
 
 #### Web
 
-`team-web` issues that received the most reactions from 2026-09-28 to 2026-12-27.
+`team-web` issues that received the most reactions from 2026-09-28 to 2026-12-28.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -225,7 +225,7 @@ Improve the indexability (SEO) of Flutter apps on the web  [flutter/flutter#4678
 
 #### Desktop
 
-`team-windows`, `team-macos`, and `team-linux` issues that received the most reactions from 2026-09-28 to 2026-12-27.
+`team-windows`, `team-macos`, and `team-linux` issues that received the most reactions from 2026-09-28 to 2026-12-28.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -247,7 +247,7 @@ Middle Mouse Button Scrolling [flutter/flutter#66537](https://github.com/flutter
 
 ### Ecosystem
 
-`team-ecosystem` issues that received the most reactions from 2026-09-28 to 2026-12-27.
+`team-ecosystem` issues that received the most reactions from 2026-09-28 to 2026-12-28.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -269,7 +269,7 @@ Improve the indexability (SEO) of Flutter apps on the web  [flutter/flutter#4678
 
 ### Dart SDK
 
-`dart-lang/sdk` issues that received the most reactions from 2026-09-28 to 2026-12-27.
+`dart-lang/sdk` issues that received the most reactions from 2026-09-28 to 2026-12-28.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -291,7 +291,7 @@ Disabled CA certificates on android are trusted by Dart [dart-lang/sdk#48056](ht
 
 ### Dart language
 
-`dart-lang/language` issues that received the most reactions from 2026-09-28 to 2026-12-27.
+`dart-lang/language` issues that received the most reactions from 2026-09-28 to 2026-12-28.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -322,9 +322,9 @@ Optional Semicolons [dart-lang/language#69](https://github.com/dart-lang/languag
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21]
+    x-axis "Week" [Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21, Dec 28]
     y-axis "Reactions"
-    line [74, 77, 86, 90, 99, 103, 110, 113, 120, 122, 126, 126, 128]
+    line [74, 77, 86, 90, 99, 103, 110, 113, 120, 122, 126, 126, 128, 128]
   ```
 
   </details>
@@ -332,16 +332,16 @@ Optional Semicolons [dart-lang/language#69](https://github.com/dart-lang/languag
 
 <a name="flutter-flutter-198588-graph"></a>
 ### [iOS 27 / Xcode 27.3] flutter run hangs at "device process attach": LLDB creates no target (workaround: create target before attach)
-  <sub>[flutter/flutter#198588](https://github.com/flutter/flutter/issues/198588) &mdash; 26 total reactions, 26 recent reactions</sub><br />
+  <sub>[flutter/flutter#198588](https://github.com/flutter/flutter/issues/198588) &mdash; 28 total reactions, 28 recent reactions</sub><br />
   <sub>
   <details>
   <summary>Graph...</summary>
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21]
+    x-axis "Week" [Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21, Dec 28]
     y-axis "Reactions"
-    line [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 20, 26]
+    line [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 20, 26, 28]
   ```
 
   </details>
@@ -356,9 +356,9 @@ Optional Semicolons [dart-lang/language#69](https://github.com/dart-lang/languag
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21]
+    x-axis "Week" [Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21, Dec 28]
     y-axis "Reactions" 0 --> 20
-    line [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 18, 18]
+    line [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 18, 18, 18]
   ```
 
   </details>
@@ -373,9 +373,9 @@ Optional Semicolons [dart-lang/language#69](https://github.com/dart-lang/languag
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21]
+    x-axis "Week" [Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21, Dec 28]
     y-axis "Reactions"
-    line [819, 821, 822, 823, 824, 825, 829, 831, 831, 834, 834, 835, 835]
+    line [819, 821, 822, 823, 824, 825, 829, 831, 831, 834, 834, 835, 835, 835]
   ```
 
   </details>
@@ -390,9 +390,9 @@ Optional Semicolons [dart-lang/language#69](https://github.com/dart-lang/languag
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21]
+    x-axis "Week" [Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21, Dec 28]
     y-axis "Reactions"
-    line [57, 58, 59, 63, 63, 63, 63, 63, 64, 67, 67, 67, 67]
+    line [57, 58, 59, 63, 63, 63, 63, 63, 64, 67, 67, 67, 67, 67]
   ```
 
   </details>
@@ -407,9 +407,9 @@ Optional Semicolons [dart-lang/language#69](https://github.com/dart-lang/languag
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21]
+    x-axis "Week" [Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21, Dec 28]
     y-axis "Reactions"
-    line [726, 726, 727, 727, 728, 730, 733, 733, 732, 733, 734, 734, 735]
+    line [726, 726, 727, 727, 728, 730, 733, 733, 732, 733, 734, 734, 735, 735]
   ```
 
   </details>
@@ -424,9 +424,9 @@ Optional Semicolons [dart-lang/language#69](https://github.com/dart-lang/languag
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21]
+    x-axis "Week" [Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21, Dec 28]
     y-axis "Reactions" 0 --> 20
-    line [0, 0, 10, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11]
+    line [0, 0, 10, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11]
   ```
 
   </details>
@@ -441,9 +441,9 @@ Optional Semicolons [dart-lang/language#69](https://github.com/dart-lang/languag
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21]
+    x-axis "Week" [Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21, Dec 28]
     y-axis "Reactions"
-    line [2039, 2039, 2040, 2040, 2040, 2040, 2040, 2040, 2040, 2040, 2040, 2049, 2049]
+    line [2039, 2039, 2040, 2040, 2040, 2040, 2040, 2040, 2040, 2040, 2040, 2049, 2049, 2049]
   ```
 
   </details>
@@ -458,9 +458,9 @@ Optional Semicolons [dart-lang/language#69](https://github.com/dart-lang/languag
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21]
+    x-axis "Week" [Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21, Dec 28]
     y-axis "Reactions"
-    line [273, 274, 274, 274, 275, 276, 278, 278, 280, 281, 283, 283, 283]
+    line [273, 274, 274, 274, 275, 276, 278, 278, 280, 281, 283, 283, 283, 283]
   ```
 
   </details>
@@ -475,9 +475,9 @@ Optional Semicolons [dart-lang/language#69](https://github.com/dart-lang/languag
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21]
+    x-axis "Week" [Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21, Dec 28]
     y-axis "Reactions"
-    line [25, 28, 28, 28, 28, 28, 28, 28, 28, 28, 34, 34, 34]
+    line [25, 28, 28, 28, 28, 28, 28, 28, 28, 28, 34, 34, 34, 34]
   ```
 
   </details>
@@ -492,9 +492,9 @@ Optional Semicolons [dart-lang/language#69](https://github.com/dart-lang/languag
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21]
+    x-axis "Week" [Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21, Dec 28]
     y-axis "Reactions" 0 --> 20
-    line [0, 3, 3, 3, 5, 6, 6, 6, 6, 7, 11, 11, 12]
+    line [0, 3, 3, 3, 5, 6, 6, 6, 6, 7, 11, 11, 12, 12]
   ```
 
   </details>
@@ -509,9 +509,9 @@ Optional Semicolons [dart-lang/language#69](https://github.com/dart-lang/languag
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21]
+    x-axis "Week" [Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21, Dec 28]
     y-axis "Reactions"
-    line [25, 25, 25, 25, 25, 27, 27, 31, 31, 31, 32, 33, 33]
+    line [25, 25, 25, 25, 25, 27, 27, 31, 31, 31, 32, 33, 33, 33]
   ```
 
   </details>
@@ -526,9 +526,9 @@ Optional Semicolons [dart-lang/language#69](https://github.com/dart-lang/languag
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21]
+    x-axis "Week" [Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21, Dec 28]
     y-axis "Reactions" 0 --> 20
-    line [0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 7, 8, 8]
+    line [0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 7, 8, 8, 8]
   ```
 
   </details>
@@ -543,9 +543,9 @@ Optional Semicolons [dart-lang/language#69](https://github.com/dart-lang/languag
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21]
+    x-axis "Week" [Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21, Dec 28]
     y-axis "Reactions" 0 --> 20
-    line [3, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8]
+    line [3, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8]
   ```
 
   </details>
@@ -560,9 +560,9 @@ Optional Semicolons [dart-lang/language#69](https://github.com/dart-lang/languag
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21]
+    x-axis "Week" [Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21, Dec 28]
     y-axis "Reactions"
-    line [32, 34, 34, 34, 35, 35, 35, 35, 35, 35, 35, 35, 36]
+    line [32, 34, 34, 34, 35, 35, 35, 35, 35, 35, 35, 35, 36, 36]
   ```
 
   </details>
@@ -577,9 +577,9 @@ Optional Semicolons [dart-lang/language#69](https://github.com/dart-lang/languag
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21]
+    x-axis "Week" [Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21, Dec 28]
     y-axis "Reactions"
-    line [23, 24, 24, 24, 24, 25, 26, 27, 27, 27, 28, 29, 29]
+    line [23, 24, 24, 24, 24, 25, 26, 27, 27, 27, 28, 29, 29, 29]
   ```
 
   </details>
@@ -594,9 +594,9 @@ Optional Semicolons [dart-lang/language#69](https://github.com/dart-lang/languag
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21]
+    x-axis "Week" [Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21, Dec 28]
     y-axis "Reactions"
-    line [20, 20, 20, 22, 22, 23, 23, 23, 23, 26, 26, 27, 27]
+    line [20, 20, 20, 22, 22, 23, 23, 23, 23, 26, 26, 27, 27, 27]
   ```
 
   </details>
@@ -611,26 +611,9 @@ Optional Semicolons [dart-lang/language#69](https://github.com/dart-lang/languag
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21]
+    x-axis "Week" [Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21, Dec 28]
     y-axis "Reactions" 0 --> 20
-    line [0, 0, 0, 0, 0, 0, 0, 3, 3, 7, 9, 10, 10]
-  ```
-
-  </details>
-  </sub>
-
-<a name="dart-lang-language-4840-graph"></a>
-### Restrict `for (id in ...)` to local variables.
-  <sub>[dart-lang/language#4840](https://github.com/dart-lang/language/issues/4840) &mdash; 7 total reactions, 7 recent reactions</sub><br />
-  <sub>
-  <details>
-  <summary>Graph...</summary>
-
-  ```mermaid
-  xychart-beta
-    x-axis "Week" [Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21]
-    y-axis "Reactions" 0 --> 20
-    line [0, 0, 0, 0, 0, 0, 5, 6, 7, 7, 7, 7, 7]
+    line [0, 0, 0, 0, 0, 0, 0, 3, 3, 7, 9, 10, 10, 10]
   ```
 
   </details>
@@ -645,9 +628,26 @@ Optional Semicolons [dart-lang/language#69](https://github.com/dart-lang/languag
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21]
+    x-axis "Week" [Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21, Dec 28]
     y-axis "Reactions" 0 --> 20
-    line [0, 0, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7]
+    line [0, 0, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7]
+  ```
+
+  </details>
+  </sub>
+
+<a name="dart-lang-language-4840-graph"></a>
+### Restrict `for (id in ...)` to local variables.
+  <sub>[dart-lang/language#4840](https://github.com/dart-lang/language/issues/4840) &mdash; 7 total reactions, 7 recent reactions</sub><br />
+  <sub>
+  <details>
+  <summary>Graph...</summary>
+
+  ```mermaid
+  xychart-beta
+    x-axis "Week" [Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21, Dec 28]
+    y-axis "Reactions" 0 --> 20
+    line [0, 0, 0, 0, 0, 0, 5, 6, 7, 7, 7, 7, 7, 7]
   ```
 
   </details>
@@ -662,9 +662,9 @@ Optional Semicolons [dart-lang/language#69](https://github.com/dart-lang/languag
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21]
+    x-axis "Week" [Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21, Dec 28]
     y-axis "Reactions"
-    line [94, 94, 94, 94, 94, 94, 94, 94, 95, 96, 96, 96, 96]
+    line [94, 94, 94, 94, 94, 94, 94, 94, 95, 96, 96, 96, 96, 96]
   ```
 
   </details>
@@ -679,9 +679,9 @@ Optional Semicolons [dart-lang/language#69](https://github.com/dart-lang/languag
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21]
+    x-axis "Week" [Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21, Dec 28]
     y-axis "Reactions"
-    line [18, 19, 21, 21, 21, 21, 22, 22, 23, 23, 23, 24, 24]
+    line [18, 19, 21, 21, 21, 21, 22, 22, 23, 23, 23, 24, 24, 24]
   ```
 
   </details>
@@ -696,9 +696,9 @@ Optional Semicolons [dart-lang/language#69](https://github.com/dart-lang/languag
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21]
+    x-axis "Week" [Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21, Dec 28]
     y-axis "Reactions" 0 --> 20
-    line [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 5, 6, 6]
+    line [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 5, 6, 6, 6]
   ```
 
   </details>
@@ -713,9 +713,9 @@ Optional Semicolons [dart-lang/language#69](https://github.com/dart-lang/languag
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21]
+    x-axis "Week" [Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21, Dec 28]
     y-axis "Reactions"
-    line [160, 162, 162, 162, 162, 162, 162, 163, 163, 163, 163, 164, 165]
+    line [160, 162, 162, 162, 162, 162, 162, 163, 163, 163, 163, 164, 165, 165]
   ```
 
   </details>
@@ -730,9 +730,9 @@ Optional Semicolons [dart-lang/language#69](https://github.com/dart-lang/languag
 
   ```mermaid
   xychart-beta
-    x-axis "Week" [Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21]
+    x-axis "Week" [Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21, Dec 28]
     y-axis "Reactions" 0 --> 20
-    line [10, 10, 10, 10, 11, 11, 11, 12, 12, 13, 13, 13, 13]
+    line [10, 10, 10, 10, 11, 11, 11, 12, 12, 13, 13, 13, 13, 13]
   ```
 
   </details>
