@@ -6,8 +6,8 @@ Issues that received the most reactions from 2026-09-28 to 2026-12-30.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
-[Impeller] Implement Wide Gamut colors for Vulkan [flutter/flutter#127852](https://github.com/flutter/flutter/issues/127852) | 128 | [54](#flutter-flutter-127852-graph)
-[iOS 27 / Xcode 27.3] flutter run hangs at "device process attach": LLDB creates no target (workaround: create target before attach) [flutter/flutter#198588](https://github.com/flutter/flutter/issues/198588) | 31 | [31](#flutter-flutter-198588-graph)
+[Impeller] Implement Wide Gamut colors for Vulkan [flutter/flutter#127852](https://github.com/flutter/flutter/issues/127852) | 129 | [55](#flutter-flutter-127852-graph)
+[iOS 27 / Xcode 27.3] flutter run hangs at "device process attach": LLDB creates no target (workaround: create target before attach) [flutter/flutter#198588](https://github.com/flutter/flutter/issues/198588) | 33 | [33](#flutter-flutter-198588-graph)
 Investigate migrating to JSON Xcode project file format [flutter/flutter#193474](https://github.com/flutter/flutter/issues/193474) | 18 | [18](#flutter-flutter-193474-graph)
 ☂️ Bring Material 3 Expressive to Flutter [flutter/flutter#168813](https://github.com/flutter/flutter/issues/168813) | 835 | [16](#flutter-flutter-168813-graph)
 [wimp] Impeller for web ☂️  [flutter/flutter#174980](https://github.com/flutter/flutter/issues/174980) | 67 | [12](#flutter-flutter-174980-graph)
@@ -63,12 +63,12 @@ Use a system default font on flutter [flutter/flutter#48381](https://github.com/
 Can't swipe to dismiss scrollable Bottom Sheet [flutter/flutter#36283](https://github.com/flutter/flutter/issues/36283) | 98 | 2
 SliverAppBar flexibleSpace with height depending on children [flutter/flutter#18345](https://github.com/flutter/flutter/issues/18345) | 277 | 1
 [proposal] Provide a way to close a specific dialog [flutter/flutter#62960](https://github.com/flutter/flutter/issues/62960) | 121 | 1
-Missing default context menu buttons on each platform [flutter/flutter#107578](https://github.com/flutter/flutter/issues/107578) | 25 | 1
 [Proposal] Select only month and year in showDatePicker or in alternative function  [flutter/flutter#108120](https://github.com/flutter/flutter/issues/108120) | 25 | 1
+Missing default context menu buttons on each platform [flutter/flutter#107578](https://github.com/flutter/flutter/issues/107578) | 25 | 1
 Semi-transparent keyboard on iOS 26 reveals widgets that do not draw under it [flutter/flutter#179482](https://github.com/flutter/flutter/issues/179482) | 21 | 1
 Investigate adaptive width and alignment properties for SnackBar [flutter/flutter#113039](https://github.com/flutter/flutter/issues/113039) | 20 | 1
 [packages] Migrate packages to material_ui and cupertino_ui [flutter/flutter#191322](https://github.com/flutter/flutter/issues/191322) | 20 | 1
-[Proposal] Align prefixIcon with input text [flutter/flutter#91174](https://github.com/flutter/flutter/issues/91174) | 18 | 1
+`suffixIcon/prefixIcon` alignment in an growing multiline TextField [flutter/flutter#95920](https://github.com/flutter/flutter/issues/95920) | 18 | 1
 
 #### Cupertino
 
@@ -88,8 +88,8 @@ Let iOS keyboard dismissal synchronize with scroll [flutter/flutter#57609](https
 TextField with lots of text can hang app [flutter/flutter#90063](https://github.com/flutter/flutter/issues/90063) | 34 | 1
 Missing default context menu buttons on each platform [flutter/flutter#107578](https://github.com/flutter/flutter/issues/107578) | 25 | 1
 Semi-transparent keyboard on iOS 26 reveals widgets that do not draw under it [flutter/flutter#179482](https://github.com/flutter/flutter/issues/179482) | 21 | 1
-[Proposal] Align prefixIcon with input text [flutter/flutter#91174](https://github.com/flutter/flutter/issues/91174) | 18 | 1
 `suffixIcon/prefixIcon` alignment in an growing multiline TextField [flutter/flutter#95920](https://github.com/flutter/flutter/issues/95920) | 18 | 1
+[Proposal] Align prefixIcon with input text [flutter/flutter#91174](https://github.com/flutter/flutter/issues/91174) | 18 | 1
 TextField TextInputType "name" overrides TextCapitalization "words" [flutter/flutter#67282](https://github.com/flutter/flutter/issues/67282) | 16 | 1
 Add a way to detect keyboard language [flutter/flutter#25841](https://github.com/flutter/flutter/issues/25841) | 183 | 0
 Ability to change the keyboard language programmatically [flutter/flutter#99606](https://github.com/flutter/flutter/issues/99606) | 135 | 0
@@ -139,7 +139,7 @@ Enable hot restart on profile mode [flutter/flutter#37987](https://github.com/fl
 `team-engine` issues that received the most reactions from 2026-09-28 to 2026-12-30.
 Issue | Total reactions | Recent reactions
 -- | -- | --
-[Impeller] Implement Wide Gamut colors for Vulkan [flutter/flutter#127852](https://github.com/flutter/flutter/issues/127852) | 128 | [54](#flutter-flutter-127852-graph)
+[Impeller] Implement Wide Gamut colors for Vulkan [flutter/flutter#127852](https://github.com/flutter/flutter/issues/127852) | 129 | [55](#flutter-flutter-127852-graph)
 [wimp] Impeller for web ☂️  [flutter/flutter#174980](https://github.com/flutter/flutter/issues/174980) | 67 | [12](#flutter-flutter-174980-graph)
 Code Push / Hot Update / out of band updates [flutter/flutter#14330](https://github.com/flutter/flutter/issues/14330) | 2049 | [10](#flutter-flutter-14330-graph)
 AVIF codec support [flutter/flutter#61229](https://github.com/flutter/flutter/issues/61229) | 266 | [5](#flutter-flutter-61229-graph)
@@ -163,7 +163,7 @@ Import multiple Flutter modules in a native app [flutter/flutter#39707](https://
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
-[iOS 27 / Xcode 27.3] flutter run hangs at "device process attach": LLDB creates no target (workaround: create target before attach) [flutter/flutter#198588](https://github.com/flutter/flutter/issues/198588) | 31 | [31](#flutter-flutter-198588-graph)
+[iOS 27 / Xcode 27.3] flutter run hangs at "device process attach": LLDB creates no target (workaround: create target before attach) [flutter/flutter#198588](https://github.com/flutter/flutter/issues/198588) | 33 | [33](#flutter-flutter-198588-graph)
 Investigate migrating to JSON Xcode project file format [flutter/flutter#193474](https://github.com/flutter/flutter/issues/193474) | 18 | [18](#flutter-flutter-193474-graph)
 [tools] FlutterGeneratedPluginSwiftPackage deployment target not bumped during `flutter pub get` [flutter/flutter#186804](https://github.com/flutter/flutter/issues/186804) | 36 | [7](#flutter-flutter-186804-graph)
 [iPhone Duo] Proposal: populate MediaQuery.displayFeatures on iOS for iPhone Duo (foldable) [flutter/flutter#192515](https://github.com/flutter/flutter/issues/192515) | 27 | [7](#flutter-flutter-192515-graph)
@@ -185,7 +185,7 @@ Support multiple windows on iPad/iPhone Duo [flutter/flutter#48838](https://gith
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
-remove non-free dependency com.google.android.play.core.splitcompat.SplitCompatApplication [flutter/flutter#104219](https://github.com/flutter/flutter/issues/104219) | 48 | 4
+remove non-free dependency com.google.android.play.core.splitcompat.SplitCompatApplication [flutter/flutter#104219](https://github.com/flutter/flutter/issues/104219) | 47 | 3
 Back gesture on Android 12+ kills app rather than backgrounding it [flutter/flutter#117061](https://github.com/flutter/flutter/issues/117061) | 32 | 2
 Haptic Feedback does not work properly on Samsung devices [flutter/flutter#73987](https://github.com/flutter/flutter/issues/73987) | 21 | 2
 Android build fails with certain plugins if project is in a different drive (from sdk) [flutter/flutter#105395](https://github.com/flutter/flutter/issues/105395) | 83 | 1
@@ -197,8 +197,8 @@ Can't resolve symbol io.flutter.plugin dependency [flutter/flutter#19830](https:
 Provide background Service and WorkManager execution out of the box for Dart execution [flutter/flutter#22234](https://github.com/flutter/flutter/issues/22234) | 105 | 0
 Support making Android Wear apps [flutter/flutter#2057](https://github.com/flutter/flutter/issues/2057) | 102 | 0
 Add support for Android 13 per-app language preferences  [flutter/flutter#109842](https://github.com/flutter/flutter/issues/109842) | 101 | 0
-Possibility to give Widgets a name in the view hierarchy (so the Play Store "Pre-launch report" Sign-in credentials can be configured) [flutter/flutter#16921](https://github.com/flutter/flutter/issues/16921) | 95 | 0
 [webview_flutter] Provide callback/error for unsupported content types (e.g., PDF) [flutter/flutter#48245](https://github.com/flutter/flutter/issues/48245) | 95 | 0
+Possibility to give Widgets a name in the view hierarchy (so the Play Store "Pre-launch report" Sign-in credentials can be configured) [flutter/flutter#16921](https://github.com/flutter/flutter/issues/16921) | 95 | 0
 [camera] Taking pictures is too slow on some devices [flutter/flutter#84957](https://github.com/flutter/flutter/issues/84957) | 92 | 0
 
 #### Web
@@ -209,7 +209,7 @@ Issue | Total reactions | Recent reactions
 -- | -- | --
 Password manager autofill does not work on web [flutter/flutter#174773](https://github.com/flutter/flutter/issues/174773) | 30 | [8](#flutter-flutter-174773-graph)
 Spellcheck on Flutter Web [flutter/flutter#40682](https://github.com/flutter/flutter/issues/40682) | 96 | [6](#flutter-flutter-40682-graph)
-[web] ☂️  WebParagraph (Enhanced TextMetrics API) [flutter/flutter#172561](https://github.com/flutter/flutter/issues/172561) | 168 | 4
+[web] ☂️  WebParagraph (Enhanced TextMetrics API) [flutter/flutter#172561](https://github.com/flutter/flutter/issues/172561) | 169 | [5](#flutter-flutter-172561-graph)
 [web] Scroll is not recognized by the browser [flutter/flutter#69529](https://github.com/flutter/flutter/issues/69529) | 214 | 2
 Server-side rendering for Flutter web [flutter/flutter#47600](https://github.com/flutter/flutter/issues/47600) | 664 | 1
 Support Firefox as a browser in flutter run [flutter/flutter#55324](https://github.com/flutter/flutter/issues/55324) | 234 | 1
@@ -253,7 +253,7 @@ Issue | Total reactions | Recent reactions
 -- | -- | --
 Password manager autofill does not work on web [flutter/flutter#174773](https://github.com/flutter/flutter/issues/174773) | 30 | [8](#flutter-flutter-174773-graph)
 Spellcheck on Flutter Web [flutter/flutter#40682](https://github.com/flutter/flutter/issues/40682) | 96 | [6](#flutter-flutter-40682-graph)
-[web] ☂️  WebParagraph (Enhanced TextMetrics API) [flutter/flutter#172561](https://github.com/flutter/flutter/issues/172561) | 168 | 4
+[web] ☂️  WebParagraph (Enhanced TextMetrics API) [flutter/flutter#172561](https://github.com/flutter/flutter/issues/172561) | 169 | [5](#flutter-flutter-172561-graph)
 [web] Scroll is not recognized by the browser [flutter/flutter#69529](https://github.com/flutter/flutter/issues/69529) | 214 | 2
 Server-side rendering for Flutter web [flutter/flutter#47600](https://github.com/flutter/flutter/issues/47600) | 664 | 1
 Support Firefox as a browser in flutter run [flutter/flutter#55324](https://github.com/flutter/flutter/issues/55324) | 234 | 1
@@ -315,7 +315,7 @@ Optional Semicolons [dart-lang/language#69](https://github.com/dart-lang/languag
 
 <a name="flutter-flutter-127852-graph"></a>
 ### [Impeller] Implement Wide Gamut colors for Vulkan
-  <sub>[flutter/flutter#127852](https://github.com/flutter/flutter/issues/127852) &mdash; 128 total reactions, 54 recent reactions</sub><br />
+  <sub>[flutter/flutter#127852](https://github.com/flutter/flutter/issues/127852) &mdash; 129 total reactions, 55 recent reactions</sub><br />
   <sub>
   <details>
   <summary>Graph...</summary>
@@ -324,7 +324,7 @@ Optional Semicolons [dart-lang/language#69](https://github.com/dart-lang/languag
   xychart-beta
     x-axis "Week" [Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21, Dec 28]
     y-axis "Reactions"
-    line [74, 77, 86, 90, 99, 103, 110, 113, 120, 122, 126, 126, 128, 128]
+    line [74, 77, 86, 90, 99, 103, 110, 113, 120, 122, 126, 126, 128, 129]
   ```
 
   </details>
@@ -332,7 +332,7 @@ Optional Semicolons [dart-lang/language#69](https://github.com/dart-lang/languag
 
 <a name="flutter-flutter-198588-graph"></a>
 ### [iOS 27 / Xcode 27.3] flutter run hangs at "device process attach": LLDB creates no target (workaround: create target before attach)
-  <sub>[flutter/flutter#198588](https://github.com/flutter/flutter/issues/198588) &mdash; 31 total reactions, 31 recent reactions</sub><br />
+  <sub>[flutter/flutter#198588](https://github.com/flutter/flutter/issues/198588) &mdash; 33 total reactions, 33 recent reactions</sub><br />
   <sub>
   <details>
   <summary>Graph...</summary>
@@ -341,7 +341,7 @@ Optional Semicolons [dart-lang/language#69](https://github.com/dart-lang/languag
   xychart-beta
     x-axis "Week" [Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21, Dec 28]
     y-axis "Reactions"
-    line [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 20, 26, 31]
+    line [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 20, 26, 33]
   ```
 
   </details>
@@ -716,6 +716,23 @@ Optional Semicolons [dart-lang/language#69](https://github.com/dart-lang/languag
     x-axis "Week" [Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21, Dec 28]
     y-axis "Reactions"
     line [261, 262, 262, 262, 263, 263, 263, 263, 263, 264, 264, 264, 264, 266]
+  ```
+
+  </details>
+  </sub>
+
+<a name="flutter-flutter-172561-graph"></a>
+### [web] ☂️  WebParagraph (Enhanced TextMetrics API)
+  <sub>[flutter/flutter#172561](https://github.com/flutter/flutter/issues/172561) &mdash; 169 total reactions, 5 recent reactions</sub><br />
+  <sub>
+  <details>
+  <summary>Graph...</summary>
+
+  ```mermaid
+  xychart-beta
+    x-axis "Week" [Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21, Dec 28]
+    y-axis "Reactions"
+    line [164, 164, 164, 164, 164, 164, 169, 169, 168, 168, 168, 168, 168, 169]
   ```
 
   </details>
