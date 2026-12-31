@@ -2,7 +2,7 @@
 
 ## Trending issues
 
-Issues that received the most reactions from 2026-09-28 to 2026-12-30.
+Issues that received the most reactions from 2026-09-28 to 2026-12-31.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -19,8 +19,8 @@ SIMD tracking issue. [dart-lang/sdk#64170](https://github.com/dart-lang/sdk/issu
 Use a real/persistent ByteStore in analyzer plugins [dart-lang/sdk#64202](https://github.com/dart-lang/sdk/issues/64202) | 12 | [9](#dart-lang-sdk-64202-graph)
 `dart fix` should apply fixes from plugins [dart-lang/sdk#61822](https://github.com/dart-lang/sdk/issues/61822) | 33 | [8](#dart-lang-sdk-61822-graph)
 Password manager autofill does not work on web [flutter/flutter#174773](https://github.com/flutter/flutter/issues/174773) | 30 | [8](#flutter-flutter-174773-graph)
-Should we make all untyped uninferred variables an error? [dart-lang/language#4856](https://github.com/dart-lang/language/issues/4856) | 8 | [8](#dart-lang-language-4856-graph)
 An invariant core library [dart-lang/language#4785](https://github.com/dart-lang/language/issues/4785) | 8 | [8](#dart-lang-language-4785-graph)
+Should we make all untyped uninferred variables an error? [dart-lang/language#4856](https://github.com/dart-lang/language/issues/4856) | 8 | [8](#dart-lang-language-4856-graph)
 
 ## Trending issues by team
 
@@ -28,7 +28,7 @@ An invariant core library [dart-lang/language#4785](https://github.com/dart-lang
 
 #### Framework
 
-`team-framework` issues that received the most reactions from 2026-09-28 to 2026-12-30.
+`team-framework` issues that received the most reactions from 2026-09-28 to 2026-12-31.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -50,7 +50,7 @@ Add platform screenshot capability to package:integration_test [flutter/flutter#
 
 #### Design
 
-`team-design` issues that received the most reactions from 2026-09-28 to 2026-12-30.
+`team-design` issues that received the most reactions from 2026-09-28 to 2026-12-31.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -63,22 +63,22 @@ Use a system default font on flutter [flutter/flutter#48381](https://github.com/
 Can't swipe to dismiss scrollable Bottom Sheet [flutter/flutter#36283](https://github.com/flutter/flutter/issues/36283) | 98 | 2
 SliverAppBar flexibleSpace with height depending on children [flutter/flutter#18345](https://github.com/flutter/flutter/issues/18345) | 277 | 1
 [proposal] Provide a way to close a specific dialog [flutter/flutter#62960](https://github.com/flutter/flutter/issues/62960) | 121 | 1
-[Proposal] Select only month and year in showDatePicker or in alternative function  [flutter/flutter#108120](https://github.com/flutter/flutter/issues/108120) | 25 | 1
 Missing default context menu buttons on each platform [flutter/flutter#107578](https://github.com/flutter/flutter/issues/107578) | 25 | 1
+[Proposal] Select only month and year in showDatePicker or in alternative function  [flutter/flutter#108120](https://github.com/flutter/flutter/issues/108120) | 25 | 1
 Semi-transparent keyboard on iOS 26 reveals widgets that do not draw under it [flutter/flutter#179482](https://github.com/flutter/flutter/issues/179482) | 21 | 1
-Investigate adaptive width and alignment properties for SnackBar [flutter/flutter#113039](https://github.com/flutter/flutter/issues/113039) | 20 | 1
 [packages] Migrate packages to material_ui and cupertino_ui [flutter/flutter#191322](https://github.com/flutter/flutter/issues/191322) | 20 | 1
+Investigate adaptive width and alignment properties for SnackBar [flutter/flutter#113039](https://github.com/flutter/flutter/issues/113039) | 20 | 1
 `suffixIcon/prefixIcon` alignment in an growing multiline TextField [flutter/flutter#95920](https://github.com/flutter/flutter/issues/95920) | 18 | 1
 
 #### Cupertino
 
-`f: cupertino` issues that received the most reactions from 2026-09-28 to 2026-12-30.
+`f: cupertino` issues that received the most reactions from 2026-09-28 to 2026-12-31.
 Issue | Total reactions | Recent reactions
 -- | -- | --
 
 #### Text input
 
-`team-text-input` and `a: text input` issues that received the most reactions from 2026-09-28 to 2026-12-30.
+`team-text-input` and `a: text input` issues that received the most reactions from 2026-09-28 to 2026-12-31.
 Issue | Total reactions | Recent reactions
 -- | -- | --
 Password manager autofill does not work on web [flutter/flutter#174773](https://github.com/flutter/flutter/issues/174773) | 30 | [8](#flutter-flutter-174773-graph)
@@ -99,7 +99,7 @@ Autocorrect tooltips don't appear on iOS [flutter/flutter#12920](https://github.
 
 #### Accessibility
 
-`team-accessibility` issues that received the most reactions from 2026-09-28 to 2026-12-30.
+`team-accessibility` issues that received the most reactions from 2026-09-28 to 2026-12-31.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -107,14 +107,14 @@ Issue | Total reactions | Recent reactions
 
 #### go_router
 
-`team-go_router` issues that received the most reactions from 2026-09-28 to 2026-12-30.
+`team-go_router` issues that received the most reactions from 2026-09-28 to 2026-12-31.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
 
 ### Tool
 
-`team-tool` issues that received the most reactions from 2026-09-28 to 2026-12-30.
+`team-tool` issues that received the most reactions from 2026-09-28 to 2026-12-31.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -125,6 +125,7 @@ Flutter 3.32.0 cannot find package:integration_test when building with --no-pub 
 ☂️ [platform] Make the Flutter CLI tool extensible for custom platforms [flutter/flutter#25377](https://github.com/flutter/flutter/issues/25377) | 90 | 1
 Platform specific assets [flutter/flutter#8230](https://github.com/flutter/flutter/issues/8230) | 60 | 1
 Building all integration test targets into a single application binary [flutter/flutter#115751](https://github.com/flutter/flutter/issues/115751) | 48 | 1
+Warning about finding CupertinoIcons when building a web app with only material [flutter/flutter#119074](https://github.com/flutter/flutter/issues/119074) | 15 | 1
 Customizable project structure (platforms) [flutter/flutter#71400](https://github.com/flutter/flutter/issues/71400) | 430 | 0
 Allow to provide compile-time variables for native platforms from a file [flutter/flutter#139289](https://github.com/flutter/flutter/issues/139289) | 193 | 0
 Multiplatform tooling: A way to store and update app properties, like name, descriptions, icons, permission and apply them to all platform runners/embedders [flutter/flutter#79952](https://github.com/flutter/flutter/issues/79952) | 135 | 0
@@ -132,11 +133,10 @@ Enable custom "flutter create" templates [flutter/flutter#77104](https://github.
 Tree shake unused assets [flutter/flutter#64106](https://github.com/flutter/flutter/issues/64106) | 85 | 0
 Support wildcard/globs in `flutter: assets:` YAML [flutter/flutter#27801](https://github.com/flutter/flutter/issues/27801) | 60 | 0
 Support keyboard events in flutter_driver [flutter/flutter#9383](https://github.com/flutter/flutter/issues/9383) | 53 | 0
-Enable hot restart on profile mode [flutter/flutter#37987](https://github.com/flutter/flutter/issues/37987) | 30 | 0
 
 ### Engine
 
-`team-engine` issues that received the most reactions from 2026-09-28 to 2026-12-30.
+`team-engine` issues that received the most reactions from 2026-09-28 to 2026-12-31.
 Issue | Total reactions | Recent reactions
 -- | -- | --
 [Impeller] Implement Wide Gamut colors for Vulkan [flutter/flutter#127852](https://github.com/flutter/flutter/issues/127852) | 129 | [55](#flutter-flutter-127852-graph)
@@ -159,7 +159,7 @@ Import multiple Flutter modules in a native app [flutter/flutter#39707](https://
 
 #### iOS
 
-`team-ios` issues that received the most reactions from 2026-09-28 to 2026-12-30.
+`team-ios` issues that received the most reactions from 2026-09-28 to 2026-12-31.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -181,7 +181,7 @@ Support multiple windows on iPad/iPhone Duo [flutter/flutter#48838](https://gith
 
 #### Android
 
-`team-android` issues that received the most reactions from 2026-09-28 to 2026-12-30.
+`team-android` issues that received the most reactions from 2026-09-28 to 2026-12-31.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -203,7 +203,7 @@ Possibility to give Widgets a name in the view hierarchy (so the Play Store "Pre
 
 #### Web
 
-`team-web` issues that received the most reactions from 2026-09-28 to 2026-12-30.
+`team-web` issues that received the most reactions from 2026-09-28 to 2026-12-31.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -225,7 +225,7 @@ Improve the indexability (SEO) of Flutter apps on the web  [flutter/flutter#4678
 
 #### Desktop
 
-`team-windows`, `team-macos`, and `team-linux` issues that received the most reactions from 2026-09-28 to 2026-12-30.
+`team-windows`, `team-macos`, and `team-linux` issues that received the most reactions from 2026-09-28 to 2026-12-31.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -247,7 +247,7 @@ Middle Mouse Button Scrolling [flutter/flutter#66537](https://github.com/flutter
 
 ### Ecosystem
 
-`team-ecosystem` issues that received the most reactions from 2026-09-28 to 2026-12-30.
+`team-ecosystem` issues that received the most reactions from 2026-09-28 to 2026-12-31.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -269,7 +269,7 @@ Improve the indexability (SEO) of Flutter apps on the web  [flutter/flutter#4678
 
 ### Dart SDK
 
-`dart-lang/sdk` issues that received the most reactions from 2026-09-28 to 2026-12-30.
+`dart-lang/sdk` issues that received the most reactions from 2026-09-28 to 2026-12-31.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
@@ -291,12 +291,12 @@ Disabled CA certificates on android are trusted by Dart [dart-lang/sdk#48056](ht
 
 ### Dart language
 
-`dart-lang/language` issues that received the most reactions from 2026-09-28 to 2026-12-30.
+`dart-lang/language` issues that received the most reactions from 2026-09-28 to 2026-12-31.
 
 Issue | Total reactions | Recent reactions
 -- | -- | --
-Should we make all untyped uninferred variables an error? [dart-lang/language#4856](https://github.com/dart-lang/language/issues/4856) | 8 | [8](#dart-lang-language-4856-graph)
 An invariant core library [dart-lang/language#4785](https://github.com/dart-lang/language/issues/4785) | 8 | [8](#dart-lang-language-4785-graph)
+Should we make all untyped uninferred variables an error? [dart-lang/language#4856](https://github.com/dart-lang/language/issues/4856) | 8 | [8](#dart-lang-language-4856-graph)
 Restrict `for (id in ...)` to local variables. [dart-lang/language#4840](https://github.com/dart-lang/language/issues/4840) | 7 | [7](#dart-lang-language-4840-graph)
 Allow user-declared `operator !`. [dart-lang/language#4767](https://github.com/dart-lang/language/issues/4767) | 14 | 4
 Feature: Statically checked declaration-site variance [dart-lang/language#524](https://github.com/dart-lang/language/issues/524) | 263 | 3
@@ -534,23 +534,6 @@ Optional Semicolons [dart-lang/language#69](https://github.com/dart-lang/languag
   </details>
   </sub>
 
-<a name="dart-lang-language-4856-graph"></a>
-### Should we make all untyped uninferred variables an error?
-  <sub>[dart-lang/language#4856](https://github.com/dart-lang/language/issues/4856) &mdash; 8 total reactions, 8 recent reactions</sub><br />
-  <sub>
-  <details>
-  <summary>Graph...</summary>
-
-  ```mermaid
-  xychart-beta
-    x-axis "Week" [Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21, Dec 28]
-    y-axis "Reactions" 0 --> 20
-    line [0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 7, 8, 8, 8]
-  ```
-
-  </details>
-  </sub>
-
 <a name="dart-lang-language-4785-graph"></a>
 ### An invariant core library
   <sub>[dart-lang/language#4785](https://github.com/dart-lang/language/issues/4785) &mdash; 8 total reactions, 8 recent reactions</sub><br />
@@ -563,6 +546,23 @@ Optional Semicolons [dart-lang/language#69](https://github.com/dart-lang/languag
     x-axis "Week" [Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21, Dec 28]
     y-axis "Reactions" 0 --> 20
     line [3, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8]
+  ```
+
+  </details>
+  </sub>
+
+<a name="dart-lang-language-4856-graph"></a>
+### Should we make all untyped uninferred variables an error?
+  <sub>[dart-lang/language#4856](https://github.com/dart-lang/language/issues/4856) &mdash; 8 total reactions, 8 recent reactions</sub><br />
+  <sub>
+  <details>
+  <summary>Graph...</summary>
+
+  ```mermaid
+  xychart-beta
+    x-axis "Week" [Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21, Dec 28]
+    y-axis "Reactions" 0 --> 20
+    line [0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 7, 8, 8, 8]
   ```
 
   </details>
@@ -619,23 +619,6 @@ Optional Semicolons [dart-lang/language#69](https://github.com/dart-lang/languag
   </details>
   </sub>
 
-<a name="dart-lang-sdk-64619-graph"></a>
-### Find references/rename miss implicit uses of a `call` method
-  <sub>[dart-lang/sdk#64619](https://github.com/dart-lang/sdk/issues/64619) &mdash; 7 total reactions, 7 recent reactions</sub><br />
-  <sub>
-  <details>
-  <summary>Graph...</summary>
-
-  ```mermaid
-  xychart-beta
-    x-axis "Week" [Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21, Dec 28]
-    y-axis "Reactions" 0 --> 20
-    line [0, 0, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7]
-  ```
-
-  </details>
-  </sub>
-
 <a name="dart-lang-language-4840-graph"></a>
 ### Restrict `for (id in ...)` to local variables.
   <sub>[dart-lang/language#4840](https://github.com/dart-lang/language/issues/4840) &mdash; 7 total reactions, 7 recent reactions</sub><br />
@@ -648,6 +631,23 @@ Optional Semicolons [dart-lang/language#69](https://github.com/dart-lang/languag
     x-axis "Week" [Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21, Dec 28]
     y-axis "Reactions" 0 --> 20
     line [0, 0, 0, 0, 0, 0, 5, 6, 7, 7, 7, 7, 7, 7]
+  ```
+
+  </details>
+  </sub>
+
+<a name="dart-lang-sdk-64619-graph"></a>
+### Find references/rename miss implicit uses of a `call` method
+  <sub>[dart-lang/sdk#64619](https://github.com/dart-lang/sdk/issues/64619) &mdash; 7 total reactions, 7 recent reactions</sub><br />
+  <sub>
+  <details>
+  <summary>Graph...</summary>
+
+  ```mermaid
+  xychart-beta
+    x-axis "Week" [Sep 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30, Dec 7, Dec 14, Dec 21, Dec 28]
+    y-axis "Reactions" 0 --> 20
+    line [0, 0, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7]
   ```
 
   </details>
